@@ -1,0 +1,71 @@
+{
+  "verdict": "builder checks pass",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "microscopic_capacity": {
+    "dimension": 10,
+    "target_scaled_splitting": 0.75,
+    "spectrum": [
+      {
+        "kappa": 0.08,
+        "splitting": 3.052440689487509e-05,
+        "splitting_over_kappa4": 0.7452247777069113
+      },
+      {
+        "kappa": 0.04,
+        "splitting": 1.9169319854016407e-06,
+        "splitting_over_kappa4": 0.7488015567975159
+      },
+      {
+        "kappa": 0.02,
+        "splitting": 1.1995201539775208e-07,
+        "splitting_over_kappa4": 0.7497000962359505
+      },
+      {
+        "kappa": 0.01,
+        "splitting": 7.49924965178048e-09,
+        "splitting_over_kappa4": 0.7499249651780481
+      }
+    ]
+  },
+  "neutral_transport": {
+    "host_count": 3507,
+    "dimension": 28056,
+    "uniform_ground_residual": 0.0,
+    "dynamic_leading_t4_coefficient": 1.0,
+    "frozen_leading_t8_coefficient": 0.006944444444444444,
+    "samples": [
+      {
+        "t": 0.002,
+        "p_dynamic": 1.599972977987326e-11,
+        "p_frozen": 1.777774933350207e-24,
+        "p_dynamic_over_t4": 0.9999831112420785,
+        "p_frozen_over_t8": 0.006944433333399245
+      },
+      {
+        "t": 0.005,
+        "p_dynamic": 6.249340309753873e-10,
+        "p_frozen": 2.712646484499329e-21,
+        "p_dynamic_over_t4": 0.9998944495606197,
+        "p_frozen_over_t8": 0.006944375000318281
+      },
+      {
+        "t": 0.01,
+        "p_dynamic": 9.995778596504485e-09,
+        "p_frozen": 6.944166671759186e-19,
+        "p_dynamic_over_t4": 0.9995778596504484,
+        "p_frozen_over_t8": 0.006944166671759185
+      }
+    ]
+  },
+  "hard_path_constraint": {
+    "capacity": 2,
+    "vertex_count": 5,
+    "hosts_checked": 253,
+    "legal_directed_toggles_checked": 120,
+    "outgoing_empty_graph_toggles": 0
+  }
+}
