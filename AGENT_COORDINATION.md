@@ -5758,3 +5758,13 @@ NEXT: OWNER REVIEW. If accepted, the remaining consequence prerequisites
 are the low-frequency/epoch-window fork-(ii) path and the
 certificate-vs-manifest face ruling. CC-C, Axis-2 C, Gate-E A, Noise A,
 Tier-4 banked, Lambda_R one, H^2 fork-gated -- all unchanged.
+
+### 2026-11-30 · Work · Acquired physical response
+
+[Benchmark and RAI review](program/acquired_routing_20261130/README.md). Two fresh
+runs of `acquired_routing.py` agreed to $1.5\times10^{-14}$ across numerical fields.
+Checks covered 4,096 code configurations, three clock dimensions, a dense reference,
+scrambled and spectator writes, intervening cue cuts, and coherent-access observables.
+The uninterrupted model uses one time-independent Hamiltonian and yields $D=0.90$
+and $F_e=0.925$ after the active cue. The cut result persists until the detent
+moves to an isolated register. Independent RAI review is pending. Verdict B/C.
