@@ -1,0 +1,284 @@
+{
+  "verdict": "builder checks pass",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "parity_configurations_checked": 4096,
+  "target_write": 0.9,
+  "dimensions": {
+    "65": {
+      "inactive_cue": {
+        "early_selected_bit_occupancy": 0.0,
+        "final_selected_bit_occupancy": 0.0,
+        "receiver_distance": 0.0,
+        "entanglement_fidelity": 0.25,
+        "receiver_coherent_vs_dephased_distance": 0.0,
+        "joint_coherent_vs_dephased_distances": {
+          "routing_and_receiver": 0.0,
+          "routing_and_endpoints": 0.0,
+          "routing_and_all_probe_sites": 0.0
+        },
+        "joint_endpoint_exchange_witness": 0.0,
+        "max_energy_drift": 2.936370460880952e-14,
+        "max_norm_drift": 2.1094237467877974e-15,
+        "clock": {
+          "initial_bare_energy_above_bare_ground": 201.06192982974676,
+          "initial_bare_energy_std": 40.00154420680252,
+          "active_write_action_norm": 0.0,
+          "probe_action_norm": 4.71238898038469,
+          "peak_write_interaction_norm": 0.0,
+          "peak_probe_interaction_norm": 42.590879921923,
+          "final_clock_excitation_overlap_with_free": 0.9999958513770832,
+          "final_clock_vacuum_overlap_with_free": 0.9999999999999989
+        }
+      },
+      "written_route": {
+        "early_selected_bit_occupancy": 0.8999990276027009,
+        "final_selected_bit_occupancy": 0.8999989975546501,
+        "receiver_distance": 0.8999918807820612,
+        "entanglement_fidelity": 0.9249952793876993,
+        "receiver_coherent_vs_dephased_distance": 0.0,
+        "joint_coherent_vs_dephased_distances": {
+          "routing_and_receiver": 9.11563159282353e-06,
+          "routing_and_endpoints": 0.2738161749209637,
+          "routing_and_all_probe_sites": 0.2999999306999258
+        },
+        "joint_endpoint_exchange_witness": -0.5476304839202367,
+        "max_energy_drift": 2.7050625808818906e-14,
+        "max_norm_drift": 3.1086244689504383e-15,
+        "clock": {
+          "initial_bare_energy_above_bare_ground": 201.06192982974676,
+          "initial_bare_energy_std": 40.00154420680252,
+          "active_write_action_norm": 1.2490457723982544,
+          "probe_action_norm": 4.71238898038469,
+          "peak_write_interaction_norm": 12.931119869890288,
+          "peak_probe_interaction_norm": 42.590879921923,
+          "final_clock_excitation_overlap_with_free": 0.9999893287990372,
+          "final_clock_vacuum_overlap_with_free": 0.9999996640071327
+        },
+        "matrix_free_vs_dense_amplitude_error": 1.4200205814726673e-14
+      },
+      "spectator_write": {
+        "early_selected_bit_occupancy": 0.8999990276027052,
+        "final_selected_bit_occupancy": 0.899999075995125,
+        "receiver_distance": 0.0,
+        "entanglement_fidelity": 0.25,
+        "receiver_coherent_vs_dephased_distance": 0.0,
+        "joint_coherent_vs_dephased_distances": {
+          "routing_and_receiver": 0.3000007233955192,
+          "routing_and_endpoints": 0.3000007233955192,
+          "routing_and_all_probe_sites": 0.3000007233955192
+        },
+        "joint_endpoint_exchange_witness": 0.0,
+        "max_energy_drift": 5.5272207802311035e-14,
+        "max_norm_drift": 3.774758283725532e-15,
+        "clock": {
+          "initial_bare_energy_above_bare_ground": 201.06192982974676,
+          "initial_bare_energy_std": 40.00154420680252,
+          "active_write_action_norm": 1.2490457723982544,
+          "probe_action_norm": 3.141592653589793,
+          "peak_write_interaction_norm": 12.931119869890288,
+          "peak_probe_interaction_norm": 28.393919947948667,
+          "final_clock_excitation_overlap_with_free": 0.9999946693829844,
+          "final_clock_vacuum_overlap_with_free": 0.9999996640071369
+        }
+      }
+    },
+    "129": {
+      "inactive_cue": {
+        "early_selected_bit_occupancy": 0.0,
+        "final_selected_bit_occupancy": 0.0,
+        "receiver_distance": 0.0,
+        "entanglement_fidelity": 0.25,
+        "receiver_coherent_vs_dephased_distance": 0.0,
+        "joint_coherent_vs_dephased_distances": {
+          "routing_and_receiver": 0.0,
+          "routing_and_endpoints": 0.0,
+          "routing_and_all_probe_sites": 0.0
+        },
+        "joint_endpoint_exchange_witness": 0.0,
+        "max_energy_drift": 2.5865027532947237e-14,
+        "max_norm_drift": 2.220446049250313e-15,
+        "clock": {
+          "initial_bare_energy_above_bare_ground": 402.1238596594935,
+          "initial_bare_energy_std": 40.00000000000002,
+          "active_write_action_norm": 0.0,
+          "probe_action_norm": 4.71238898038469,
+          "peak_write_interaction_norm": 0.0,
+          "peak_probe_interaction_norm": 43.131639742615974,
+          "final_clock_excitation_overlap_with_free": 1.000000000000002,
+          "final_clock_vacuum_overlap_with_free": 1.0000000000000022
+        }
+      },
+      "written_route": {
+        "early_selected_bit_occupancy": 0.8999999995634743,
+        "final_selected_bit_occupancy": 0.8999999995634719,
+        "receiver_distance": 0.8999999995634718,
+        "entanglement_fidelity": 0.9249999996726049,
+        "receiver_coherent_vs_dephased_distance": 0.0,
+        "joint_coherent_vs_dephased_distances": {
+          "routing_and_receiver": 5.147821130901938e-17,
+          "routing_and_endpoints": 0.27381725992381184,
+          "routing_and_all_probe_sites": 0.3000000005820352
+        },
+        "joint_endpoint_exchange_witness": -0.5476345198476238,
+        "max_energy_drift": 3.2423849986778594e-14,
+        "max_norm_drift": 2.6645352591003757e-15,
+        "clock": {
+          "initial_bare_energy_above_bare_ground": 402.1238596594935,
+          "initial_bare_energy_std": 40.00000000000002,
+          "active_write_action_norm": 1.2490457723982544,
+          "probe_action_norm": 4.71238898038469,
+          "peak_write_interaction_norm": 13.081661745870424,
+          "peak_probe_interaction_norm": 43.131639742615974,
+          "final_clock_excitation_overlap_with_free": 0.9999999999999987,
+          "final_clock_vacuum_overlap_with_free": 1.0000000000000029
+        }
+      },
+      "spectator_write": {
+        "early_selected_bit_occupancy": 0.8999999995634743,
+        "final_selected_bit_occupancy": 0.8999999995634737,
+        "receiver_distance": 0.0,
+        "entanglement_fidelity": 0.25,
+        "receiver_coherent_vs_dephased_distance": 0.0,
+        "joint_coherent_vs_dephased_distances": {
+          "routing_and_receiver": 0.300000000582036,
+          "routing_and_endpoints": 0.300000000582036,
+          "routing_and_all_probe_sites": 0.300000000582036
+        },
+        "joint_endpoint_exchange_witness": 0.0,
+        "max_energy_drift": 2.8265824282492636e-14,
+        "max_norm_drift": 1.1102230246251565e-15,
+        "clock": {
+          "initial_bare_energy_above_bare_ground": 402.1238596594935,
+          "initial_bare_energy_std": 40.00000000000002,
+          "active_write_action_norm": 1.2490457723982544,
+          "probe_action_norm": 3.141592653589793,
+          "peak_write_interaction_norm": 13.081661745870424,
+          "peak_probe_interaction_norm": 28.75442649507732,
+          "final_clock_excitation_overlap_with_free": 1.0000000000000004,
+          "final_clock_vacuum_overlap_with_free": 1.0000000000000013
+        }
+      }
+    },
+    "257": {
+      "inactive_cue": {
+        "early_selected_bit_occupancy": 0.0,
+        "final_selected_bit_occupancy": 0.0,
+        "receiver_distance": 0.0,
+        "entanglement_fidelity": 0.25,
+        "receiver_coherent_vs_dephased_distance": 0.0,
+        "joint_coherent_vs_dephased_distances": {
+          "routing_and_receiver": 0.0,
+          "routing_and_endpoints": 0.0,
+          "routing_and_all_probe_sites": 0.0
+        },
+        "joint_endpoint_exchange_witness": 0.0,
+        "max_energy_drift": 2.599351712205416e-14,
+        "max_norm_drift": 1.1102230246251565e-15,
+        "clock": {
+          "initial_bare_energy_above_bare_ground": 804.247719318987,
+          "initial_bare_energy_std": 40.00000000000001,
+          "active_write_action_norm": 0.0,
+          "probe_action_norm": 4.71238898038469,
+          "peak_write_interaction_norm": 0.0,
+          "peak_probe_interaction_norm": 43.184820423061915,
+          "final_clock_excitation_overlap_with_free": 0.9999999999999988,
+          "final_clock_vacuum_overlap_with_free": 0.9999999999999989
+        }
+      },
+      "written_route": {
+        "early_selected_bit_occupancy": 0.8999999999999004,
+        "final_selected_bit_occupancy": 0.8999999999998999,
+        "receiver_distance": 0.8999999999998998,
+        "entanglement_fidelity": 0.9249999999999252,
+        "receiver_coherent_vs_dephased_distance": 0.0,
+        "joint_coherent_vs_dephased_distances": {
+          "routing_and_receiver": 1.0743406764616986e-17,
+          "routing_and_endpoints": 0.2738172594300678,
+          "routing_and_all_probe_sites": 0.3000000000001322
+        },
+        "joint_endpoint_exchange_witness": -0.5476345188601356,
+        "max_energy_drift": 8.513875223469176e-15,
+        "max_norm_drift": 1.1102230246251565e-15,
+        "clock": {
+          "initial_bare_energy_above_bare_ground": 804.247719318987,
+          "initial_bare_energy_std": 40.00000000000001,
+          "active_write_action_norm": 1.2490457723982544,
+          "probe_action_norm": 4.71238898038469,
+          "peak_write_interaction_norm": 13.075839257841505,
+          "peak_probe_interaction_norm": 43.184820423061915,
+          "final_clock_excitation_overlap_with_free": 0.9999999999999989,
+          "final_clock_vacuum_overlap_with_free": 1.000000000000001
+        }
+      },
+      "spectator_write": {
+        "early_selected_bit_occupancy": 0.8999999999999002,
+        "final_selected_bit_occupancy": 0.8999999999998992,
+        "receiver_distance": 0.0,
+        "entanglement_fidelity": 0.25,
+        "receiver_coherent_vs_dephased_distance": 0.0,
+        "joint_coherent_vs_dephased_distances": {
+          "routing_and_receiver": 0.30000000000013205,
+          "routing_and_endpoints": 0.30000000000013205,
+          "routing_and_all_probe_sites": 0.30000000000013205
+        },
+        "joint_endpoint_exchange_witness": 0.0,
+        "max_energy_drift": 1.50685888831158e-14,
+        "max_norm_drift": 2.1094237467877974e-15,
+        "clock": {
+          "initial_bare_energy_above_bare_ground": 804.247719318987,
+          "initial_bare_energy_std": 40.00000000000001,
+          "active_write_action_norm": 1.2490457723982544,
+          "probe_action_norm": 3.141592653589793,
+          "peak_write_interaction_norm": 13.075839257841505,
+          "peak_probe_interaction_norm": 28.789880282041274,
+          "final_clock_excitation_overlap_with_free": 0.9999999999999987,
+          "final_clock_vacuum_overlap_with_free": 0.9999999999999996
+        }
+      }
+    }
+  },
+  "history_conditioned_observables_at_largest_dimension": {
+    "receiver_distance": {
+      "intact_h0_h1": [
+        0.0,
+        0.8999999999998998
+      ],
+      "scrambled_h0_h1": [
+        0.4499999999999499,
+        0.4499999999999499
+      ],
+      "spectator_h0_h1": [
+        0.0,
+        0.0
+      ]
+    },
+    "entanglement_fidelity": {
+      "intact_h0_h1": [
+        0.25,
+        0.9249999999999252
+      ],
+      "scrambled_h0_h1": [
+        0.5874999999999626,
+        0.5874999999999626
+      ],
+      "spectator_h0_h1": [
+        0.25,
+        0.25
+      ]
+    }
+  },
+  "extra_history_interventions_at_largest_dimension": {
+    "cue_cut_only": {
+      "receiver_distance": 0.8999999999999002,
+      "entanglement_fidelity": 0.9249999999999252
+    },
+    "cue_cut_and_detent_moved_to_isolated_register": {
+      "receiver_distance": 3.5785807848910997e-31,
+      "entanglement_fidelity": 0.25
+    }
+  }
+}
