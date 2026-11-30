@@ -5758,3 +5758,13 @@ NEXT: OWNER REVIEW. If accepted, the remaining consequence prerequisites
 are the low-frequency/epoch-window fork-(ii) path and the
 certificate-vs-manifest face ruling. CC-C, Axis-2 C, Gate-E A, Noise A,
 Tier-4 banked, Lambda_R one, H^2 fork-gated -- all unchanged.
+
+### 2026-11-30 · Work · Conserved endpoint capacity and locality
+
+[Benchmark and RAI review](program/relational_capacity_20261130/README.md). The
+three declared controls passed and a fresh replay matched the recorded JSON.
+Four-vertex reservoir exchange gave the expected quartic splitting. The full
+28,056-state eight-vertex run changed antipodal arrival from order eight to
+order four. All 120 bounded-path toggles conserved the component partition.
+The prepared ring tests retention. Shared emergent geometry is unresolved.
+Builder verification is complete. Independent RAI review is pending. Verdict B/C.
