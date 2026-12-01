@@ -1,0 +1,136 @@
+{
+  "verdict": "builder checks pass",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "disconnected_incidence_control": {
+    "reachable_graphs": 9,
+    "joint_states": 72,
+    "layouts_per_component": 3,
+    "transition_order": "infinite",
+    "time": 0.5,
+    "different_graph_probability": 0.6461177212288393,
+    "other_component_probability": 0
+  },
+  "distance_change_audit": {
+    "vertices": 5,
+    "host_graphs": 1024,
+    "directed_moves_checked": 1440,
+    "maximum_distance_change": 1
+  },
+  "path_scaling": [
+    {
+      "length": 4,
+      "time": 0.125,
+      "gated_graphs": 6,
+      "gated_first_order": 4,
+      "gated_leading_coefficient": 0.006944444444444444,
+      "gated_arrival": 4.0818317283997294e-10,
+      "gated_exponential_probability_bound": 0.001086494515265787,
+      "gated_relative_receiver_replay_error": 4.717214096641612e-16,
+      "gated_taylor_tail_bound": 3.0622208473166095e-50,
+      "unrestricted_graphs": 7,
+      "unrestricted_first_order": 2,
+      "unrestricted_leading_coefficient": 0.25,
+      "unrestricted_arrival": 5.833871586676486e-05
+    },
+    {
+      "length": 5,
+      "time": 0.125,
+      "gated_graphs": 24,
+      "gated_first_order": 5,
+      "gated_leading_coefficient": 0.0005555555555555556,
+      "gated_arrival": 5.104224894694084e-13,
+      "gated_exponential_probability_bound": 0.0001470410429585215,
+      "gated_relative_receiver_replay_error": 8.679020918690407e-15,
+      "gated_taylor_tail_bound": 2.8973655084491277e-46,
+      "unrestricted_graphs": 31,
+      "unrestricted_first_order": 2,
+      "unrestricted_leading_coefficient": 0.25,
+      "unrestricted_arrival": 5.765131696580156e-05
+    },
+    {
+      "length": 6,
+      "time": 0.125,
+      "gated_graphs": 120,
+      "gated_first_order": 6,
+      "gated_leading_coefficient": 3.08641975308642e-05,
+      "gated_arrival": 4.434224280005411e-16,
+      "gated_exponential_probability_bound": 1.9899841196198442e-05,
+      "gated_relative_receiver_replay_error": 2.0180081150121765e-12,
+      "gated_taylor_tail_bound": 5.141702724090743e-43,
+      "unrestricted_graphs": 167,
+      "unrestricted_first_order": 2,
+      "unrestricted_leading_coefficient": 0.25,
+      "unrestricted_arrival": 5.656103277287356e-05
+    },
+    {
+      "length": 7,
+      "time": 0.125,
+      "gated_graphs": 720,
+      "gated_first_order": 7,
+      "gated_leading_coefficient": 1.2597631645250694e-06,
+      "gated_arrival": 2.8303799903931884e-19,
+      "gated_exponential_probability_bound": 2.6931506446511295e-06,
+      "gated_relative_receiver_replay_error": 1.2727326559516767e-11,
+      "gated_taylor_tail_bound": 2.8748452826512527e-40,
+      "unrestricted_graphs": 1072,
+      "unrestricted_first_order": 2,
+      "unrestricted_leading_coefficient": 0.25,
+      "unrestricted_arrival": 5.610024769468369e-05
+    },
+    {
+      "length": 8,
+      "time": 0.125,
+      "gated_graphs": 5040,
+      "gated_first_order": 8,
+      "gated_leading_coefficient": 3.936759889140842e-08,
+      "gated_arrival": 1.3831618235855712e-22,
+      "gated_exponential_probability_bound": 3.644783052927267e-07,
+      "gated_relative_receiver_replay_error": 1.0355484190819565e-09,
+      "gated_taylor_tail_bound": 6.902242228307509e-38,
+      "unrestricted_graphs": 7969,
+      "unrestricted_first_order": 2,
+      "unrestricted_leading_coefficient": 0.25,
+      "unrestricted_arrival": 5.5639735958503314e-05
+    }
+  ],
+  "gauss_control": {
+    "first_single_species_arrival": 2,
+    "first_pair_arrival": 3,
+    "first_restored_graph_with_pair": 4,
+    "restored_graph_coefficient_t8": 0.1111111111111111,
+    "orders": [
+      {
+        "order": 1,
+        "reachable_through_exactly_this_many_moves": 40,
+        "single_species_squared_path_count": 0,
+        "both_species_squared_path_count": 0,
+        "paths_to_restored_graph_and_both_species": 0
+      },
+      {
+        "order": 2,
+        "reachable_through_exactly_this_many_moves": 593,
+        "single_species_squared_path_count": 4,
+        "both_species_squared_path_count": 0,
+        "paths_to_restored_graph_and_both_species": 0
+      },
+      {
+        "order": 3,
+        "reachable_through_exactly_this_many_moves": 4123,
+        "single_species_squared_path_count": 1260,
+        "both_species_squared_path_count": 16,
+        "paths_to_restored_graph_and_both_species": 0
+      },
+      {
+        "order": 4,
+        "reachable_through_exactly_this_many_moves": 16080,
+        "single_species_squared_path_count": 879784,
+        "both_species_squared_path_count": 8416,
+        "paths_to_restored_graph_and_both_species": 8
+      }
+    ]
+  }
+}
