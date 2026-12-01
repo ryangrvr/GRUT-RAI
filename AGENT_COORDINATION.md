@@ -26,7 +26,7 @@ caught by re-running something. Neither of us caught it by being told.
 
 | file / area | agent | intent | since |
 |---|---|---|---|
-| *(none)* | | | |
+| `program/unmarked_differentiation_20261130/` | Work | Symmetric formation of record-correlated functional boundaries | 2026-11-30 |
 
 ## ANSWERED QUESTIONS
 
