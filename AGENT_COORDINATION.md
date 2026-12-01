@@ -26,7 +26,7 @@ caught by re-running something. Neither of us caught it by being told.
 
 | file / area | agent | intent | since |
 |---|---|---|---|
-| *(none)* | | | |
+| `program/relational_renewal_20261201/` | Work | Finite renewal, internal transport and algebraic support | 2026-12-01 |
 
 ## ANSWERED QUESTIONS
 
