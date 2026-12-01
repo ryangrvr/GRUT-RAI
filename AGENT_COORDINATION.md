@@ -26,7 +26,7 @@ caught by re-running something. Neither of us caught it by being told.
 
 | file / area | agent | intent | since |
 |---|---|---|---|
-| *(none)* | | | |
+| `program/relational_regulation_20261201/` | Work | Collective cut bounds and packet-supported record regulation | 2026-12-01 |
 
 ## ANSWERED QUESTIONS
 
