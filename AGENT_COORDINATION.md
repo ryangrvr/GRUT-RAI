@@ -26,7 +26,7 @@ caught by re-running something. Neither of us caught it by being told.
 
 | file / area | agent | intent | since |
 |---|---|---|---|
-| `program/relational_establishment_20261201/` | Work | Capacity reservations, component merger and exterior-access bounds | 2026-12-01 |
+| *(none)* | | | |
 
 ## ANSWERED QUESTIONS
 
@@ -5815,3 +5815,16 @@ admits a constant-height one-defect connector. The replay matches its JSON
 and the parent PR #7 replay matches. A separate matrix-exponential solver
 cross-checks formation and receiver probabilities. Independent RAI review is
 pending. Foundational verdict B/C.
+
+### 2026-12-01 · Work · U₁B physical establishment of relationships
+
+[Mechanism, replay and scope](program/relational_establishment_20261201/README.md).
+A capacity-bearing reservation precedes establishment and writing. Weak
+encounters plus recorded-wedge closure give a uniform positive short-time
+expected fraction of fully written triangles. A saturated triangle has
+size-uniform interior and exterior readout bounds. A prepared path with
+spare endpoints still admits a polynomial autonomous shortcut. The replay
+includes merger, erased-record, dilution and detuned two-quantum controls.
+Fresh replay matched the archived JSON and PR #8 matched its archive. Direct
+Taylor summation cross-checked both first-horizon exterior probabilities.
+Independent RAI review is pending. Foundational verdict B/C.
