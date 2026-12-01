@@ -5855,3 +5855,17 @@ growing-ratio example with explicit parameter scaling. Exact twirls check the
 interaction-support identity. The parent and numeric repeats match; an
 independently built dense cycle cross-checks both probe curves. Independent
 RAI review is pending. Foundational verdict B/C.
+
+
+### 2026-12-01 · Work · Collective constituents and historical recovery
+
+[Capacity and spin, matched recovery controls and staged contacts](program/relational_constituents_20261201/README.md).
+The PR #11 replay matched its archive. Adding an intact singlet backup lifts its
+43.9301% audited renewal probability to either classical label. A full one-packet
+replay switches the restored content when the backup is inverted, with matched
+energy and charged-restoration probability. The eight-spin enumeration shows
+nonorthogonal constituent partitions. The rational contact check gives zero mixed
+logical coupling through order seven and a nonzero eighth-order term with two
+staged contacts. A fixed-rate memory bound holds on a prepared encoded chain.
+The new replay matches its archive. Shared geometry and independent RAI review
+remain open. Foundational verdict B/C.
