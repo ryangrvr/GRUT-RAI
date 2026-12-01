@@ -63,12 +63,12 @@ def swaps(graph):
                 yield (graph - {first, second}) | new_edges
 
 
-def rewiring_laplacian(seed):
+def rewiring_laplacian(seed, moves=swaps):
     hosts = [seed]
     index = {seed: 0}
     source_indices, target_indices = [], []
     for i, graph in enumerate(hosts):
-        for target in swaps(graph):
+        for target in moves(graph):
             if target not in index:
                 index[target] = len(hosts)
                 hosts.append(target)

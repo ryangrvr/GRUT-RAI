@@ -5778,3 +5778,15 @@ model has an order-$\Delta^{-2}$ virtual coupling and a resonant example with an
 all-time graph-survival bound and half-beat transfer bound both above 99.82%.
 The bound is for a prepared uniform excitation on identical components.
 Independent RAI review is pending. Shared emergent geometry remains open.
+
+### 2026-11-30 · Work · Incidence locality and acquired routing
+
+[Incidence and gauge controls](program/incidence_locality_20261130/README.md).
+Exact component isolation coexists with 64.6% internal graph change in the
+specified control. The path order equals length and has a size-uniform transfer
+bound. Vertex Gauss invariance alone allows a restored-graph neutral-pair bypass.
+The jointly evolved [writer and probe](program/incidence_locality_20261130/RECORD_ROUTING.md)
+open a dark route through an allowed switch. Late sampled receiver distance is
+0.52756 versus zero in both controls. PR #4 and PR #5 replays match. Both new
+replays match, including the common readout grids using the archived PR #3 source.
+Independent RAI review is pending. Shared emergent geometry remains open.
