@@ -1,0 +1,242 @@
+{
+  "verdict": "builder checks pass",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "graph_count": 3507,
+  "joint_dimension": 28056,
+  "initial_graph": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "matched_initial_energy_and_variance": [
+    38.0,
+    38.0
+  ],
+  "frozen_receiver_probability": 0,
+  "arrival_coefficients_by_detuning": {
+    "0": {
+      "total_t4": 1.0,
+      "joint_same_graph_t6": 0.4444444444444444
+    },
+    "40": {
+      "total_t4": 1.0,
+      "joint_same_graph_t6": 0.4444444444444444
+    },
+    "160": {
+      "total_t4": 1.0,
+      "joint_same_graph_t6": 0.4444444444444444
+    },
+    "640": {
+      "total_t4": 1.0,
+      "joint_same_graph_t6": 0.4444444444444444
+    },
+    "2560": {
+      "total_t4": 1.0,
+      "joint_same_graph_t6": 0.4444444444444444
+    }
+  },
+  "full_model_evolution_by_detuning": {
+    "0": {
+      "time": 1.0,
+      "original_graph_probability": 0.04709991125033083,
+      "receiver_probability": 0.057755562568121074,
+      "joint_original_graph_and_receiver": 0.00014284901577270979,
+      "chebyshev_analytic_tail_bound": 9.668589224092547e-16,
+      "chebyshev_vs_expm_state_error": 5.604317378653884e-15,
+      "chebyshev_norm_error": 5.10702591327572e-15
+    },
+    "40": {
+      "time": 1.0,
+      "original_graph_probability": 0.9857310711990748,
+      "receiver_probability": 0.00020126704775615722,
+      "joint_original_graph_and_receiver": 3.866908881856646e-07,
+      "chebyshev_analytic_tail_bound": 8.534623866975716e-16,
+      "chebyshev_vs_expm_state_error": 5.727940070033716e-12,
+      "chebyshev_norm_error": 1.199040866595169e-14
+    },
+    "160": {
+      "time": 1.0,
+      "original_graph_probability": 0.9987564800550397,
+      "receiver_probability": 1.1434290452070092e-05,
+      "joint_original_graph_and_receiver": 3.374225509150482e-10,
+      "chebyshev_analytic_tail_bound": 9.678219251974466e-16,
+      "chebyshev_vs_expm_state_error": 4.6983489626723085e-11,
+      "chebyshev_norm_error": 3.186340080674199e-14
+    }
+  },
+  "virtual_coupling_at_initial_energy_by_detuning": {
+    "40": {
+      "minimum_complement_energy_bound": 80,
+      "schur_element": -0.0008352699184407598,
+      "minus_detuning_squared_times_element": 1.3364318695052158,
+      "relative_solve_residual": 1.5639545243975164e-13
+    },
+    "160": {
+      "minimum_complement_energy_bound": 320,
+      "schur_element": -4.167358477103619e-05,
+      "minus_detuning_squared_times_element": 1.0668437701385265,
+      "relative_solve_residual": 4.64889098600626e-14
+    },
+    "640": {
+      "minimum_complement_energy_bound": 1280,
+      "schur_element": -2.4801849828207905e-06,
+      "minus_detuning_squared_times_element": 1.0158837689633957,
+      "relative_solve_residual": 9.910959517444852e-14
+    },
+    "2560": {
+      "minimum_complement_energy_bound": 5120,
+      "schur_element": -1.5318637629575306e-07,
+      "minus_detuning_squared_times_element": 1.0039222356918474,
+      "relative_solve_residual": 8.549749937721697e-14
+    }
+  },
+  "resonant_transfer_for_uniform_component_state_by_detuning": {
+    "40": {
+      "even_odd_low_energies": [
+        35.49836184523297,
+        35.50454136592189
+      ],
+      "pole_error_estimates": [
+        3.953800528253539e-14,
+        4.577555343739128e-14
+      ],
+      "initial_mode_overlaps_squared": [
+        0.9930214455863181,
+        0.9931922529294658
+      ],
+      "scaled_splitting": 9.8872331022676,
+      "half_beat_time_estimate": 508.38775557853984,
+      "analytic_probability_lower_bound": 0.9283107521528579
+    },
+    "160": {
+      "even_odd_low_energies": [
+        35.88456249353159,
+        35.88489125331594
+      ],
+      "pole_error_estimates": [
+        1.6936603038805776e-14,
+        1.8109027570871424e-14
+      ],
+      "initial_mode_overlaps_squared": [
+        0.9996298644899245,
+        0.9996319714321645
+      ],
+      "scaled_splitting": 8.41625047942216,
+      "half_beat_time_estimate": 9555.890966949984,
+      "analytic_probability_lower_bound": 0.9982162326412398
+    },
+    "640": {
+      "even_odd_low_energies": [
+        35.97169546285592,
+        35.971715240667145
+      ],
+      "pole_error_estimates": [
+        3.680172941479686e-15,
+        5.3603705257819906e-15
+      ],
+      "initial_mode_overlaps_squared": [
+        0.999977746010743,
+        0.9999777771075066
+      ],
+      "scaled_splitting": 8.10099147784058,
+      "half_beat_time_estimate": 158844.30374112562,
+      "analytic_probability_lower_bound": 0.9999069531819933
+    },
+    "2560": {
+      "even_odd_low_energies": [
+        35.9929575906534,
+        35.992958815180614
+      ],
+      "pole_error_estimates": [
+        3.0054586002714577e-15,
+        1.5760005398267248e-15
+      ],
+      "initial_mode_overlaps_squared": [
+        0.9999986223467422,
+        0.9999986228258214
+      ],
+      "scaled_splitting": 8.025061571970582,
+      "half_beat_time_estimate": 2565555.5947978143,
+      "analytic_probability_lower_bound": 0.9999944287814105
+    }
+  },
+  "infinite_detuning_partial_records": {
+    "distributed": {
+      "recorded_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "hosts_in_retained_sector": 60,
+      "leading_t4_coefficient": 0.25
+    },
+    "source_locked": {
+      "recorded_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "hosts_in_retained_sector": 34,
+      "leading_t4_coefficient": 0.0
+    }
+  }
+}

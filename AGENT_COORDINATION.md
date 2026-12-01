@@ -5768,3 +5768,13 @@ Four-vertex reservoir exchange gave the expected quartic splitting. The full
 order four. All 120 bounded-path toggles conserved the component partition.
 The prepared ring tests retention. Shared emergent geometry is unresolved.
 Builder verification is complete. Independent RAI review is pending. Verdict B/C.
+
+### 2026-11-30 · Work · Stable graph records and virtual shortcuts
+
+[Derivation and replay](program/record_locked_relations_20261130/README.md).
+The complete 28,056-state model passes the recorded Taylor, subgap and partial
+record controls. A fresh replay matched the result JSON. The full fixed-record
+model has an order-$\Delta^{-2}$ virtual coupling and a resonant example with an
+all-time graph-survival bound and half-beat transfer bound both above 99.82%.
+The bound is for a prepared uniform excitation on identical components.
+Independent RAI review is pending. Shared emergent geometry remains open.
