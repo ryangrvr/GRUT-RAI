@@ -5790,3 +5790,14 @@ open a dark route through an allowed switch. Late sampled receiver distance is
 0.52756 versus zero in both controls. PR #4 and PR #5 replays match. Both new
 replays match, including the common readout grids using the archived PR #3 source.
 Independent RAI review is pending. Shared emergent geometry remains open.
+
+### 2026-11-30 · Work · Unmarked functional boundaries
+
+[Derivation and replay](program/unmarked_differentiation_20261130/README.md).
+Four identical vertices with conserved endpoint capacity formed two written
+bonds with 68.29% probability, equally spread over the three pairings.
+Two probes recovered the same finite-horizon pairing under the full generator.
+Uniform weak links keep the whole connected. Erasure, free-channel and
+virtual-transition controls passed. A fresh replay matched the result JSON.
+Builder verification is complete. Independent RAI review is pending.
+Shared scalable geometry remains open. Verdict B/C.

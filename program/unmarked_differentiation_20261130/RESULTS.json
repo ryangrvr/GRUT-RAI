@@ -1,0 +1,239 @@
+{
+  "verdict": "builder checks pass",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "organization_states": 25,
+  "joint_states_per_probe": 100,
+  "permutations_checked": 24,
+  "full_repartnering_first_order": 8,
+  "formation": {
+    "time": 60.0,
+    "scaled_time": 1.875,
+    "success_probability": 0.6829098425596395,
+    "individual_matching_probabilities": [
+      0.2276366141865465,
+      0.2276366141865465,
+      0.2276366141865465
+    ],
+    "first_amplitude_order": 4,
+    "amplitude_coefficient_each_matching": 2.384185791015625e-07,
+    "formation_curve": [
+      2.71170205377883e-33,
+      1.1013998605156237e-08,
+      2.6986153462173998e-06,
+      6.427077745698908e-05,
+      0.000578991505439373,
+      0.0030188857285309905,
+      0.011004911700526032,
+      0.03100229016295581,
+      0.071603133004547,
+      0.140736106951303,
+      0.24125091702926194,
+      0.36663328744578483,
+      0.49927775424362447,
+      0.613152165758778,
+      0.680866595375015,
+      0.6829098425596395,
+      0.6153289457302851,
+      0.4923257344838945,
+      0.342222888202988,
+      0.1981445826217539,
+      0.08715266518316747,
+      0.022265570667281204,
+      0.0004081900664473153,
+      0.006597197717862562,
+      0.021937547488309464,
+      0.03160998908640767,
+      0.02953637919730945,
+      0.018386995226518408,
+      0.005908195245162593,
+      2.2267844387283224e-05,
+      0.0051889703426368046,
+      0.021352964359388278,
+      0.045255533319335246,
+      0.07283543362531193,
+      0.10131069018053225,
+      0.13014011820634216,
+      0.16084736146000658,
+      0.196134272870372,
+      0.23867536217785623,
+      0.28973433507334045,
+      0.3476722148653813,
+      0.40669673617381163,
+      0.4566154212303297,
+      0.48443594300679904,
+      0.4780671465438695,
+      0.43122605834725125,
+      0.3475542824445584,
+      0.24166260469354753,
+      0.1357896687941952,
+      0.05271299901911578,
+      0.0075608623319222065,
+      0.0021191170889029443,
+      0.02443758882295851,
+      0.05424112184353064,
+      0.07191897244539115,
+      0.06709140290726795,
+      0.04288402427383652,
+      0.014054782552831789,
+      1.0512432612855505e-05,
+      0.016066466256369465,
+      0.06691784283489075,
+      0.1449938229822681,
+      0.23392253687443754,
+      0.3150414206243257,
+      0.3738383953845873
+    ]
+  },
+  "probes": {
+    "record_transport": {
+      "one_horizon": 1.5707963267948966,
+      "matched_record": {
+        "partner_first_horizon": 0.9991484842290164,
+        "exterior_first_horizon": 4.706179554546432e-06,
+        "partner_three_horizons": 0.9991484842290164,
+        "exterior_three_horizons": 4.2356220014044336e-05
+      },
+      "all_free": {
+        "partner_first_horizon": 0.2497785093864349,
+        "exterior_first_horizon": 0.49955701877286995,
+        "partner_three_horizons": 0.2497785093864349,
+        "exterior_three_horizons": 0.49955701877286995
+      },
+      "equal_binding_blank_record": {
+        "partner_first_horizon": 0.0016953488517203004,
+        "exterior_first_horizon": 5.503773819843882e-06,
+        "partner_three_horizons": 0.011278837652021098,
+        "exterior_three_horizons": 0.00010018839924201366
+      },
+      "free_channel_stays_open": {
+        "partner_first_horizon": 0.9991481271245802,
+        "exterior_first_horizon": 0.4999988234523926,
+        "partner_three_horizons": 0.9991481271245802,
+        "exterior_three_horizons": 0.4999988234523926
+      },
+      "min_record_survival_three_horizons": 0.9675146581863896,
+      "analytic_record_survival_bound": 0.9566277150342752,
+      "analytic_exterior_bound_first_horizon": 4.1846193033858665e-05,
+      "virtual_first_arrival_order": 5,
+      "virtual_restored_arrival_order": 9,
+      "site_access_matrix_first_horizon": [
+        [
+          1.0,
+          0.9991484842290164,
+          2.3530897772718116e-06,
+          2.353089777274621e-06
+        ],
+        [
+          0.9991484842290166,
+          1.0,
+          2.353089777274584e-06,
+          2.353089777271818e-06
+        ],
+        [
+          2.3530897772718273e-06,
+          2.353089777274573e-06,
+          1.0000000000000004,
+          0.9991484842290166
+        ],
+        [
+          2.3530897772745954e-06,
+          2.3530897772717964e-06,
+          0.9991484842290166,
+          1.0000000000000009
+        ]
+      ],
+      "inferred_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "without_intermediate_record_selection_uniform_source": {
+        "complete_record": 0.6688963385808568,
+        "record_and_partner_arrival": 0.6688749905701827,
+        "record_and_exterior_arrival": 3.1266021763289564e-06
+      }
+    },
+    "bond_exchange": {
+      "one_horizon": 2.0943951023931953,
+      "matched_record": {
+        "partner_first_horizon": 0.9999487215628204,
+        "exterior_first_horizon": 3.44601341600747e-05,
+        "partner_three_horizons": 0.9999487215628204,
+        "exterior_three_horizons": 0.0003940495001971937
+      },
+      "all_free": {
+        "partner_first_horizon": 0.24992343215210103,
+        "exterior_first_horizon": 0.4998468643042027,
+        "partner_three_horizons": 0.24992343215210103,
+        "exterior_three_horizons": 0.4998468643042027
+      },
+      "equal_binding_blank_record": {
+        "partner_first_horizon": 0.9979146551362362,
+        "exterior_first_horizon": 0.0017760119789125717,
+        "partner_three_horizons": 0.9979146551362362,
+        "exterior_three_horizons": 0.0068280906544765235
+      },
+      "free_channel_stays_open": {
+        "partner_first_horizon": 0.9999490183747747,
+        "exterior_first_horizon": 0.49999163192471585,
+        "partner_three_horizons": 0.9999490183747747,
+        "exterior_three_horizons": 0.49999163192471585
+      },
+      "min_record_survival_three_horizons": 0.92550176202487,
+      "analytic_record_survival_bound": 0.9228937156164894,
+      "analytic_exterior_bound_first_horizon": 0.010109384518296259,
+      "virtual_first_arrival_order": 3,
+      "virtual_restored_arrival_order": 5,
+      "site_access_matrix_first_horizon": [
+        [
+          1.0000000000000022,
+          0.9999487215628204,
+          1.7230067080037508e-05,
+          1.7230067080037196e-05
+        ],
+        [
+          0.9999487215628209,
+          1.0000000000000022,
+          1.72300670800371e-05,
+          1.723006708003767e-05
+        ],
+        [
+          1.723006708003787e-05,
+          1.723006708003704e-05,
+          0.9999999999999984,
+          0.9999487215628171
+        ],
+        [
+          1.7230067080036698e-05,
+          1.7230067080037396e-05,
+          0.9999487215628171,
+          0.9999999999999984
+        ]
+      ],
+      "inferred_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "without_intermediate_record_selection_uniform_source": {
+        "complete_record": 0.655845965773221,
+        "record_and_partner_arrival": 0.6558155239663226,
+        "record_and_exterior_arrival": 1.9463331629908884e-05
+      }
+    }
+  }
+}
