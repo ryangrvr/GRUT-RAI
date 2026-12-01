@@ -1,0 +1,719 @@
+{
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "pivots": {
+    "scheduled_upper_bounds": {
+      "2": {
+        "Q3": {
+          "depth": 1,
+          "peak_degree": 2
+        },
+        "Q4": {
+          "depth": 1,
+          "peak_degree": 2
+        }
+      },
+      "3": {
+        "Q3": {
+          "depth": 2,
+          "peak_degree": 3
+        },
+        "Q4": {
+          "depth": 2,
+          "peak_degree": 3
+        }
+      },
+      "4": {
+        "Q3": {
+          "depth": 3,
+          "peak_degree": 3
+        },
+        "Q4": {
+          "depth": 3,
+          "peak_degree": 3
+        }
+      },
+      "5": {
+        "Q3": {
+          "depth": 4,
+          "peak_degree": 3
+        },
+        "Q4": {
+          "depth": 5,
+          "peak_degree": 3
+        }
+      },
+      "8": {
+        "Q3": {
+          "depth": 7,
+          "peak_degree": 3
+        },
+        "Q4": {
+          "depth": 6,
+          "peak_degree": 4
+        }
+      },
+      "15": {
+        "Q3": {
+          "depth": 11,
+          "peak_degree": 3
+        },
+        "Q4": {
+          "depth": 8,
+          "peak_degree": 4
+        }
+      },
+      "16": {
+        "Q3": {
+          "depth": 11,
+          "peak_degree": 3
+        },
+        "Q4": {
+          "depth": 9,
+          "peak_degree": 4
+        }
+      },
+      "32": {
+        "Q3": {
+          "depth": 18,
+          "peak_degree": 3
+        },
+        "Q4": {
+          "depth": 12,
+          "peak_degree": 4
+        }
+      },
+      "61": {
+        "Q3": {
+          "depth": 26,
+          "peak_degree": 3
+        },
+        "Q4": {
+          "depth": 14,
+          "peak_degree": 4
+        }
+      },
+      "64": {
+        "Q3": {
+          "depth": 27,
+          "peak_degree": 3
+        },
+        "Q4": {
+          "depth": 15,
+          "peak_degree": 4
+        }
+      },
+      "128": {
+        "Q3": {
+          "depth": 41,
+          "peak_degree": 3
+        },
+        "Q4": {
+          "depth": 18,
+          "peak_degree": 4
+        }
+      },
+      "256": {
+        "Q3": {
+          "depth": 59,
+          "peak_degree": 3
+        },
+        "Q4": {
+          "depth": 21,
+          "peak_degree": 4
+        }
+      },
+      "512": {
+        "Q3": {
+          "depth": 84,
+          "peak_degree": 3
+        },
+        "Q4": {
+          "depth": 24,
+          "peak_degree": 4
+        }
+      },
+      "1024": {
+        "Q3": {
+          "depth": 123,
+          "peak_degree": 3
+        },
+        "Q4": {
+          "depth": 27,
+          "peak_degree": 4
+        }
+      }
+    },
+    "exact_small_minima": {
+      "1": {
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "2": {
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "3": {
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "4": {
+        "2": null,
+        "3": 3,
+        "4": 3
+      },
+      "5": {
+        "2": null,
+        "3": 3,
+        "4": 3
+      },
+      "6": {
+        "2": null,
+        "3": 4,
+        "4": 4
+      }
+    },
+    "resonant_connector": {
+      "4": {
+        "depth": 3,
+        "peak_energy_above_path_over_U": 2,
+        "resonant_steps": 1
+      },
+      "16": {
+        "depth": 15,
+        "peak_energy_above_path_over_U": 2,
+        "resonant_steps": 13
+      },
+      "64": {
+        "depth": 63,
+        "peak_energy_above_path_over_U": 2,
+        "resonant_steps": 61
+      },
+      "1024": {
+        "depth": 1023,
+        "peak_energy_above_path_over_U": 2,
+        "resonant_steps": 1021
+      }
+    },
+    "stationary": {
+      "2": {
+        "3": {
+          "states": 16,
+          "arrival_order": 3,
+          "moment_growth_row_bound": 1.9318516525781368,
+          "moment_growth_uniform_bound": 11.313708498984761
+        },
+        "4": {
+          "states": 20,
+          "arrival_order": 4,
+          "moment_growth_row_bound": 1.5236033621142737,
+          "moment_growth_uniform_bound": 11.313708498984761
+        },
+        "5": {
+          "states": 24,
+          "arrival_order": 5,
+          "moment_growth_row_bound": 1.5236033621142737,
+          "moment_growth_uniform_bound": 11.313708498984761
+        }
+      },
+      "3": {
+        "3": {
+          "states": 64,
+          "arrival_order": 3,
+          "moment_growth_row_bound": 2.340099943042,
+          "moment_growth_uniform_bound": 29.698484809834998
+        },
+        "4": {
+          "states": 600,
+          "arrival_order": 4,
+          "moment_growth_row_bound": 2.7483482335058627,
+          "moment_growth_uniform_bound": 29.698484809834998
+        },
+        "5": {
+          "states": 7020,
+          "arrival_order": 5,
+          "moment_growth_row_bound": 3.156596523969726,
+          "moment_growth_uniform_bound": 29.698484809834998
+        }
+      },
+      "4": {
+        "3": {
+          "states": 64,
+          "arrival_order": 3,
+          "moment_growth_row_bound": 2.340099943042,
+          "moment_growth_uniform_bound": 56.568542494923804
+        },
+        "4": {
+          "states": 625,
+          "arrival_order": 4,
+          "moment_growth_row_bound": 3.156596523969726,
+          "moment_growth_uniform_bound": 56.568542494923804
+        },
+        "5": {
+          "states": 7740,
+          "arrival_order": 5,
+          "moment_growth_row_bound": 3.564844814433589,
+          "moment_growth_uniform_bound": 56.568542494923804
+        }
+      }
+    }
+  },
+  "capacity_two": {
+    "organization_states": 249,
+    "joint_states_per_probe": 996,
+    "initial_blank_symmetry_permutations": 24,
+    "undirected_pivot_transitions": 72,
+    "with_pivots": {
+      "time": 168.0,
+      "two_written_pairs": 0.18715124374897743,
+      "per_matching": [
+        0.06238374791632574,
+        0.06238374791632581,
+        0.06238374791632588
+      ]
+    },
+    "without_pivots": {
+      "time": 176.0,
+      "two_written_pairs": 0.10525708144420572,
+      "per_matching": [
+        0.03508569381473527,
+        0.03508569381473524,
+        0.03508569381473521
+      ]
+    },
+    "with_pivots_formation_grid": [
+      1.2547433587682842e-31,
+      1.0388863591243354e-08,
+      2.1341782518467054e-06,
+      3.7874062110197624e-05,
+      0.00022897427349723458,
+      0.0007711023424919173,
+      0.0020811756782166246,
+      0.005799288247338395,
+      0.01568605398019259,
+      0.03516174386066232,
+      0.061257516773802645,
+      0.0820089659255659,
+      0.08402304116369516,
+      0.06490028947323433,
+      0.03671376798443565,
+      0.015810690462778148,
+      0.009937520898825776,
+      0.015153968200393858,
+      0.022305064059211357,
+      0.024391448612376534,
+      0.01971721257303339,
+      0.011446897987217385,
+      0.00509622063375946,
+      0.005211554917972818,
+      0.01331255038332405,
+      0.027980124641183213,
+      0.04557104554656576,
+      0.060745628868440454,
+      0.06814952634338754,
+      0.06527671256724074,
+      0.05385775721222599,
+      0.03843674470961272,
+      0.02401377093199815,
+      0.014352298721270376,
+      0.010733348329816044,
+      0.012005460667748215,
+      0.01750592134307235,
+      0.03050922257824469,
+      0.05677018982837524,
+      0.09750896622348794,
+      0.14371756754773554,
+      0.17856700405063836,
+      0.18715124374897743,
+      0.16650585326213752,
+      0.12827456095733217,
+      0.0908636174926225,
+      0.0661738439888933,
+      0.05247417227775876,
+      0.040373799669029,
+      0.024860244068148418,
+      0.009792797891671439,
+      0.0015256314116441306,
+      0.0015512578862005215,
+      0.006681227216743515,
+      0.013844551648125317,
+      0.022272549546251304,
+      0.03190001686278826,
+      0.0417403855894674,
+      0.050029000047349295,
+      0.05485293377794214,
+      0.054446572508011076,
+      0.047870256929171615,
+      0.03634006256949362,
+      0.0237391502420431,
+      0.014472870957843668
+    ],
+    "without_pivots_formation_grid": [
+      5.804730282891593e-31,
+      1.0386346896812603e-08,
+      2.1249549789536565e-06,
+      3.6880654302212745e-05,
+      0.0002048491641191415,
+      0.000521271967241142,
+      0.0006181453300766907,
+      0.00017678711956453666,
+      0.0002207974677361247,
+      0.0030465843683374723,
+      0.009228697329041288,
+      0.015063504249185991,
+      0.015337678855936723,
+      0.009422940094463308,
+      0.00259114552616974,
+      1.9882095778723806e-06,
+      0.0012022394935056991,
+      0.002229669670993295,
+      0.001350336386504381,
+      0.00017540866051127905,
+      9.10962097598501e-05,
+      0.00045658295243456554,
+      0.00042030057998470845,
+      0.00019661538622554387,
+      0.00017701765792681225,
+      0.0007399704499431762,
+      0.003194740292339193,
+      0.00858420898971396,
+      0.014634338493592572,
+      0.016196155829089832,
+      0.01079010507052137,
+      0.0027887326399112173,
+      0.00023721289833098294,
+      0.007385928022610704,
+      0.02092926376319985,
+      0.032914499447426096,
+      0.03637002040351414,
+      0.029079731591891315,
+      0.014667835910696397,
+      0.0020293513492498673,
+      0.002606940448206869,
+      0.023962553103240334,
+      0.061526886741013545,
+      0.09625403039443509,
+      0.10525708144420572,
+      0.08044628131362574,
+      0.0378805458230167,
+      0.005912284156575482,
+      0.0018834876292717151,
+      0.020103990498217542,
+      0.04115311708743204,
+      0.04986361842260688,
+      0.043974466940619086,
+      0.02985137939210083,
+      0.014715615976552042,
+      0.0034917080874456666,
+      0.00018806590663307012,
+      0.009207461374401472,
+      0.03265018283502839,
+      0.06424669563976289,
+      0.08719792231347828,
+      0.08375343808611505,
+      0.052311213014271996,
+      0.014489463169776798,
+      0.00022430923311681988
+    ],
+    "pivot_on_vs_off_state_trace_distance": 0.8086352481490252,
+    "passes_pr7_thresholds": {
+      "proportional": false,
+      "two_free_units": true
+    },
+    "modes": {
+      "proportional": {
+        "record_transport": {
+          "written": {
+            "partner_first_horizon": 0.8293514561122061,
+            "exterior_first_horizon": 0.25078863417691954,
+            "partner_three_horizons": 0.8293514561122061,
+            "exterior_three_horizons": 0.49563132432764423
+          },
+          "all_free": {
+            "partner_first_horizon": 0.24990268179130237,
+            "exterior_first_horizon": 0.4998053635826049,
+            "partner_three_horizons": 0.24990268179130237,
+            "exterior_three_horizons": 0.4998053635826049
+          },
+          "same_bonds_erased": {
+            "partner_first_horizon": 0.12615116327128634,
+            "exterior_first_horizon": 0.2513207217481159,
+            "partner_three_horizons": 0.24760992831775702,
+            "exterior_three_horizons": 0.49321207055944716
+          },
+          "inferred_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "site_access_matrix_first_horizon": [
+            [
+              1.000000000000003,
+              0.8293514561122062,
+              0.12539431708845902,
+              0.12539431708846055
+            ],
+            [
+              0.8293514561122062,
+              1.0000000000000027,
+              0.12539431708846077,
+              0.12539431708845877
+            ],
+            [
+              0.1253943170884591,
+              0.1253943170884608,
+              1.0000000000000018,
+              0.8293514561122056
+            ],
+            [
+              0.12539431708846066,
+              0.12539431708845886,
+              0.8293514561122056,
+              1.0000000000000036
+            ]
+          ],
+          "minimum_sampled_record_survival": 0.9366482373433428,
+          "continuous_time_record_survival_bound": 0.8698831451028258,
+          "zero_floor_first_and_restored_orders": [
+            1,
+            1
+          ],
+          "unselected_uniform_source": {
+            "complete_record": 0.18303182069056043,
+            "record_and_partner_arrival": 0.11306741071360665,
+            "record_and_exterior_arrival": 0.04700193614124353
+          }
+        },
+        "bond_exchange": {
+          "written": {
+            "partner_first_horizon": 0.6306902839195956,
+            "exterior_first_horizon": 0.5010718823487972,
+            "partner_three_horizons": 0.6331325742910333,
+            "exterior_three_horizons": 0.533474929714223
+          },
+          "all_free": {
+            "partner_first_horizon": 0.25001136029211035,
+            "exterior_first_horizon": 0.5000227205842207,
+            "partner_three_horizons": 0.2530098598414608,
+            "exterior_three_horizons": 0.5060197196829221
+          },
+          "same_bonds_erased": {
+            "partner_first_horizon": 0.6304438552065236,
+            "exterior_first_horizon": 0.5004085322180785,
+            "partner_three_horizons": 0.6356519778129321,
+            "exterior_three_horizons": 0.5158057069859278
+          },
+          "inferred_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "site_access_matrix_first_horizon": [
+            [
+              1.0000000000000018,
+              0.6306902839195949,
+              0.2505359411743985,
+              0.2505359411743981
+            ],
+            [
+              0.6306902839195949,
+              1.0000000000000022,
+              0.2505359411743979,
+              0.25053594117439854
+            ],
+            [
+              0.25053594117439865,
+              0.2505359411743981,
+              0.9999999999999969,
+              0.6306902839195911
+            ],
+            [
+              0.2505359411743982,
+              0.25053594117439854,
+              0.6306902839195911,
+              0.9999999999999964
+            ]
+          ],
+          "minimum_sampled_record_survival": 0.8242037829865813,
+          "continuous_time_record_survival_bound": 0.7686811468494682,
+          "zero_floor_first_and_restored_orders": [
+            1,
+            1
+          ],
+          "unselected_uniform_source": {
+            "complete_record": 0.18079843677414897,
+            "record_and_partner_arrival": 0.045585169162309286,
+            "record_and_exterior_arrival": 0.08964278445206897
+          }
+        }
+      },
+      "two_free_units": {
+        "record_transport": {
+          "written": {
+            "partner_first_horizon": 0.9991478817676813,
+            "exterior_first_horizon": 5.211505109973562e-06,
+            "partner_three_horizons": 0.9991478817676813,
+            "exterior_three_horizons": 0.00014260019990098297
+          },
+          "all_free": {
+            "partner_first_horizon": 0.2497784925893456,
+            "exterior_first_horizon": 0.49955698517869107,
+            "partner_three_horizons": 0.2497784925893456,
+            "exterior_three_horizons": 0.49955698517869107
+          },
+          "same_bonds_erased": {
+            "partner_first_horizon": 0.0016907012539611826,
+            "exterior_first_horizon": 6.048021636834661e-06,
+            "partner_three_horizons": 0.010941113767338556,
+            "exterior_three_horizons": 0.00015329608337927829
+          },
+          "inferred_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "site_access_matrix_first_horizon": [
+            [
+              0.9999999999999976,
+              0.9991478817676803,
+              2.605752554986298e-06,
+              2.6057525549872645e-06
+            ],
+            [
+              0.9991478817676803,
+              0.9999999999999982,
+              2.6057525549872086e-06,
+              2.6057525549861917e-06
+            ],
+            [
+              2.605752554986191e-06,
+              2.6057525549872276e-06,
+              1.0,
+              0.9991478817676823
+            ],
+            [
+              2.6057525549874106e-06,
+              2.605752554986022e-06,
+              0.9991478817676823,
+              0.9999999999999998
+            ]
+          ],
+          "minimum_sampled_record_survival": 0.8869707244790873,
+          "continuous_time_record_survival_bound": 0.8698831451028258,
+          "zero_floor_first_and_restored_orders": [
+            3,
+            5
+          ],
+          "unselected_uniform_source": {
+            "complete_record": 0.1795317573455835,
+            "record_and_partner_arrival": 0.17952104240106218,
+            "record_and_exterior_arrival": 8.88926473220452e-07
+          }
+        },
+        "bond_exchange": {
+          "written": {
+            "partner_first_horizon": 0.9966391294836447,
+            "exterior_first_horizon": 0.0030688775700621275,
+            "partner_three_horizons": 0.9966391294836447,
+            "exterior_three_horizons": 0.06673548581578953
+          },
+          "all_free": {
+            "partner_first_horizon": 0.24992342078999913,
+            "exterior_first_horizon": 0.4998468415799871,
+            "partner_three_horizons": 0.24992342078999913,
+            "exterior_three_horizons": 0.4998468415799871
+          },
+          "same_bonds_erased": {
+            "partner_first_horizon": 0.9946151282596891,
+            "exterior_first_horizon": 0.004799680997260951,
+            "partner_three_horizons": 0.9946151282596891,
+            "exterior_three_horizons": 0.06697026367248379
+          },
+          "inferred_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "site_access_matrix_first_horizon": [
+            [
+              1.000000000000003,
+              0.9966391294836447,
+              0.0015344387850310612,
+              0.0015344387850310664
+            ],
+            [
+              0.9966391294836445,
+              1.0000000000000027,
+              0.0015344387850310557,
+              0.0015344387850310553
+            ],
+            [
+              0.00153443878503105,
+              0.001534438785031056,
+              1.0,
+              0.9966391294836429
+            ],
+            [
+              0.0015344387850310594,
+              0.0015344387850310605,
+              0.9966391294836429,
+              1.0000000000000009
+            ]
+          ],
+          "minimum_sampled_record_survival": 0.8457438061791961,
+          "continuous_time_record_survival_bound": 0.7686811468494682,
+          "zero_floor_first_and_restored_orders": [
+            2,
+            3
+          ],
+          "unselected_uniform_source": {
+            "complete_record": 0.18191466924533664,
+            "record_and_partner_arrival": 0.18190666796692295,
+            "record_and_exterior_arrival": 6.787586942095185e-06
+          }
+        }
+      }
+    }
+  },
+  "coherence": {
+    "static_best_for_n_complete_edge_registers": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.6666666666666667
+    ],
+    "return_time": 60.0,
+    "blank_return_coherent": 0.6829098425596395,
+    "blank_return_mixture": 0.2276366141865465,
+    "witness_difference": 0.45527322837309303
+  }
+}
