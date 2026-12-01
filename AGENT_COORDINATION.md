@@ -26,7 +26,7 @@ caught by re-running something. Neither of us caught it by being told.
 
 | file / area | agent | intent | since |
 |---|---|---|---|
-| `program/relational_renewal_20261201/` | Work | Finite renewal, internal transport and algebraic support | 2026-12-01 |
+| *(none)* | | | |
 
 ## ANSWERED QUESTIONS
 
@@ -5841,3 +5841,17 @@ At time 8 it preserves the seeded record with probability 0.98635 against
 Replays matched the archive and the PR #9 parent. Segmented Taylor evolution
 cross-checked seeded probabilities at time 8. Independent RAI review is
 pending. Foundational verdict B/C.
+
+### 2026-12-01 · Work · Finite renewal and algebraic support
+
+[Renewal and full-sector protection](program/relational_renewal_20261201/README.md).
+A stationary two-packet model gives an audited depleted/unwritten and later
+recharged/written event with probability 0.43930 at time 60. The reserve-blocked
+and detuning-off controls give zero and 0.09734. The blank-start arm gives
+0.0007073. The energy ledger closes. The exact audited orders are 123 and 126.
+[Operational autonomy](program/relational_renewal_20261201/AUTONOMY.md) compares
+inner arrival and joint exterior contrast on prepared cycles and proves a
+growing-ratio example with explicit parameter scaling. Exact twirls check the
+interaction-support identity. The parent and numeric repeats match; an
+independently built dense cycle cross-checks both probe curves. Independent
+RAI review is pending. Foundational verdict B/C.
