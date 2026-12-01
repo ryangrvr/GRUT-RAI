@@ -26,7 +26,7 @@ caught by re-running something. Neither of us caught it by being told.
 
 | file / area | agent | intent | since |
 |---|---|---|---|
-| *(none)* | | | |
+| `program/u1_capacity_causality_20261130/` | Work | U1 synthesis, pivot depth and capacity-boundary controls | 2026-11-30 |
 
 ## ANSWERED QUESTIONS
 
