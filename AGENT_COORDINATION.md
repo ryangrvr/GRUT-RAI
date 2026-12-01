@@ -5828,3 +5828,16 @@ includes merger, erased-record, dilution and detuned two-quantum controls.
 Fresh replay matched the archived JSON and PR #8 matched its archive. Direct
 Taylor summation cross-checked both first-horizon exterior probabilities.
 Independent RAI review is pending. Foundational verdict B/C.
+
+### 2026-12-01 · Work · Collective cuts and resource-supported regulation
+
+[Mechanism, replay and scope](program/relational_regulation_20261201/README.md).
+The joint cut bound extends to written saturated regions. A triangle-free
+region benefits from weak-only first opening. Confining carriers and births
+to existing components preserves their partition. The one-packet extension
+conserves energy and reproduces formation, writing and loading from blank.
+At time 8 it preserves the seeded record with probability 0.98635 against
+0.33496 and 0.39763 in the two matched controls; late probe contrast improves.
+Replays matched the archive and the PR #9 parent. Segmented Taylor evolution
+cross-checked seeded probabilities at time 8. Independent RAI review is
+pending. Foundational verdict B/C.
