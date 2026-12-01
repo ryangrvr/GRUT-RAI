@@ -1,0 +1,263 @@
+{
+  "software": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "constituent_partitions": {
+    "isolated_clique_energy_multiplicities": {
+      "0": 2,
+      "1": 9,
+      "3": 5
+    },
+    "number_of_partitions": 35,
+    "total_singlet_dimension": 14,
+    "projector_sum_multiplier_on_total_singlet": 10,
+    "projector_sum_residual": 1.467026048210579e-14,
+    "alternative_partitions": {
+      "3": {
+        "principal_cosines": [
+          0.4999999999999999,
+          0.4999999999999999,
+          0.4999999999999998,
+          0.49999999999999956
+        ],
+        "intersection_dimension": 0,
+        "spin_only_trace_distance": 0.8660254037844387,
+        "with_orthogonal_occupation_record": 1.0
+      },
+      "2": {
+        "principal_cosines": [
+          1.0,
+          0.33333333333333354,
+          9.187007104298973e-20,
+          0.0
+        ],
+        "intersection_dimension": 1,
+        "spin_only_trace_distance": 0.7357022603955158,
+        "with_orthogonal_occupation_record": 1.0
+      }
+    },
+    "physical_logical_Z": [
+      [
+        0.9999999999999996,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "physical_logical_X": [
+      [
+        0.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        0.0
+      ]
+    ]
+  },
+  "historical_recovery": {
+    "physical_writer_and_packet_dimension": 1360,
+    "one_packet_lift_residual": 8.881784197001252e-16,
+    "damaged_target": "established, with no written label",
+    "responses": {
+      "0": {
+        "8": {
+          "charged_label_probabilities": [
+            0.15237799779730116,
+            9.496628307274888e-29
+          ],
+          "bank_bare_energy": 0.6096612091406817,
+          "donor_bare_energy": 3.3903387908593183,
+          "total_energy": 3.999999999999992
+        },
+        "12": {
+          "charged_label_probabilities": [
+            0.1725047532374654,
+            1.0578602717802739e-29
+          ],
+          "bank_bare_energy": 0.6901875886845652,
+          "donor_bare_energy": 3.309812411315435,
+          "total_energy": 3.9999999999999964
+        }
+      },
+      "1": {
+        "8": {
+          "charged_label_probabilities": [
+            5.127154599305897e-30,
+            0.15237799779730193
+          ],
+          "bank_bare_energy": 0.6096612091406848,
+          "donor_bare_energy": 3.390338790859315,
+          "total_energy": 4.000000000000005
+        },
+        "12": {
+          "charged_label_probabilities": [
+            6.717720933165831e-30,
+            0.17250475323746148
+          ],
+          "bank_bare_energy": 0.6901875886845495,
+          "donor_bare_energy": 3.3098124113154506,
+          "total_energy": 3.9999999999999933
+        }
+      }
+    },
+    "matched_two_history_controls": {
+      "8": {
+        "correct_backup": {
+          "correct_and_charged": 0.15237799779730155,
+          "wrong_and_charged": 0.0
+        },
+        "inverted_backup": {
+          "correct_and_charged": 0.0,
+          "wrong_and_charged": 0.15237799779730155
+        },
+        "mixed_backup": {
+          "correct_and_charged": 0.07618899889865077,
+          "wrong_and_charged": 0.07618899889865077
+        }
+      },
+      "12": {
+        "correct_backup": {
+          "correct_and_charged": 0.17250475323746345,
+          "wrong_and_charged": 0.0
+        },
+        "inverted_backup": {
+          "correct_and_charged": 0.0,
+          "wrong_and_charged": 0.17250475323746345
+        },
+        "mixed_backup": {
+          "correct_and_charged": 0.08625237661873172,
+          "wrong_and_charged": 0.08625237661873172
+        }
+      }
+    },
+    "exact_lift_of_parent_renewal": {
+      "correct_label_and_audit_at_60_written_start": 0.43930065200507734,
+      "correct_label_and_audit_at_60_blank_start": 0.000707279269920647,
+      "wrong_label_and_audit": 0.0
+    }
+  },
+  "virtual_contacts": {
+    "one_contact": {
+      "complement_dimension": 52,
+      "code_dimension": 4,
+      "mixed_ZZ_Taylor_coefficients": {
+        "2": 1.1102230246251565e-16,
+        "3": 0.0,
+        "4": 2.220446049250313e-16,
+        "5": 0.0,
+        "6": 3.3306690738754696e-16,
+        "7": 0.0,
+        "8": 1.3322676295501878e-15
+      },
+      "finite_stage_rates": {
+        "0.125": {
+          "minimum_complement_energy": 0.8033788049739815,
+          "exact_schur_mixed_ZZ": 8.673617379884035e-19,
+          "mixed_ZZ_divided_by_stage_rate_to_eighth": 1.4551915228366852e-11
+        },
+        "0.08333333333333333": {
+          "minimum_complement_energy": 0.8618657927152577,
+          "exact_schur_mixed_ZZ": 1.3010426069826053e-18,
+          "mixed_ZZ_divided_by_stage_rate_to_eighth": 5.594245067186424e-10
+        },
+        "0.0625": {
+          "minimum_complement_energy": 0.8909891295926934,
+          "exact_schur_mixed_ZZ": 6.505213034913027e-19,
+          "mixed_ZZ_divided_by_stage_rate_to_eighth": 2.7939677238464355e-09
+        }
+      }
+    },
+    "two_contacts": {
+      "complement_dimension": 220,
+      "code_dimension": 4,
+      "mixed_ZZ_Taylor_coefficients": {
+        "2": 1.1102230246251565e-16,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 4.440892098500626e-16,
+        "7": 0.0,
+        "8": -0.027972818203314986
+      },
+      "finite_stage_rates": {
+        "0.125": {
+          "minimum_complement_energy": 0.7837170362694372,
+          "exact_schur_mixed_ZZ": -2.084799563886741e-09,
+          "mixed_ZZ_divided_by_stage_rate_to_eighth": -0.034977132600033656
+        },
+        "0.08333333333333333": {
+          "minimum_complement_energy": 0.8533847954156826,
+          "exact_schur_mixed_ZZ": -7.17482236817224e-11,
+          "mixed_ZZ_divided_by_stage_rate_to_eighth": -0.03085042290365438
+        },
+        "0.0625": {
+          "minimum_complement_energy": 0.8863208478361179,
+          "exact_schur_mixed_ZZ": -6.8798773102118904e-12,
+          "mixed_ZZ_divided_by_stage_rate_to_eighth": -0.029548848047852516
+        }
+      }
+    },
+    "mixed_low_spectral_rate_at_t_1_over_8": -1.6751739925768838e-09,
+    "labeled_low_levels": [
+      -0.031258432905334296,
+      -0.03125842786276707,
+      -0.03125842786276731,
+      -0.03125842952089605
+    ],
+    "full_readout_time": 468845724.0129948,
+    "one_contact_full_readout": {
+      "swap_13_and_swap_14_commutator_norms": [
+        1.2309582466162403e-07,
+        2.8493997343891206e-07
+      ],
+      "worst_case_code_leakage": 0.039682660735903715
+    },
+    "two_contact_full_readout": {
+      "swap_13_and_swap_14_commutator_norms": [
+        1.471475208241404,
+        1.471475483251871
+      ],
+      "worst_case_code_leakage": 0.09817014903903322
+    }
+  },
+  "fixed_rate_protection": {
+    "logical_Ising_coupling": 1.0,
+    "logical_transverse_field": 0.5,
+    "probe": "normalized end-mode history operator",
+    "sizes": {
+      "2": {
+        "commutator_norm": 0.4472135954999579,
+        "time_lower_bound_for_one_percent_history_flip": 0.447213595499958,
+        "direct_matrix_residual": 0.0
+      },
+      "4": {
+        "commutator_norm": 0.10846522890932808,
+        "time_lower_bound_for_one_percent_history_flip": 1.8439088914585777,
+        "direct_matrix_residual": 1.2412670766236366e-16
+      },
+      "6": {
+        "commutator_norm": 0.02706659809803834,
+        "time_lower_bound_for_one_percent_history_flip": 7.389181280764467,
+        "direct_matrix_residual": 2.562698013883117e-16
+      },
+      "8": {
+        "commutator_norm": 0.006765875086793227,
+        "time_lower_bound_for_one_percent_history_flip": 29.560108254199616,
+        "direct_matrix_residual": 5.275411186573563e-16
+      },
+      "16": {
+        "commutator_norm": 2.6428997921303018e-05,
+        "time_lower_bound_for_one_percent_history_flip": 7567.445447441297
+      },
+      "32": {
+        "commutator_norm": 4.0327450436746636e-10,
+        "time_lower_bound_for_one_percent_history_flip": 495940104.90124786
+      }
+    }
+  }
+}
