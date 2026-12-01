@@ -5801,3 +5801,17 @@ Uniform weak links keep the whole connected. Erasure, free-channel and
 virtual-transition controls passed. A fresh replay matched the result JSON.
 Builder verification is complete. Independent RAI review is pending.
 Shared scalable geometry remains open. Verdict B/C.
+
+### 2026-11-30 · Work · U₁ capacity, boundaries and causal continuity
+
+[Candidate ledger and replay](program/u1_capacity_causality_20261130/README.md).
+In the 249-state capacity-two organization model, unmarked pairing meets the
+declared boundary criteria when the free probe channel requires two units.
+Proportional free availability fails the bounded-horizon criteria. The
+[tree analysis](program/u1_capacity_causality_20261130/CAUSALITY.md) derives
+scheduled depth scaling at capacities two, three and four, and keeps stationary
+Taylor order separate from finite-threshold transport. The convex penalty
+admits a constant-height one-defect connector. The replay matches its JSON
+and the parent PR #7 replay matches. A separate matrix-exponential solver
+cross-checks formation and receiver probabilities. Independent RAI review is
+pending. Foundational verdict B/C.
