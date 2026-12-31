@@ -1,0 +1,201 @@
+{
+ "chosen": {
+  "inputs": {
+   "mixed": 90.0,
+   "meet": 1.3,
+   "mdark": 1.75e-09,
+   "mnu": 0.05,
+   "h": 0.6826,
+   "omb": 0.02243
+  },
+  "checks": [
+   {
+    "name": "there is a burst with enough steps",
+    "value": 51.96868589615653,
+    "ok": true,
+    "want": "> 50"
+   },
+   {
+    "name": "slant, sky alone (0.9682 +- 0.0032)",
+    "value": 0.9715030440532161,
+    "ok": true,
+    "want": "within 3 sigma"
+   },
+   {
+    "name": "slant, with galaxies (0.9728 +- 0.0029)",
+    "value": 0.9715030440532161,
+    "ok": true,
+    "want": "within 3 sigma"
+   },
+   {
+    "name": "long ripples",
+    "value": 0.004918407465201339,
+    "ok": true,
+    "want": "< 0.034"
+   },
+   {
+    "name": "kinds of neutrinos (2.99 +- 0.07)",
+    "value": 3.105798675956042,
+    "ok": true,
+    "want": "within 2 sigma"
+   },
+   {
+    "name": "it begins to swing after there is heat (GeV)",
+    "value": 1.1159949444271624,
+    "ok": true,
+    "want": "< heat"
+   },
+   {
+    "name": "dark matter made by the burst, share (0.264)",
+    "value": 0.2579641338173341,
+    "ok": true,
+    "want": "within 0.013"
+   },
+   {
+    "name": "size of the spots in the oldest light, in hundredths of a radian (1.0411)",
+    "value": 1.039678323274554,
+    "ok": true,
+    "want": "within 0.01"
+   },
+   {
+    "name": "age, thousand million years (13.80)",
+    "value": 13.709825068328014,
+    "ok": true,
+    "want": "within 0.15"
+   },
+   {
+    "name": "matter outweighs light before atoms form",
+    "value": 3396.2355921862977,
+    "ok": true,
+    "want": "> 1092"
+   }
+  ],
+  "burst": {
+   "e": 90.0,
+   "k": 1.3,
+   "heat": 40153787887.097305,
+   "ns": 0.9715030440532161,
+   "r": 0.004918407465201339,
+   "steps": 51.96868589615653,
+   "H": 17384241249881.176,
+   "m": 35126167277122.312,
+   "q": 1.0006044364753337,
+   "N": 3.105798675956042,
+   "grow": 2030.8782398636492,
+   "dark": 1.8370193011494383e-09
+  }
+ },
+ "not_chosen": {
+  "inputs": {
+   "mixed": 1000000.0,
+   "meet": 1.3,
+   "mdark": 1.75e-09,
+   "mnu": 0.05,
+   "h": 0.6826,
+   "omb": 0.02243
+  },
+  "checks": [
+   {
+    "name": "there is a burst with enough steps",
+    "value": 51.872585884076244,
+    "ok": true,
+    "want": "> 50"
+   },
+   {
+    "name": "slant, sky alone (0.9682 +- 0.0032)",
+    "value": 0.9629212100196064,
+    "ok": true,
+    "want": "within 3 sigma"
+   },
+   {
+    "name": "slant, with galaxies (0.9728 +- 0.0029)",
+    "value": 0.9629212100196064,
+    "ok": false,
+    "want": "within 3 sigma"
+   },
+   {
+    "name": "long ripples",
+    "value": 0.003909914089693491,
+    "ok": true,
+    "want": "< 0.034"
+   },
+   {
+    "name": "kinds of neutrinos (2.99 +- 0.07)",
+    "value": 3.1058063054221474,
+    "ok": true,
+    "want": "within 2 sigma"
+   },
+   {
+    "name": "it begins to swing after there is heat (GeV)",
+    "value": 1.1159949444271624,
+    "ok": true,
+    "want": "< heat"
+   },
+   {
+    "name": "dark matter made by the burst, share (0.264)",
+    "value": 0.2252962227957404,
+    "ok": false,
+    "want": "within 0.013"
+   },
+   {
+    "name": "size of the spots in the oldest light, in hundredths of a radian (1.0411)",
+    "value": 1.022516016911589,
+    "ok": false,
+    "want": "within 0.01"
+   },
+   {
+    "name": "age, thousand million years (13.80)",
+    "value": 14.144368583825091,
+    "ok": false,
+    "want": "within 0.15"
+   },
+   {
+    "name": "matter outweighs light before atoms form",
+    "value": 3035.3031749296047,
+    "ok": true,
+    "want": "> 1091"
+   }
+  ],
+  "burst": {
+   "e": 1000000.0,
+   "k": 1.3,
+   "heat": 33968497598.13184,
+   "ns": 0.9629212100196064,
+   "r": 0.003909914089693491,
+   "steps": 51.872585884076244,
+   "H": 15499835723325.602,
+   "m": 31419344744457.414,
+   "q": 12.483769641339896,
+   "N": 3.1058063054221474,
+   "grow": 2231.1859123187046,
+   "dark": 2.408377458430499e-09
+  }
+ },
+ "notices": {
+  "mixed piece 1000": [
+   "slant, with galaxies (0.9728 +- 0.0029)",
+   "dark matter made by the burst, share (0.264)",
+   "size of the spots in the oldest light, in hundredths of a radian (1.0411)",
+   "age, thousand million years (13.80)"
+  ],
+  "no mixed piece": [
+   "there is a burst with enough steps"
+  ],
+  "dark weight four times as large": [
+   "dark matter made by the burst, share (0.264)",
+   "size of the spots in the oldest light, in hundredths of a radian (1.0411)",
+   "age, thousand million years (13.80)"
+  ],
+  "Higgs relation meets the turning half as strongly": [
+   "kinds of neutrinos (2.99 +- 0.07)"
+  ],
+  "neutrinos a million million times heavier": [
+   "kinds of neutrinos (2.99 +- 0.07)",
+   "size of the spots in the oldest light, in hundredths of a radian (1.0411)"
+  ],
+  "twice as much ordinary matter": [
+   "size of the spots in the oldest light, in hundredths of a radian (1.0411)",
+   "age, thousand million years (13.80)"
+  ]
+ }
+}

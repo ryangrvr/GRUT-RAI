@@ -1,0 +1,16 @@
+{
+ "kinds": {
+  "('stays', 'single', -1.0)": 2,
+  "('moves', 'single', -1.0)": 2,
+  "('stays', 'single', 0.0)": 2,
+  "('stays', 'triple', -0.33)": 6,
+  "('moves', 'single', 0.0)": 2,
+  "('moves', 'triple', -0.33)": 6,
+  "('stays', 'triple', 0.67)": 6,
+  "('moves', 'triple', 0.67)": 6
+ },
+ "mass": [
+  2,
+  64
+ ]
+}

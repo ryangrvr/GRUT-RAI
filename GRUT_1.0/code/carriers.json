@@ -1,0 +1,35 @@
+{
+ "count": [
+  1,
+  0
+ ],
+ "one carrier, like light": [
+  8,
+  1,
+  1
+ ],
+ "three that turn each other, like the weak force": [
+  192,
+  1,
+  1
+ ],
+ "these three and one more": [
+  480,
+  17,
+  2
+ ],
+ "three that do not turn each other": [
+  192,
+  27,
+  9
+ ],
+ "waves": 2,
+ "sign 1": [
+  false,
+  false
+ ],
+ "sign -1": [
+  true,
+  true
+ ]
+}

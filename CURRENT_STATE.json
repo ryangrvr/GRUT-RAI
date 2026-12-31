@@ -2,13 +2,25 @@
  "record": "CURRENT_STATE",
  "schema_version": 1,
  "nature": "machine-readable source of truth for the project's CURRENT boundary. Hand-maintained; the current-boundary blocks in STATE.md and README.md are RENDERED from this file by provenance/emit_current_state.py and checked by provenance/test_current_state_sync.py. Historical banners in those files are not rewritten. This file asserts nothing beyond the records it cites.",
- "as_of_date": "2026-09-30",
+ "as_of_date": "2026-12-31",
  "canonical_repository": "ryangrvr/grut-rai",
  "active_research_branch": "master-w25bu9",
  "head_commit_at_sync": {
-  "commit": "c7f6220",
-  "subject": "release packaging final",
+  "commit": "b935099",
+  "subject": "publication recorded, DOI 10.5281/zenodo.23069654",
   "note": "The last commit whose state this file records. The commit that adds or updates this file is its descendant; `git log -1 -- CURRENT_STATE.json` gives that commit."
+ },
+ "current_theory": {
+  "name": "GRUT 1.0",
+  "frozen": "2026-12-31",
+  "folder": "GRUT_1.0/README.md",
+  "record": "GRUT_1_0_ADOPTION_01.md",
+  "source_repository": "ryangrvr/TestingGRUT",
+  "source_commit": "18e0aac3fb9e1ff0392826db80e436990a2ef44c",
+  "authority": "owner direction 2026-12-31",
+  "standing": "working theory on known laws, not a theory of everything; zero confirmed novel predictions",
+  "check": "30 of 30 links hold, 672 of 672 wrong values caught (GRUT_1.0/code/whole.py)",
+  "relation_to_earlier_records": "a new form; does not rest on provenance/claims.json, and no earlier verdict is overturned"
  },
  "branch_roles": {
   "master-w25bu9": {
@@ -29,7 +41,8 @@
    "role": "EXPERIMENTAL_TESTING_REPOSITORY_NOT_CANONICAL_LEVEL0_STATE",
    "kind": "separate repository, not a branch of this one",
    "authority": "owner direction 2026-09-29",
-   "evidence": "GRUT_PROGRAM_CLOSURE_01.md (TestingGRUT master at ceeecd9)"
+   "evidence": "GRUT_PROGRAM_CLOSURE_01.md (TestingGRUT master at ceeecd9)",
+   "qualifier": "workshop and source of GRUT 1.0 (owner direction 2026-12-31, GRUT_1_0_ADOPTION_01.md); its role towards Level-0 is unchanged"
   },
   "other_remote_branches": {
    "role": "NOT_RULED",
@@ -51,7 +64,9 @@
   "software_concept_doi": "10.5281/zenodo.18993689",
   "snapshot_source_commit": "c7f6220",
   "snapshot_date": "2026-09-30",
-  "not_yet_on_public_face": [],
+  "not_yet_on_public_face": [
+   "GRUT 1.0 (GRUT_1.0/, frozen 2026-12-31; not deposited, the owner decides)"
+  ],
   "cadence_rule": "the repo record stays canonical and current; Zenodo versions are batched and published by the owner when ready (STATE.md, 2026-09-27 boundary)",
   "pending_release": "NONE. The 2026-09-30 working-theory release is DEPOSITED: DOI 10.5281/zenodo.23069654 (owner-reported, 2026-09-30). Deeper campaign records are reached through the cited repository snapshot.",
   "release_title": "GRUT Working Theory: Certified Structure, Conditional Emergence, and Open Primitives",
@@ -459,7 +474,7 @@
  },
  "hard_stop": {
   "active": true,
-  "note": "Publication recorded (DOI 10.5281/zenodo.23069654). The SYN cycle is closed. Per SYN1_OWNER_RULING_02.md §10 the next scientific campaign is the owner's separate choice; nothing is opened. Preserved leading option: the faithful-representation audit."
+  "note": "Publication recorded (DOI 10.5281/zenodo.23069654). The SYN cycle is closed. Per SYN1_OWNER_RULING_02.md §10 the next scientific campaign is the owner's separate choice; nothing is opened. Preserved leading option: the faithful-representation audit. GRUT 1.0 was built in TestingGRUT and brought here at the owner's direction of 2026-12-31; the stop on the Level-0 line stays."
  },
  "accepted_findings_pointer": {
   "note": "Accepted findings live in their ruled records; this is an index, not a restatement.",

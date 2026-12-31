@@ -24,11 +24,15 @@ def render(s):
     hs = s["hard_stop"]
     stop = ("**HARD STOP active** — " if hs["active"] else "No hard stop active. ") + hs["note"]
     prb = s["public_record_boundary"]
+    ct = s["current_theory"]
     lines = [
         BEGIN,
         f"> **CURRENT BOUNDARY {s['as_of_date']} — source of truth: [`CURRENT_STATE.json`](CURRENT_STATE.json).**",
         f"> Canonical repository `{s['canonical_repository']}`; active research branch "
         f"`{s['active_research_branch']}` (state recorded through `{s['head_commit_at_sync']['commit']}`).",
+        f"> - **Current theory:** {ct['name']}, frozen {ct['frozen']} ([`{ct['folder']}`]({ct['folder']}); record "
+        f"[`{ct['record']}`]({ct['record']}); source `{ct['source_repository']}` at `{ct['source_commit'][:8]}`). "
+        f"{ct['standing'][0].upper() + ct['standing'][1:]}. The lines below are the standing of the earlier forms.",
         f"> - **v4:** {s['program_status']['v4']['status']} (`{s['program_status']['v4']['record']}`).",
         f"> - **GR2:** {s['program_status']['gr2']['status']} (`{s['program_status']['gr2']['ruling']}`).",
         f"> - **Level-0:** {l0['status']}. The L0-1 formulability floor is **{fl['status']}** "

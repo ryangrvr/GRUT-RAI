@@ -1,0 +1,55 @@
+{
+ "added": 1,
+ "all": 45,
+ "sign = \"times u\"": {
+  "inside before": [
+   -1.0,
+   -0.33333333333333287
+  ],
+  "outside before": [
+   1.457167719820518e-16,
+   -0.666666666666667
+  ],
+  "inside after": [
+   6.245004513516506e-17,
+   0.6666666666666665
+  ],
+  "outside after": [
+   1.0000000000000004,
+   0.3333333333333333
+  ]
+ },
+ "sign seen through the mirror": {
+  "inside before": [
+   -1.0,
+   -0.33333333333333287
+  ],
+  "outside before": [
+   -1.457167719820518e-16,
+   0.666666666666667
+  ],
+  "inside after": [
+   6.245004513516506e-17,
+   0.6666666666666665
+  ],
+  "outside after": [
+   -1.0000000000000004,
+   -0.3333333333333333
+  ]
+ },
+ "the two inner singles only": [
+  12,
+  {
+   "9": 200
+  }
+ ],
+ "all that keep the mirrored sign": [
+  15,
+  {
+   "9": 200
+  }
+ ],
+ "left": 12,
+ "relation": 4,
+ "massless": 9
+}

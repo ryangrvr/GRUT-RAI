@@ -1,0 +1,16 @@
+{
+ "only: after = change . before is portable": 28,
+ "before and after carried alike": 21,
+ "and the same sign for states and changes (the review)": 9,
+ "one rule for all three (changes of changes too)": 8,
+ "before and after may differ, one sign for all three": 10,
+ "and one state that always comes back unchanged": 9,
+ "charges": {
+  "change, single": "1",
+  "change, triple": "-1/3",
+  "before, single": "-1",
+  "before, triple": "-1/3",
+  "after, single": "0",
+  "after, triple": "2/3"
+ }
+}

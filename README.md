@@ -1,14 +1,35 @@
 # GRUT-RAI
 
+## GRUT 1.0: start here
+
+**Grand Responsive Universe Theory.** *One law, one beginning, a list of what it cannot say, and three numbers by which it can fail.* Frozen on 31 December 2026.
+
+> **There is nothing but one thing, and it is related to nothing but itself.** *Two lines are enough to write that down:* **0 = 1 − 1** and **1 = 1 × 1 × 1 × …**
+
+| Read | For |
+|---|---|
+| **[The theory](GRUT_1.0/THEORY.md)** | What is assumed, what follows, the law in one line, and what is missing |
+| **[What it foretells](GRUT_1.0/PREDICTIONS.md)** | Three numbers, and what would refute them |
+| **[The textbook](GRUT_1.0/TEXTBOOK.pdf)** | The whole story from the beginning until today, in plain words |
+| **[Check it yourself](GRUT_1.0/README.md#check-it-yourself)** | One program checks every link, and then itself. *Less than a minute* |
+
+- **It is a working theory on known laws, and not a theory of everything.** *It does not say why there are three families, why matter was left over, or its 35 numbers*
+- **Nothing of its own has been confirmed**
+
+*Everything below is how the program got here: earlier forms of the theory, with their registers, verdicts and mistakes. They keep the scope that they had. [How 1.0 stands to them.](GRUT_1_0_ADOPTION_01.md)*
+
+---
+
 <!-- CURRENT-STATE:BEGIN (rendered from CURRENT_STATE.json by provenance/emit_current_state.py; do not edit by hand) -->
-> **CURRENT BOUNDARY 2026-09-30 — source of truth: [`CURRENT_STATE.json`](CURRENT_STATE.json).**
-> Canonical repository `ryangrvr/grut-rai`; active research branch `master-w25bu9` (state recorded through `c7f6220`).
+> **CURRENT BOUNDARY 2026-12-31 — source of truth: [`CURRENT_STATE.json`](CURRENT_STATE.json).**
+> Canonical repository `ryangrvr/grut-rai`; active research branch `master-w25bu9` (state recorded through `b935099`).
+> - **Current theory:** GRUT 1.0, frozen 2026-12-31 ([`GRUT_1.0/README.md`](GRUT_1.0/README.md); record [`GRUT_1_0_ADOPTION_01.md`](GRUT_1_0_ADOPTION_01.md); source `ryangrvr/TestingGRUT` at `18e0aac3`). Working theory on known laws, not a theory of everything; zero confirmed novel predictions. The lines below are the standing of the earlier forms.
 > - **v4:** DEPOSITED_CLOSED (`V4_DEPOSIT_01.md`).
 > - **GR2:** GRAVITY_UNDERDETERMINED (`GR2_SYNTHESIS_OWNER_RULING_01.md`).
 > - **Level-0:** OPEN. The L0-1 formulability floor is **COMPLETE** (`L0_1_FLOOR_DEPOSIT_01.md`): O-1 CLASS-SPLIT · O-2 FALSIFIED · O-3 DISCHARGED · O-4 CLASS-SPLIT · O-5 DISCHARGED · O-6 FALSIFIED · O-7 FALSIFIED. Never cite a label without its scope (deposit §2).
 > - **Post-floor:** POST-FLOOR CHAIN DEPOSITED (L0_POSTFLOOR_DEPOSIT_01.md): earned classical substrate -> NONUNIQUE-LIFT -> lift selection IRREDUCIBLE/SUPPLIED; new physics runs: NONE; next campaign is the owner's choice.
-> - **Hard stop:** **HARD STOP active** — Publication recorded (DOI 10.5281/zenodo.23069654). The SYN cycle is closed. Per SYN1_OWNER_RULING_02.md §10 the next scientific campaign is the owner's separate choice; nothing is opened. Preserved leading option: the faithful-representation audit.
-> - **Public record:** paper DOI 10.5281/zenodo.23069654 — "GRUT Working Theory: Certified Structure, Conditional Emergence, and Open Primitives" (release commit `c7f6220`, content boundary `404f2cd`, 2026-09-30). Prior version: DOI 10.5281/zenodo.22983638 (snapshot 6abbf31, 2026-09-26, with the dated update of 2026-09-27 carrying the 2026-09-28 stop).
+> - **Hard stop:** **HARD STOP active** — Publication recorded (DOI 10.5281/zenodo.23069654). The SYN cycle is closed. Per SYN1_OWNER_RULING_02.md §10 the next scientific campaign is the owner's separate choice; nothing is opened. Preserved leading option: the faithful-representation audit. GRUT 1.0 was built in TestingGRUT and brought here at the owner's direction of 2026-12-31; the stop on the Level-0 line stays.
+> - **Public record:** paper DOI 10.5281/zenodo.23069654 — "GRUT Working Theory: Certified Structure, Conditional Emergence, and Open Primitives" (release commit `c7f6220`, content boundary `404f2cd`, 2026-09-30). Prior version: DOI 10.5281/zenodo.22983638 (snapshot 6abbf31, 2026-09-26, with the dated update of 2026-09-27 carrying the 2026-09-28 stop). Not yet on the public face: GRUT 1.0 (GRUT_1.0/, frozen 2026-12-31; not deposited, the owner decides).
 > - **Branches:** `master-w25bu9` = CURRENT_RESEARCH_LINE; `master` = HISTORICAL_BASE; `adjudicator-track` = ARCHIVED_ADJUDICATION_PROVENANCE; `TestingGRUT` = EXPERIMENTAL_TESTING_REPOSITORY_NOT_CANONICAL_LEVEL0_STATE; all other branches: role not ruled.
 > - **Successors:** S-1; S-2; S-3; S-4; S-5; S-6; S-7; S-8 (`L0_1_FLOOR_SUCCESSOR_LIST.md`); S-7/S-8 are local follow-ups, not the priority front.
 >
