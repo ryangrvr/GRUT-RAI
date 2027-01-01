@@ -1885,7 +1885,7 @@ Every number that we have calculated comes from a short program that anyone can 
 
 This book and its programs have the DOI [10.5281/zenodo.25857351](https://doi.org/10.5281/zenodo.25857351). The newest version, and everything that was published under the name GRUT before, is at [10.5281/zenodo.19803663](https://doi.org/10.5281/zenodo.19803663). Earlier forms of GRUT rest on other foundations. This book does not use them, and what was found about them there still holds.
 
-**How it was made.** The research is directed by the author. AI systems did the calculations, the programs, the drafts and the mutual review under this direction, and the exchange is public. The reviewer named in Part IV refuted and corrected many steps on the way, but has not read this version as a whole. Right after it was published, a first review came in. It pointed out four places that were not exact enough, and they are corrected in this copy. There has been no peer review. The book may be used by anyone who names it (CC BY 4.0).
+**How it was made.** The research is directed by the author. AI systems did the calculations, the programs, the drafts and the mutual review under this direction, and the exchange is public. The reviewer named in Part IV refuted and corrected many steps on the way, but has not read this version as a whole. No one from outside has peer-reviewed this work. The book may be used by anyone who names it (CC BY 4.0).
 
 ### Words
 

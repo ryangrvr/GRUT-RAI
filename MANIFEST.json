@@ -1,7 +1,7 @@
 {
  "source": "ryangrvr/TestingGRUT",
  "version": "1",
- "commit": "332940dfdffd35d468fc45f2910a93befb2e04a5",
+ "commit": "472ebc05e35344de9510c9e074ff76cf39b663e3",
  "check_commit": "7e024ac785a947937aa2dc36d8dbc7b41e7b5d1b",
  "files": {
   "code/arrow.json": "1cf3b4acf09b8cd78827c786ff8855efbb12c77dd6f074baf555887179a8e47e",
@@ -150,8 +150,8 @@
   "check/stays.py": "b4c3d43afc3ee0c31c2b51c96f269021702fe4708be554d40c97635403f61f69",
   "check/stays.txt": "f618b140345b6909a99dc81417a065c7fbd81adcf26b2d8f563eba9993306aae",
   "check/shake_again.txt": "36c323c65d04c7423db163e8c4facc58e5cff92e180f1b93b92f241e6d34c4c8",
-  "BOOK.pdf": "0cae1da47100406ca1ece50b06aa988c7394ddbc54c6d8ef1e43610078861a5c",
-  "book/GRUT_V1.md": "35f47a311acf0b80bd6070e67d1cf394a19476f5727e027996de95ff33590bea",
+  "BOOK.pdf": "fb8179ef9ae15d2918ea05517dace90d600c88bdc439caa8e04ac15e500f5638",
+  "book/GRUT_V1.md": "bb53c4d9632dc7831b363789b44796913dd504ca4568309ed317f59ee67b02c7",
   "book/GRUT_V1.css": "c78a25716f2224020406142d0fb2be24b09ba4939ed67db7a4f54e9a488d4edb",
   "book/print.css": "9502307b39fa2e801f841933b139842744ffc926746fe60ac20ac8e034d1c8ec",
   "book/build_pdf.sh": "56072f074c211e92e21ca617fb9850af4816239832b1c035279dfe3028a32acc",
@@ -163,6 +163,6 @@
   "book/textbook_figures/shares.png": "ff1e0ae2b214582f5b668cf0fc4c6473fe1ccb6575680dd451f4f6fd5a533ebb",
   "book/textbook_figures/shot.js": "5c2c8909297e5ac0790cb0dde4f1f955315c255e5b3342623b25fa09897b4e1f",
   "book/textbook_figures/sky.png": "7ff6612786fe30d9d3901e30b03cdeabde08bde35ac2fefa301abdb1d6cde2d2",
-  "THEORY.md": "032c123b88ddaac83a56b7d0a69efe8affda4ca4d20f5adb81af4c7ebee1fed4"
+  "THEORY.md": "cb6963b2b04944c557211eb075fc604b9d4d2b50be4bde63a0f07a7d7a5475ec"
  }
 }
