@@ -47,7 +47,7 @@ def render(s):
            if prb.get("not_yet_on_public_face") else ""),
         "> - **Branches:** " + "; ".join(
             f"`{k}` = {v['role']}" for k, v in s["branch_roles"].items() if k != "other_remote_branches")
-        + "; all other branches: role not ruled.",
+        + "; all other branches: retired.",
         "> - **Successors:** " + "; ".join(f"{k}" for k in s["successor_list"]["items"])
         + f" (`{s['successor_list']['record']}`); S-7/S-8 are local follow-ups, not the priority front.",
         ">",

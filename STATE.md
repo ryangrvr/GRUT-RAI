@@ -2,7 +2,7 @@
 
 <!-- CURRENT-STATE:BEGIN (rendered from CURRENT_STATE.json by provenance/emit_current_state.py; do not edit by hand) -->
 > **CURRENT BOUNDARY 2026-12-31 — source of truth: [`CURRENT_STATE.json`](CURRENT_STATE.json).**
-> Canonical repository `ryangrvr/grut-rai`; active research branch `master-w25bu9` (state recorded through `6ce7f40`).
+> Canonical repository `ryangrvr/grut-rai`; active research branch `GRUT_RAI_V1` (state recorded through `6ce7f40`).
 > - **Current theory:** GRUT, Version 1, frozen 2026-12-31 ([`GRUT_V1/README.md`](GRUT_V1/README.md); record [`GRUT_1_0_ADOPTION_01.md`](GRUT_1_0_ADOPTION_01.md); source `ryangrvr/TestingGRUT` at `325e1fac`). Working theory on known laws, not a theory of everything; zero confirmed novel predictions. The lines below are the standing of the earlier forms.
 > - **v4:** DEPOSITED_CLOSED (`V4_DEPOSIT_01.md`).
 > - **GR2:** GRAVITY_UNDERDETERMINED (`GR2_SYNTHESIS_OWNER_RULING_01.md`).
@@ -10,7 +10,7 @@
 > - **Post-floor:** POST-FLOOR CHAIN DEPOSITED (L0_POSTFLOOR_DEPOSIT_01.md): earned classical substrate -> NONUNIQUE-LIFT -> lift selection IRREDUCIBLE/SUPPLIED; new physics runs: NONE; next campaign is the owner's choice.
 > - **Hard stop:** **HARD STOP active** — Publication recorded (DOI 10.5281/zenodo.23069654). The SYN cycle is closed. Per SYN1_OWNER_RULING_02.md §10 the next scientific campaign is the owner's separate choice; nothing is opened. Preserved leading option: the faithful-representation audit. GRUT 1.0 was built in TestingGRUT and brought here at the owner's direction of 2026-12-31; the stop on the Level-0 line stays.
 > - **Public record:** paper DOI 10.5281/zenodo.23069654 — "GRUT Working Theory: Certified Structure, Conditional Emergence, and Open Primitives" (release commit `c7f6220`, content boundary `404f2cd`, 2026-09-30). Prior version: DOI 10.5281/zenodo.22983638 (snapshot 6abbf31, 2026-09-26, with the dated update of 2026-09-27 carrying the 2026-09-28 stop). Not yet on the public face: GRUT, Version 1 (GRUT_V1/, published in this repository on 2026-12-31; the Zenodo deposit is prepared and is uploaded by the owner).
-> - **Branches:** `master-w25bu9` = CURRENT_RESEARCH_LINE; `master` = HISTORICAL_BASE; `adjudicator-track` = ARCHIVED_ADJUDICATION_PROVENANCE; `TestingGRUT` = EXPERIMENTAL_TESTING_REPOSITORY_NOT_CANONICAL_LEVEL0_STATE; all other branches: role not ruled.
+> - **Branches:** `GRUT_RAI_V1` = OFFICIAL_BRANCH; `master-w25bu9` = RETIRED_RECORD_OF_THE_EARLIER_FORMS; `master` = HISTORICAL_BASE; `adjudicator-track` = ARCHIVED_ADJUDICATION_PROVENANCE; `TestingGRUT` = EXPERIMENTAL_TESTING_REPOSITORY_NOT_CANONICAL_LEVEL0_STATE; all other branches: retired.
 > - **Successors:** S-1; S-2; S-3; S-4; S-5; S-6; S-7; S-8 (`L0_1_FLOOR_SUCCESSOR_LIST.md`); S-7/S-8 are local follow-ups, not the priority front.
 >
 > Every banner below this block is **historical**.

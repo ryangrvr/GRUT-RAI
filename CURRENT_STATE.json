@@ -4,7 +4,7 @@
  "nature": "machine-readable source of truth for the project's CURRENT boundary. Hand-maintained; the current-boundary blocks in STATE.md and README.md are RENDERED from this file by provenance/emit_current_state.py and checked by provenance/test_current_state_sync.py. Historical banners in those files are not rewritten. This file asserts nothing beyond the records it cites.",
  "as_of_date": "2026-12-31",
  "canonical_repository": "ryangrvr/grut-rai",
- "active_research_branch": "master-w25bu9",
+ "active_research_branch": "GRUT_RAI_V1",
  "head_commit_at_sync": {
   "commit": "6ce7f40",
   "subject": "GRUT, Version 1: the four points of the last reading corrected",
@@ -25,8 +25,12 @@
   "book": "GRUT_V1/BOOK.pdf"
  },
  "branch_roles": {
+  "GRUT_RAI_V1": {
+   "role": "OFFICIAL_BRANCH",
+   "qualifier": "GRUT, Version 1, and nothing else; main branch by owner direction 2026-12-31"
+  },
   "master-w25bu9": {
-   "role": "CURRENT_RESEARCH_LINE",
+   "role": "RETIRED_RECORD_OF_THE_EARLIER_FORMS",
    "authority": "owner direction 2026-09-29"
   },
   "master": {
@@ -47,7 +51,7 @@
    "qualifier": "workshop and source of GRUT 1.0 (owner direction 2026-12-31, GRUT_1_0_ADOPTION_01.md); its role towards Level-0 is unchanged"
   },
   "other_remote_branches": {
-   "role": "NOT_RULED",
+   "role": "RETIRED",
    "note": "Listed for completeness; the owner has not assigned roles. Lineage per GRUT_PROGRAM_CLOSURE_01.md: v1-retired (canonical builds, Mar-May 2026) -> v2 (retired archival baseline) -> main (v3/v4 deposits, Jun 2026) -> v4 (Aug-Sep 2026) -> physics-final (T3 physics line and publication, Sep 2026). rrt0-phase2 and testingi-rrt point at the same commit (510c105).",
    "branches": [
     "main",
