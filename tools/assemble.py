@@ -14,7 +14,7 @@ while todo:
         for m in([a.name for a in n.names] if isinstance(n,ast.Import) else [n.module or ''] if isinstance(n,ast.ImportFrom) else []):todo.append(m.split('.')[0])
     for d in re.findall(r"['\"/]([\w.]+\.(?:json|c|txt|npz|npy|cpp|dat))['\"]",s):
         if D+'/'+d in have:files.add(d)
-files|={os.path.basename(f) for f in have if re.fullmatch(r'(sky_(3\.044|3\.106|3\.185|burst)|bend_3\.106_[+-][\d.]+|weaken_3\.106|map_v1|reality_v1)\.json|(shake_gauge|sentences|clumps_runs|burst_length|v1_numbers|sky_3\.106)\.txt|shake_gauge\.c',os.path.basename(f))}
+files|={os.path.basename(f) for f in have if re.fullmatch(r'(sky_(\d\.\d+|burst)|bend_(\d\.\d+_)?[+-][\d.]+|weaken_3\.\d+|map_v1|reality_v1)\.json|(shake_gauge|sentences|clumps_runs|burst_length|v1_numbers|sky_3\.106)\.txt|shake_gauge\.c',os.path.basename(f))}
 os.makedirs(out+'/code',exist_ok=True);man={}
 def put(n,b):os.makedirs(os.path.dirname(out+'/'+n) or out,exist_ok=True);open(out+'/'+n,'wb').write(b);man[n]=hashlib.sha256(b).hexdigest()
 for f in sorted(files):b=get(f);open(out+'/code/'+f,'wb').write(b);man['code/'+f]=hashlib.sha256(b).hexdigest()

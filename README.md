@@ -1,5 +1,7 @@
 # GRUT, Version 1
 
+[![check](https://github.com/ryangrvr/GRUT-RAI/actions/workflows/check.yml/badge.svg?branch=GRUT_RAI_V1)](https://github.com/ryangrvr/GRUT-RAI/actions/workflows/check.yml) [![All versions on Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.19803663-193c3b)](https://doi.org/10.5281/zenodo.19803663)
+
 **The Grand Responsive Universe Theory.** *How much of the known world follows if there is only one thing, and it is related to nothing but itself?*
 
 > Two lines are enough to write that down: **0 = 1 − 1** and **1 = 1 × 1 × 1 × …**
@@ -57,7 +59,7 @@ The last lines should say:
 The checks themselves: 732 of 732 wrong values caught, ...
 ```
 
-*`whole.py` checks 33 links of the theory by their numbers. Then it puts 732 wrong values in, one after the other, and has to notice each. It is a test of the chain and not a proof of the theory.*
+*`whole.py` checks 33 links of the theory by their numbers. Then it puts 732 wrong values in, one after the other, and has to notice each. It is a test of the chain and not a proof of the theory. GitHub runs the same check by itself after every change.*
 
 **Try it out.** Each program runs by itself and prints what it finds:
 

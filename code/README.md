@@ -1,6 +1,6 @@
 # The programs
 
-Every number in [the book](../BOOK.pdf) that we have calculated comes from one of these programs. Each runs by itself, for example `python unfold.py`, and prints what it finds. **Start with `whole.py`:** it checks all links of the theory in about a minute.
+Every number in [the book](../BOOK.pdf) that we have calculated comes from one of these programs. Most run by themselves, for example `python unfold.py`, and print what they find. A few need to be told something, and [examples are below](#programs-that-need-settings). **Start with `whole.py`:** it checks all links of the theory in about a minute.
 
 *Run [fingerprints.py](../tools/fingerprints.py) before, if you want to be sure that all files are those of the release. Many programs write their results anew, and the last digits depend on the machine.*
 
@@ -247,6 +247,20 @@ The words are those of the book. [A list of them](../book/GRUT_V1.md#words) is a
 | Program | What it asks or shows |
 |---|---|
 | [remember.py](remember.py) | Does what the world remembers decide what can happen in it? |
+
+### Programs that need settings
+
+| Example | What the settings mean |
+|---|---|
+| `python further.py 16` | Number of parts |
+| `python shake.py 48 1.2` | Points on each side of the grid, and the number k. *Needs gcc* |
+| `python shake_gauge.py 24 1.3 0.55` | Points, k, and the strength of the weak force. *Needs gcc* |
+| `python clumps_halos.py 32 1` | Bodies on each side, and the number of the random start. *With 96 it takes some minutes* |
+| `python clumps_fall.py 32 6 1 1` | Points, size of the box, random start, and how long it runs. *With 192 points it takes some minutes* |
+| `python sky_test.py 3.106 data` | Kinds of neutrinos, and a folder for the public Planck data. *Make the folder first: `mkdir data`* |
+| `python bend.py 3.106 data 0.0025` | The same, and how strongly space is bent |
+| `python weaken.py 3.106 data` | The same as `sky_test.py` |
+| `python helium.py 3.106 data he` | The same, with helium in the fit. `hed` takes heavy hydrogen as well |
 
 ### Used by the others
 

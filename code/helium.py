@@ -27,6 +27,6 @@ def fit(use,q):
         if done:break
     return q,np.sqrt(np.diag(np.linalg.inv(J.T@J)))
 import glob
-F=sorted((float(f[4:-5]),json.load(open(f))['oldest light and galaxies']['q']) for f in glob.glob('sky_*.json'));n=[f[0] for f in F];q0=np.array([np.interp(N,n,[f[1][k] for f in F]) for k in range(7)])
+F=sorted((float(f[4:-5]),json.load(open(f))['oldest light and galaxies']['q']) for f in glob.glob('sky_[0-9]*.json'));n=[f[0] for f in F];q0=np.array([np.interp(N,n,[f[1][k] for f in F]) for k in range(7)])
 q,e=fit((0,1,2),q0);o,Y,dp=model(q,True);c=[float(x@x) for x in o];yp=float(camb.bbn.yhe_to_ypBBN(Y))
 print('N=%.3f %s: together %.3f (light %.2f galaxies %.2f given %.2f) helium as mass %.5f as nucleons %.5f off by %.2f'%(N,sys.argv[3],sum(c),*c,Y,yp,(yp-.2458)/.0013),'heavy hydrogen off by %.2f'%o[2][3] if len(o[2])>3 else '',flush=True);json.dump(dict(N=N,total=sum(c),chi2=c,q=q.tolist(),YHe=Y,Yp=yp),open('helium_%s_%.3f.json'%(sys.argv[3],N),'w'))

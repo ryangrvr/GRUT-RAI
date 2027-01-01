@@ -25,11 +25,11 @@ for x in(1,.3,.1,.01):
     T=x*MP;H=np.sqrt(np.pi**2*112/90);share=2*11351*np.pi**3/331776000/2/(3/4*1.2020569/np.pi**2*2*H)/3*(T/M)**3;lin=1e-3*T/2e17;gw=wave*(1-np.exp(-lin/wave));print('   %.2f: halves without force up to %.3f of the full share, waves +%.4f  -> with the overload %.3f'%(x,min(share,1),gw,f(5.25/106.75)+gw));out['T %.2f'%x]=[share,gw]
 # ---- 4. our own measurement: everything else fitted anew for each number --------------------------------------------------------------------------------
 P_=[]
-for fn in glob.glob('sky_*.json'):
+for fn in glob.glob('sky_[0-9]*.json'):
     d=json.load(open(fn));d=d['oldest light and galaxies'];P_.append((float(fn[4:-5]),d['total'],d['YHe']))
 P_=np.array(sorted(P_));
 for nm,y in(('sky and galaxies',P_[:,1]),('with helium 0.2458 +- 0.0013',P_[:,1]+((P_[:,2]-.2458)/.0013)**2)):
     a,b,c=np.polyfit(P_[:,0]-3.05,y,2,w=1/(1+(y-y.min())));m=3.05-b/2/a;e=a**-.5;g=lambda n:np.sqrt(max(np.interp(n,P_[:,0],y)-(c-b*b/4/a),0));print('4. %-30s %.2f +- %.2f | 3.185 off by %.1f sigma, 3.044 by %.1f'%(nm,m,e,(3.185-m)/e,abs(3.044-m)/e),'| points',np.round(y-y.min(),2).tolist());out[nm]=[m,e]
-b=np.array(sorted((json.load(open(f))['bend'],json.load(open(f))['total']) for f in glob.glob('bend_*.json')));a_,b_,c_=np.polyfit(b[:,0]*1e3,b[:,1],2);m=-b_/2/a_;print('5. bend of space: %.4f +- %.4f; flat, and so the nearest ball, is off by %.1f sigma'%(m/1e3,a_**-.5/1e3,m*a_**.5));out['bend']=[m/1e3,a_**-.5/1e3]
+b=np.array(sorted((json.load(open(f))['bend'],json.load(open(f))['total']) for f in glob.glob('bend_[+-]*.json')));a_,b_,c_=np.polyfit(b[:,0]*1e3,b[:,1],2);m=-b_/2/a_;print('5. bend of space: %.4f +- %.4f; flat, and so the nearest ball, is off by %.1f sigma'%(m/1e3,a_**-.5/1e3,m*a_**.5));out['bend']=[m/1e3,a_**-.5/1e3]
 for nm,v,e in(('all together 2026',2.990,.070),('three telescopes',3.031,.138),('the same, another way',2.85,.12),('Planck 2018',2.99,.17)):print('   %-24s 3.185: %.1f sigma, 3.238: %.1f, usual: %.1f'%(nm,(3.185-v)/e,(3.238-v)/e,(3.044-v)/e))
 json.dump(out,open('neutrinos.json','w'),indent=1)
