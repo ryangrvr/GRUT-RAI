@@ -1,6 +1,6 @@
 # GRUT, Version 1
 
-[![check](https://github.com/ryangrvr/GRUT-RAI/actions/workflows/check.yml/badge.svg?branch=GRUT_RAI_V1)](https://github.com/ryangrvr/GRUT-RAI/actions/workflows/check.yml) [![All versions on Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.19803663-193c3b)](https://doi.org/10.5281/zenodo.19803663)
+[![check](https://github.com/ryangrvr/GRUT-RAI/actions/workflows/check.yml/badge.svg?branch=GRUT_RAI_V1)](https://github.com/ryangrvr/GRUT-RAI/actions/workflows/check.yml) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25857351-193c3b)](https://doi.org/10.5281/zenodo.25857351)
 
 **The Grand Responsive Universe Theory.** *How much of the known world follows if there is only one thing, and it is related to nothing but itself?*
 
@@ -90,7 +90,7 @@ MANIFEST.json     the fingerprint of every file
 
 ## Cite it
 
-*D. Ryan Grover, "GRUT: How Everything Came to Be. The Grand Responsive Universe Theory, Version 1", 31 December 2026.* All versions: [doi.org/10.5281/zenodo.19803663](https://doi.org/10.5281/zenodo.19803663). See [CITATION.cff](CITATION.cff).
+*D. Ryan Grover, "GRUT: How Everything Came to Be. The Grand Responsive Universe Theory, Version 1", 31 December 2026, [doi.org/10.5281/zenodo.25857351](https://doi.org/10.5281/zenodo.25857351).* The newest version is always at [doi.org/10.5281/zenodo.19803663](https://doi.org/10.5281/zenodo.19803663). See [CITATION.cff](CITATION.cff).
 
 ## How it was made
 

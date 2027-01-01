@@ -1,7 +1,7 @@
 {
   "title": "GRUT-RAI: GRUT, Version 1. The theory, its programs and its check",
   "upload_type": "software",
-  "description": "<p>The repository of GRUT, the Grand Responsive Universe Theory, in its Version 1: the book, the theory in short, what it foretells, and every program, with one command that checks 33 links of the theory and then itself.</p><p>The theory starts from one idea: there is a single thing, and it is related to nothing but itself. With sixteen named assumptions this leads to one Standard Model family with exactly twelve gauge generators, to spin, space-time and gravity without dimensionful constants, and to a beginning in which torsion drives inflation and can supply the dark matter. Three linked numbers can refute it.</p><p><strong>Said plainly:</strong></p><ul><li>It is a working theory on known laws and not a complete theory of everything.</li><li>Nothing specific to GRUT has been confirmed by measurement.</li><li>It does not say why there are three families, why matter was left over, or the values of its 35 numbers.</li><li>It has had no external peer review.</li></ul><p>The book is under <a href=\"https://doi.org/10.5281/zenodo.19803663\">10.5281/zenodo.19803663</a>. Earlier forms of GRUT are retired and stay in the older branches of the repository.</p>",
+  "description": "<p>The repository of GRUT, the Grand Responsive Universe Theory, in its Version 1: the book, the theory in short, what it foretells, and every program, with one command that checks 33 links of the theory and then itself.</p><p>The theory starts from one idea: there is a single thing, and it is related to nothing but itself. With sixteen named assumptions this leads to one Standard Model family with exactly twelve gauge generators, to spin, space-time and gravity without dimensionful constants, and to a beginning in which torsion drives inflation and can supply the dark matter. Three linked numbers can refute it.</p><p><strong>Said plainly:</strong></p><ul><li>It is a working theory on known laws and not a complete theory of everything.</li><li>Nothing specific to GRUT has been confirmed by measurement.</li><li>It does not say why there are three families, why matter was left over, or the values of its 35 numbers.</li><li>It has had no external peer review.</li></ul><p>The book is under <a href=\"https://doi.org/10.5281/zenodo.25857351\">10.5281/zenodo.25857351</a>. Earlier forms of GRUT are retired and stay in the older branches of the repository.</p>",
   "creators": [
     {
       "name": "Grover, D. Ryan"
@@ -25,6 +25,12 @@
   "language": "eng",
   "version": "Version 1 (31 December 2026)",
   "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25857351",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-workingpaper",
+      "scheme": "doi"
+    },
     {
       "identifier": "10.5281/zenodo.19803663",
       "relation": "isSupplementTo",

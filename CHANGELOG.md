@@ -2,7 +2,7 @@
 
 ## Version 1, 31 December 2026
 
-The first version of GRUT in its present form.
+The first version of GRUT in its present form. DOI [10.5281/zenodo.25857351](https://doi.org/10.5281/zenodo.25857351).
 
 - One book: the story, the tests, the theory in formulas, and how it can grow
 - Sixteen assumptions, 35 numbers put in, one law, one beginning
