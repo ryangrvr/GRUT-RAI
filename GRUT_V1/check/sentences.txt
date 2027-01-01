@@ -1,0 +1,25 @@
+no sign                                        nothing              45  so(10)
+no sign                                        state                24  su(5)
+no sign                                        state up to a phase  25  su(5) + u(1)
+no sign                                        tie                  36  so(9)
+sign from 1 of 5 pairs                         nothing              29  so(8) + u(1)
+sign from 1 of 5 pairs                         state                21  so(7)
+sign from 1 of 5 pairs                         state up to a phase  22  so(7) + u(1)
+sign from 1 of 5 pairs                         tie                  28  so(8)
+sign from 2 of 5 pairs                         nothing              19  su(4) + su(2) + u(1)
+sign from 2 of 5 pairs                         state                12  su(3) + su(2) + u(1)   <- the known forces
+sign from 2 of 5 pairs                         state up to a phase  13  su(3) + su(2) + u(1) + u(1)
+sign from 2 of 5 pairs                         tie                  16  su(4) + u(1)
+sign from 3 of 5 pairs (ours, from the third look) nothing              15  su(3) + su(2) + su(2) + u(1)
+sign from 3 of 5 pairs (ours, from the third look) state                12  su(3) + su(2) + u(1)   <- the known forces
+sign from 3 of 5 pairs (ours, from the third look) state up to a phase  13  su(3) + su(2) + u(1) + u(1)
+sign from 3 of 5 pairs (ours, from the third look) tie                  12  su(3) + su(2) + u(1)   <- the known forces
+sign from 4 of 5 pairs                         nothing              17  su(4) + u(1) + u(1)
+sign from 4 of 5 pairs                         state                16  su(4) + u(1)
+sign from 4 of 5 pairs                         state up to a phase  17  su(4) + u(1) + u(1)
+sign from 4 of 5 pairs                         tie                  16  su(4) + u(1)
+sign from 5 of 5 pairs                         nothing              25  su(5) + u(1)
+sign from 5 of 5 pairs                         state                24  su(5)
+sign from 5 of 5 pairs                         state up to a phase  25  su(5) + u(1)
+sign from 5 of 5 pairs                         tie                  16  su(4) + u(1)
+24 sentences, 3 of them can give the known forces, 3 of these give nothing else

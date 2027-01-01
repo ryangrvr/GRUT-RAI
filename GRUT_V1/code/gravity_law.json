@@ -1,0 +1,19 @@
+{
+ "terms": {
+  "step^4": 1,
+  "step^2 x turning": 2,
+  "turning^2": 2,
+  "(change of step)^2": 1,
+  "change of step x step^2": 0
+ },
+ "waves": 2,
+ "bending": 2.0,
+ "sign 1": [
+  false,
+  false
+ ],
+ "sign -1": [
+  true,
+  true
+ ]
+}

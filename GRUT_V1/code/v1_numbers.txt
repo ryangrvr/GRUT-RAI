@@ -1,0 +1,7 @@
+bend of space, free: 0.0024 +- 0.0013 ; flat is worse by 3.64 = 1.9 sigma (a ball is below zero)
+growth of empty space free: better by 9.06 with two more numbers
+light: 46.1 so far and 16.2 more, together 62.3 thousand million light years ; once around the ball if its bend is 0.0031: 1604
+shares today: ordinary 0.048 dark 0.251 space 0.700
+heat 3.4e+10 GeV: the top quark may weigh up to 176.5 GeV ; hottest moment 6e+12 GeV: up to 175.2 ; measured 172.5 +- 0.3
+heat 4.0e+10 GeV: the top quark may weigh up to 176.5 GeV ; hottest moment 7e+12 GeV: up to 175.2 ; measured 172.5 +- 0.3
+heat 4.3e+10 GeV: the top quark may weigh up to 176.4 GeV ; hottest moment 8e+12 GeV: up to 175.2 ; measured 172.5 +- 0.3

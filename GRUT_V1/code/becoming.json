@@ -1,0 +1,80 @@
+{
+ "look 1": [
+  2,
+  3,
+  4,
+  0,
+  2.0
+ ],
+ "look 2": [
+  4,
+  10,
+  4,
+  0,
+  4.0
+ ],
+ "look 3": [
+  8,
+  36,
+  1,
+  0,
+  8.0
+ ],
+ "look 4": [
+  9,
+  45,
+  2,
+  0,
+  16.0
+ ],
+ "look 5": [
+  9,
+  45,
+  8,
+  1,
+  16.0
+ ],
+ "look 6": [
+  9,
+  45,
+  32,
+  2,
+  16.0
+ ],
+ "look 7": [
+  9,
+  45,
+  128,
+  3,
+  16.0
+ ],
+ "first": {
+  "plus and minus": 1,
+  "before and after": 2,
+  "what belongs together, and color": 3,
+  "one i for all, and with it quantum theory with matter": 4,
+  "turning in space, two facts that differ, time": 5,
+  "a place (two facts as much inside as outside)": 6
+ },
+ "seen": {
+  "0": 0.0,
+  "0.001": 3.177656786291319e-05,
+  "0.01": 0.002990561106350802,
+  "0.1": 0.18822943434090375,
+  "1.0": 3.9998754797442055
+ },
+ "room": [
+  1.0826080909546145,
+  1.2587755465061399,
+  1.433212122809242,
+  1.712865090470314,
+  1.8722200267792584,
+  1.9784368910351406,
+  1.9997849158603898
+ ],
+ "noticed": {
+  "strong": 0,
+  "electric": 8,
+  "gravity, between two protons": 127
+ }
+}

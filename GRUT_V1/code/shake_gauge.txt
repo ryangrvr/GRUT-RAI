@@ -1,0 +1,32 @@
+# python shake_gauge.py N k g seed start top   (two runs of the first list were broken off and are left out)
+N 64 k 1.30 g 0.00 seed 1 carriers at rest: STAYS 25.03 | largest h 5.2, carriers at the end 0.0e+00
+N 64 k 1.30 g 0.55 seed 1 carriers at rest: STAYS 25.03 GAUSS 9.93e-04 | largest h 5.2, carriers at the end 6.7e-03
+N 64 k 1.30 g 0.55 seed 1 carriers with unrest: STAYS 25.03 GAUSS 2.38e-03 | largest h 5.2, carriers at the end 2.5e-01
+N 64 k 1.50 g 0.00 seed 1 carriers at rest: FALLS 24.81 | largest h 23.4, carriers at the end 0.0e+00
+N 64 k 1.50 g 0.00 seed 2 carriers at rest, top 0.00: STAYS 25.03 | largest h 5.6, carriers at the end 0.0e+00
+N 64 k 1.50 g 0.55 seed 1 carriers at rest: STAYS 25.03 GAUSS 5.60e-04 | largest h 5.6, carriers at the end 1.4e-02
+N 64 k 1.50 g 0.55 seed 1 carriers with unrest: STAYS 25.03 GAUSS 2.09e-03 | largest h 5.2, carriers at the end 2.5e-01
+N 64 k 1.50 g 0.55 seed 2 carriers with unrest, top 0.00: STAYS 25.03 GAUSS 1.86e-03 | largest h 5.8, carriers at the end 2.5e-01
+N 64 k 1.60 g 0.00 seed 1 carriers at rest: FALLS 21.84 | largest h 22.4, carriers at the end 0.0e+00
+N 64 k 1.60 g 0.00 seed 2 carriers at rest, top 0.00: FALLS 24.03 | largest h 402.3, carriers at the end 0.0e+00
+N 64 k 1.60 g 0.55 seed 1 carriers at rest: FALLS 24.34 | largest h 53.8, carriers at the end 2.2e-02
+N 64 k 1.60 g 0.55 seed 1 carriers with unrest, top 0.02: STAYS 25.03 GAUSS 7.18e-02 | largest h 5.2, carriers at the end 2.5e-01
+N 64 k 1.60 g 0.55 seed 1 carriers with unrest: STAYS 25.03 GAUSS 1.92e-03 | largest h 48.9, carriers at the end 2.5e-01
+N 64 k 1.60 g 0.55 seed 2 carriers with unrest, top 0.00: FALLS 22.56 | largest h 32.2, carriers at the end 3.5e-01
+N 64 k 1.70 g 0.00 seed 1 carriers at rest: FALLS 20.69 | largest h 27.1, carriers at the end 0.0e+00
+N 64 k 1.70 g 0.55 seed 1 carriers at rest: FALLS 22.28 | largest h 63.2, carriers at the end 3.0e-02
+N 64 k 1.70 g 0.55 seed 1 carriers with unrest, top 0.02: FALLS 24.81 | largest h 23.2, carriers at the end 2.8e-01
+N 64 k 1.70 g 0.55 seed 1 carriers with unrest: FALLS 22.22 | largest h 81.8, carriers at the end 3.5e-01
+N 64 k 1.70 g 0.55 seed 2 carriers at rest, top 0.00: FALLS 22.19 | largest h 100.9, carriers at the end 2.9e-02
+N 64 k 1.70 g 0.55 seed 2 carriers with unrest, top 0.00: FALLS 20.78 | largest h 24.6, carriers at the end 4.3e-01
+N 64 k 1.80 g 0.00 seed 1 carriers at rest: FALLS 19.84 | largest h 23.1, carriers at the end 0.0e+00
+N 64 k 1.80 g 0.55 seed 1 carriers at rest: FALLS 20.88 | largest h 21.9, carriers at the end 4.8e-02
+N 64 k 1.80 g 0.55 seed 1 carriers with unrest, top 0.02: FALLS 22.00 | largest h 3693.4, carriers at the end 3.7e-01
+N 64 k 1.80 g 0.55 seed 1 carriers with unrest: FALLS 20.66 | largest h 28.1, carriers at the end 4.3e-01
+N 64 k 2.00 g 0.00 seed 1 carriers at rest: FALLS 15.31 | largest h 60.7, carriers at the end 0.0e+00
+N 64 k 2.00 g 0.55 seed 1 carriers at rest: FALLS 15.66 | largest h 29.1, carriers at the end 6.7e-02
+N 64 k 2.00 g 0.55 seed 1 carriers with unrest: FALLS 19.22 | largest h 85.6, carriers at the end 5.0e-01
+N 64 k 2.30 g 0.00 seed 1 carriers at rest: FALLS 12.97 | largest h 20.5, carriers at the end 0.0e+00
+N 96 k 1.50 g 0.55 seed 1 carriers with unrest, top 0.00: STAYS 25.02 GAUSS 6.23e-04 | largest h 5.2, carriers at the end 2.7e-01
+N 96 k 1.65 g 0.55 seed 1 carriers with unrest, top 0.00: FALLS 22.44 | largest h 40.2, carriers at the end 3.7e-01
+N 96 k 1.80 g 0.55 seed 1 carriers with unrest, top 0.00: FALLS 20.21 | largest h 83.2, carriers at the end 4.5e-01

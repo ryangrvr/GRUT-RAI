@@ -1,0 +1,4 @@
+ours, sign from 3 pairs, a state unchanged: (weak pair or single, size of y against the largest, how many)
+   [('pair', 0.167, 6), ('pair', 0.5, 2), ('single', 0.0, 1), ('single', 0.333, 3), ('single', 0.667, 3), ('single', 1.0, 1)]
+sign from 2 pairs, a state unchanged: the same charges
+sign from 3 pairs, a tie unchanged: OTHER charges: [('pair', 0.334, 12), ('pair', 1.0, 4)]

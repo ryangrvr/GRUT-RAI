@@ -1,0 +1,2 @@
+N=3.106 oldest light               chi2: light 583.63, galaxies 35.94, given beforehand 0.42, together 584.04 | ordinary 0.02240 dark 0.1214 H0 67.55 pattern 0.9654+-0.0044 helium 0.2465 age 13.74
+N=3.106 oldest light and galaxies  chi2: light 587.44, galaxies 11.72, given beforehand 0.93, together 600.09 | ordinary 0.02259 dark 0.1186 H0 68.80 pattern 0.9721+-0.0033 helium 0.2466 age 13.70

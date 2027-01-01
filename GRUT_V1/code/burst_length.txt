@@ -1,0 +1,15 @@
+number e : greatest length on paper (3 pi e / 4), by the integral, by the exact motion from the far end | before the pivot, 52 steps from the end | before the largest waves that we see, about 57
+  77 :   181   182   182 |  130 |  125
+  84 :   198   198   198 |  146 |  141
+  90 :   212   212   213 |  161 |  156
+  95 :   224   224   224 |  172 |  167
+ 113 :   266   266   267 |  215 |  210
+largest waves: ln(0.05 / 0.00023) = 5.4 steps before the pivot
+   burst began  0.0 steps before the largest waves left: bend today about 1e+00  could be measured (errors today 0.001)
+   burst began  1.0 steps before the largest waves left: bend today about 1e-01  could be measured (errors today 0.001)
+   burst began  2.0 steps before the largest waves left: bend today about 2e-02  could be measured (errors today 0.001)
+   burst began  3.0 steps before the largest waves left: bend today about 2e-03  could be measured (errors today 0.001)
+   burst began  3.5 steps before the largest waves left: bend today about 9e-04  too small
+   burst began  4.0 steps before the largest waves left: bend today about 3e-04  too small
+   burst began  5.0 steps before the largest waves left: bend today about 5e-05  too small
+   burst began 10.0 steps before the largest waves left: bend today about 2e-09  too small

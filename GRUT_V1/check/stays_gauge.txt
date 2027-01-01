@@ -1,0 +1,14 @@
+   k    without carriers             with W and Z
+ 1.30  stays (0.52, push 0.0e+00)   stays (0.51, push 9.4e-05)
+ 1.50  stays (0.78, push 0.0e+00)   stays (0.77, push 2.5e-04)
+ 1.55  stays (0.90, push 0.0e+00)   stays (0.88, push 3.5e-04)
+ 1.60  falls 52                     falls 55
+ 1.65  falls 33                     falls 34
+ 1.70  falls 28                     falls 28
+ 1.80  falls 24                     falls 24
+ 2.00  falls 21                     falls 21
+ 2.30  falls 18                     falls 18
+carriers three times as strongly tied (to see which way they push): [(1.5, 'stays (0.76, push 7.7e-04)'), (1.6, 'stays (4.05, push 6.4e-04)'), (1.8, 'falls 24')]
+
+Step sizes halved (dt), twice as many waves (nk), waves up to 12 instead of 8 (kmax): 1.5 and 1.55 stay, 1.6 and 1.65 fall in every case, with and without carriers.
+Left out: the carriers acting on each other, their lengthwise waves, the top quark.

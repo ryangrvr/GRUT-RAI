@@ -1,0 +1,79 @@
+# python clumps_weight.py (waves; weight)
+1. waves followed through the burst and 12 swings after it. Weight^2 grows from the exit to today, and the height at the end / the height that is taken for granted:
+   leaves 45.0 steps before the end: weight^2 grows  3414 times ; height at the end of the burst 1.013, after the swinging 1.013, changes during the swinging by 0e+00 (the wave is then 2e-19 of the edge)
+   leaves 31.5 steps before the end: weight^2 grows  1894 times ; height at the end of the burst 1.020, after the swinging 1.020, changes during the swinging by 0e+00 (the wave is then 1e-13 of the edge)
+   leaves 20.0 steps before the end: weight^2 grows   860 times ; height at the end of the burst 1.033, after the swinging 1.033, changes during the swinging by 0e+00 (the wave is then 1e-08 of the edge)
+   leaves 10.0 steps before the end: weight^2 grows   260 times ; height at the end of the burst 1.066, after the swinging 1.066, changes during the swinging by 3e-08 (the wave is then 3e-04 of the edge)
+   leaves  5.0 steps before the end: weight^2 grows    85 times ; height at the end of the burst 1.127, after the swinging 1.126, changes during the swinging by 6e-04 (the wave is then 4e-02 of the edge)
+slant / weight (eV): 0.9629 2.66e-09 ; 0.9683 2.17e-09 ; 0.9706 1.99e-09 ; 0.9715 1.93e-09 ; 0.9728 1.83e-09 ; 0.9748 1.70e-09
+# python clumps_fall.py 192 24 1 5
+weight 1.926e-09 eV ; edge scale k* = 0.682, lumps can fall below k = 1.26 (ratio 1.85) ; mass that belongs to it 7.69e-11 suns ; core at rest: 2.0595, half width 1.299 ; drift before the start 11.2 k^2
+unevenness at the start: 0.38:0.002 0.54:0.054 0.71:0.047 0.90:0.051 1.20:0.083 1.60:0.112 2.10:0.140 2.76:0.140 3.62:0.140 4.76:0.112 6.27:0.087 8.25:0.069 10.85:0.052 14.28:0.039 18.78:0.029 24.70:0.022 32.48:0.017 43.68:0.005  (wave number in k*: strength)
+   long waves: 0.19 x (k/k*)^3
+   y 1 ( 222 s): densest place 9 times the mean ; tops above 60: 0, of them 0 too fine for the grid ; 0 have the shape of a core at rest: masses - suns, together 0.0 in 100 of all
+   y 2 ( 249 s): densest place 20 times the mean ; tops above 60: 0, of them 0 too fine for the grid ; 0 have the shape of a core at rest: masses - suns, together 0.0 in 100 of all
+   y 3 ( 262 s): densest place 135 times the mean ; tops above 60: 3, of them 0 too fine for the grid ; 3 have the shape of a core at rest: masses 5.8e-11 to 6.5e-11, middle 5.8e-11 suns, together 1.1 in 100 of all
+   y 4 ( 269 s): densest place 5785 times the mean ; tops above 60: 9, of them 1 too fine for the grid ; 7 have the shape of a core at rest: masses 4.3e-11 to 9.1e-11, middle 4.5e-11 suns, together 2.3 in 100 of all
+   y 5 ( 275 s): densest place 4391 times the mean ; tops above 60: 23, of them 2 too fine for the grid ; 17 have the shape of a core at rest: masses 3.7e-11 to 7.2e-11, middle 4.4e-11 suns, together 5.0 in 100 of all
+# python clumps_fall.py 192 24 2 5
+weight 1.926e-09 eV ; edge scale k* = 0.682, lumps can fall below k = 1.26 (ratio 1.85) ; mass that belongs to it 7.69e-11 suns ; core at rest: 2.0595, half width 1.299 ; drift before the start 11.2 k^2
+unevenness at the start: 0.38:0.025 0.54:0.041 0.71:0.044 0.90:0.041 1.20:0.092 1.60:0.108 2.10:0.145 2.76:0.152 3.62:0.138 4.76:0.119 6.27:0.096 8.25:0.074 10.85:0.055 14.28:0.042 18.78:0.031 24.70:0.024 32.48:0.018 43.68:0.005  (wave number in k*: strength)
+   long waves: 0.35 x (k/k*)^3
+   y 1 ( 197 s): densest place 28 times the mean ; tops above 60: 0, of them 0 too fine for the grid ; 0 have the shape of a core at rest: masses - suns, together 0.0 in 100 of all
+   y 2 ( 222 s): densest place 3548 times the mean ; tops above 60: 1, of them 0 too fine for the grid ; 1 have the shape of a core at rest: masses 2.0e-10 to 2.0e-10, middle 2.0e-10 suns, together 1.2 in 100 of all
+   y 3 ( 234 s): densest place 3687 times the mean ; tops above 60: 25, of them 1 too fine for the grid ; 19 have the shape of a core at rest: masses 5.3e-11 to 1.4e-10, middle 7.8e-11 suns, together 8.8 in 100 of all
+   y 4 ( 241 s): densest place 12359 times the mean ; tops above 60: 84, of them 7 too fine for the grid ; 40 have the shape of a core at rest: masses 4.3e-11 to 1.0e-10, middle 5.3e-11 suns, together 15.5 in 100 of all
+   y 5 ( 247 s): densest place 13942 times the mean ; tops above 60: 216, of them 13 too fine for the grid ; 47 have the shape of a core at rest: masses 3.7e-11 to 8.1e-11, middle 5.0e-11 suns, together 15.0 in 100 of all
+# python clumps_flicker.py
+first scale as in their eq. 1 and 2: M0 = 1.5e-10 suns. Their main case: 1e-10 / h = 1.5e-10 suns
+surface density that matters at 1 Gpc: 1663 suns per square parsec
+all matter falls, nothing torn apart (as they have it)   z_f = 0: unevenness at 10, 100, 1000, 10000 AU: 2.8e-04 3.0e-04 2.7e-04 2.2e-04 ; largest 3.0e-04 ; left whole 1.00 ; became firm at about z = 8
+all matter falls, nothing torn apart (as they have it)   z_f = 1: unevenness at 10, 100, 1000, 10000 AU: 3.0e-04 3.2e-04 2.9e-04 2.4e-04 ; largest 3.3e-04 ; left whole 1.00 ; became firm at about z = 9
+all matter falls, nothing torn apart (as they have it)   z_f = 2: unevenness at 10, 100, 1000, 10000 AU: 3.7e-04 4.0e-04 3.6e-04 3.0e-04 ; largest 4.0e-04 ; left whole 1.00 ; became firm at about z = 13
+only the dark falls, stars tear apart                    z_f = 0: unevenness at 10, 100, 1000, 10000 AU: 2.8e-04 2.9e-04 2.3e-04 1.5e-04 ; largest 3.0e-04 ; left whole 0.24 ; became firm at about z = 9
+only the dark falls, stars tear apart                    z_f = 1: unevenness at 10, 100, 1000, 10000 AU: 3.1e-04 3.1e-04 2.5e-04 1.6e-04 ; largest 3.2e-04 ; left whole 0.28 ; became firm at about z = 11
+only the dark falls, stars tear apart                    z_f = 2: unevenness at 10, 100, 1000, 10000 AU: 3.7e-04 3.8e-04 3.0e-04 2.0e-04 ; largest 3.9e-04 ; left whole 0.42 ; became firm at about z = 14
+
+# python clumps_halos.py 96 2
+weight 1.93e-09 eV ; dark matter in a cube of one wave 9.28e-10 suns ; unevenness: largest 0.145 at 2.5 k*, long waves 0.606 (k/k*)^3
+light and matter weigh the same at 1+z = 3372 ; only 0.843 of all matter falls. Growth of long waves up to 1+z = 31, 16, 11: all matter falls [164. 317. 461.], only the dark [ 95. 171. 240.]
+   on paper, all matter falls    : most mass in clumps of 3.3e-07 1.4e-06 3.3e-06 suns at z = 30, 15, 10
+   on paper, only the dark falls : most mass in clumps of 1.1e-07 4.4e-07 7.8e-07 suns at z = 30, 15, 10
+   bodies, all matter falls     z = 30:  2022 clumps with 67 in 100 of the dark matter ; half of it in clumps heavier than 1.8e-07 suns = 0.06 Earths ; most common (by mass) about 4.2e-07   (78 s)
+   bodies, all matter falls     z = 15:  1325 clumps with 71 in 100 of the dark matter ; half of it in clumps heavier than 4.7e-07 suns = 0.16 Earths ; most common (by mass) about 1.3e-06   (78 s)
+   bodies, all matter falls     z = 10:  1019 clumps with 73 in 100 of the dark matter ; half of it in clumps heavier than 9.9e-07 suns = 0.33 Earths ; most common (by mass) about 7.5e-06   (78 s)
+   bodies, only the dark falls  z = 30:  2658 clumps with 60 in 100 of the dark matter ; half of it in clumps heavier than 8.3e-08 suns = 0.03 Earths ; most common (by mass) about 1.3e-07   (141 s)
+   bodies, only the dark falls  z = 15:  1965 clumps with 69 in 100 of the dark matter ; half of it in clumps heavier than 2.1e-07 suns = 0.07 Earths ; most common (by mass) about 4.2e-07   (141 s)
+   bodies, only the dark falls  z = 10:  1573 clumps with 72 in 100 of the dark matter ; half of it in clumps heavier than 3.1e-07 suns = 0.10 Earths ; most common (by mass) about 1.3e-06   (141 s)
+
+# python clumps_weight.py, second part
+2. slant 0.9629, ripples 0.0039: weight 2.656e-09 eV ; starts to swing at 1.49 GeV ; most of it in waves of 6.29e+12 km today, that left the edge 31.6 steps before the end
+2. slant 0.9683, ripples 0.0045: weight 2.171e-09 eV ; starts to swing at 1.35 GeV ; most of it in waves of 6.95e+12 km today, that left the edge 31.8 steps before the end
+2. slant 0.9706, ripples 0.0048: weight 1.992e-09 eV ; starts to swing at 1.29 GeV ; most of it in waves of 7.25e+12 km today, that left the edge 31.9 steps before the end
+2. slant 0.9715, ripples 0.0049: weight 1.926e-09 eV ; starts to swing at 1.27 GeV ; most of it in waves of 7.37e+12 km today, that left the edge 31.9 steps before the end
+2. slant 0.9728, ripples 0.0051: weight 1.834e-09 eV ; starts to swing at 1.24 GeV ; most of it in waves of 7.55e+12 km today, that left the edge 31.9 steps before the end
+2. slant 0.9748, ripples 0.0054: weight 1.705e-09 eV ; starts to swing at 1.20 GeV ; most of it in waves of 7.83e+12 km today, that left the edge 32.0 steps before the end
+
+# python clumps_halos.py 96 3
+weight 1.93e-09 eV ; dark matter in a cube of one wave 9.28e-10 suns ; unevenness: largest 0.145 at 2.5 k*, long waves 0.606 (k/k*)^3
+light and matter weigh the same at 1+z = 3372 ; only 0.843 of all matter falls. Growth of long waves up to 1+z = 31, 16, 11: all matter falls [164. 317. 461.], only the dark [ 95. 171. 240.]
+   on paper, all matter falls    : most mass in clumps of 3.3e-07 1.4e-06 3.3e-06 suns at z = 30, 15, 10
+   on paper, only the dark falls : most mass in clumps of 1.1e-07 4.4e-07 7.8e-07 suns at z = 30, 15, 10
+   bodies, all matter falls     z = 30:  1915 clumps with 67 in 100 of the dark matter ; half of it in clumps heavier than 1.9e-07 suns = 0.06 Earths ; most common (by mass) about 2.4e-07   (100 s)
+   bodies, all matter falls     z = 15:  1294 clumps with 71 in 100 of the dark matter ; half of it in clumps heavier than 4.6e-07 suns = 0.15 Earths ; most common (by mass) about 1.3e-06   (100 s)
+   bodies, all matter falls     z = 10:  1003 clumps with 71 in 100 of the dark matter ; half of it in clumps heavier than 7.6e-07 suns = 0.25 Earths ; most common (by mass) about 2.4e-06   (100 s)
+   bodies, only the dark falls  z = 30:  2594 clumps with 60 in 100 of the dark matter ; half of it in clumps heavier than 9.1e-08 suns = 0.03 Earths ; most common (by mass) about 1.3e-07   (170 s)
+   bodies, only the dark falls  z = 15:  1899 clumps with 70 in 100 of the dark matter ; half of it in clumps heavier than 2.1e-07 suns = 0.07 Earths ; most common (by mass) about 2.4e-07   (170 s)
+   bodies, only the dark falls  z = 10:  1545 clumps with 72 in 100 of the dark matter ; half of it in clumps heavier than 3.2e-07 suns = 0.11 Earths ; most common (by mass) about 1.3e-06   (170 s)
+
+# python clumps_halos.py 128 4
+weight 1.93e-09 eV ; dark matter in a cube of one wave 9.28e-10 suns ; unevenness: largest 0.145 at 2.5 k*, long waves 0.606 (k/k*)^3
+light and matter weigh the same at 1+z = 3372 ; only 0.843 of all matter falls. Growth of long waves up to 1+z = 31, 16, 11: all matter falls [164. 317. 461.], only the dark [ 95. 171. 240.]
+   on paper, all matter falls    : most mass in clumps of 3.3e-07 1.4e-06 3.3e-06 suns at z = 30, 15, 10
+   on paper, only the dark falls : most mass in clumps of 1.1e-07 4.4e-07 7.8e-07 suns at z = 30, 15, 10
+   bodies, all matter falls     z = 30:  3468 clumps with 69 in 100 of the dark matter ; half of it in clumps heavier than 1.7e-07 suns = 0.06 Earths ; most common (by mass) about 7.5e-07   (189 s)
+   bodies, all matter falls     z = 15:  2335 clumps with 71 in 100 of the dark matter ; half of it in clumps heavier than 4.4e-07 suns = 0.15 Earths ; most common (by mass) about 1.3e-06   (189 s)
+   bodies, all matter falls     z = 10:  1874 clumps with 69 in 100 of the dark matter ; half of it in clumps heavier than 7.7e-07 suns = 0.26 Earths ; most common (by mass) about 4.2e-06   (189 s)
+   bodies, only the dark falls  z = 30:  4937 clumps with 66 in 100 of the dark matter ; half of it in clumps heavier than 7.2e-08 suns = 0.02 Earths ; most common (by mass) about 7.5e-08   (382 s)
+   bodies, only the dark falls  z = 15:  3438 clumps with 71 in 100 of the dark matter ; half of it in clumps heavier than 1.9e-07 suns = 0.06 Earths ; most common (by mass) about 7.5e-07   (382 s)
+   bodies, only the dark falls  z = 10:  2731 clumps with 72 in 100 of the dark matter ; half of it in clumps heavier than 2.9e-07 suns = 0.10 Earths ; most common (by mass) about 7.5e-07   (382 s)

@@ -1,0 +1,16 @@
+/* only for GRUT_V1, after print.css */
+figure { margin: .7em 0 1em; }
+figure img { width: 100%; }
+figcaption { font-size: .88em; color: #4a5a58; margin-top: .2em; }
+@media print {
+  html, body { font-size: 10.6pt; }
+  p { margin: .5em 0 .62em; }
+  h3 { margin: 1.05em 0 .35em; }
+  blockquote { margin: .75em 0; }
+  math[display="block"] { margin: .45em 0; }
+  th, td { padding: .36em .53em; }
+  figure, blockquote, table { break-inside: avoid; }
+}
+ol, ul { break-inside: auto; }
+@media print { #part-v\.-the-theory-in-formulas > section.level2 > h2 { break-before: auto; margin-top: 1.5em; } #part-v\.-the-theory-in-formulas > section.level2 { break-before: auto; } }
+@media print { #five-labels > h3 { break-before: page; } }

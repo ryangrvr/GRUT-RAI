@@ -1,0 +1,33 @@
+who may act                                      | what stays                     | how many             | what is left
+all 45                                           | nothing is asked to stay       | -                    | 45: so(10)
+all 45                                           | one state, exactly             | as many as possible  | 24: su(5)
+all 45                                           | one state, exactly             | as few as possible   | 15: su(4)
+all 45                                           | one state, up to its phase     | as many as possible  | 25: su(5) + 1 charge
+all 45                                           | one state, up to its phase     | as few as possible   | 15: su(4)
+all 45                                           | two different states, exactly  | as many as possible  | 15: su(4)
+keep the sign in all three facts (ours)          | nothing is asked to stay       | -                    | 15: su(3) + su(2) + su(2) + 1 charge
+keep the sign in all three facts (ours)          | one state, exactly             | as many as possible  | 12: su(3) + su(2) + 1 charge   <- our world
+keep the sign in all three facts (ours)          | one state, exactly             | as few as possible   | nothing
+keep the sign in all three facts (ours)          | one state, up to its phase     | as many as possible  | 13: su(3) + su(2) + 2 charges
+keep the sign in all three facts (ours)          | one state, up to its phase     | as few as possible   | nothing
+keep the sign in all three facts (ours)          | two different states, exactly  | as many as possible  | 11: su(3) + su(2)
+keep the sign of states only                     | nothing is asked to stay       | -                    | 21: su(4) + su(2) + su(2)
+keep the sign of states only                     | one state, exactly             | as many as possible  | 12: su(3) + su(2) + 1 charge   <- our world
+keep the sign of states only                     | one state, exactly             | as few as possible   | nothing
+keep the sign of states only                     | one state, up to its phase     | as many as possible  | 13: su(3) + su(2) + 2 charges
+keep the sign of states only                     | one state, up to its phase     | as few as possible   | nothing
+keep the sign of states only                     | two different states, exactly  | as many as possible  | 11: su(3) + su(2)
+keep inside and outside apart                    | nothing is asked to stay       | -                    | 36: so(9)
+keep inside and outside apart                    | one state, exactly             | as many as possible  | 21: so(7)
+keep inside and outside apart                    | one state, exactly             | as few as possible   | 8: su(3)
+keep inside and outside apart                    | one state, up to its phase     | as many as possible  | 22: so(7) + 1 charge
+keep inside and outside apart                    | one state, up to its phase     | as few as possible   | 8: su(3)
+keep inside and outside apart                    | two different states, exactly  | as many as possible  | 8: su(3)
+keep the sign of states, and inside and outside  | nothing is asked to stay       | -                    | 18: su(4) + su(2)
+keep the sign of states, and inside and outside  | one state, exactly             | as many as possible  | 9: su(3) + 1 charge
+keep the sign of states, and inside and outside  | one state, exactly             | as few as possible   | nothing
+keep the sign of states, and inside and outside  | one state, up to its phase     | as many as possible  | 10: su(3) + 2 charges
+keep the sign of states, and inside and outside  | one state, up to its phase     | as few as possible   | nothing
+keep the sign of states, and inside and outside  | two different states, exactly  | as many as possible  | 8: su(3)
+sentences: 30 ; that leave the forces of our world: 2
+different outcomes: 17
