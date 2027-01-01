@@ -21,7 +21,7 @@ The [releases](https://github.com/ryangrvr/GRUT-RAI/releases) up to September 20
 
 ## On Zenodo
 
-- [All versions of the theory](https://doi.org/10.5281/zenodo.19803663). *Among them "Working Theory v1-R2", the last of the earlier forms*
+- [All versions of the theory](https://doi.org/10.5281/zenodo.19803663). *Among them ["Working Theory v1-R2"](https://doi.org/10.5281/zenodo.23069654) of 3 December 2026, the last of the earlier forms. Its results on how a closed system keeps records, repairs itself and becomes ready to act stand for themselves. Version 1 does not use them and says nothing against them*
 - [All versions of the earlier software](https://doi.org/10.5281/zenodo.18993689)
 
 ## How Version 1 came about
