@@ -22,20 +22,20 @@
 
 - **3.07 is where our calculation ends, and not a wall.** *Light and the top quark are not in the simulation yet. With them it might go down to 3.05*
 - **The slant itself changes a little with the size of the spots,** *by −0.0007 to −0.0009 per step (the running). That follows from the same two numbers*
-- *With 3.11 kinds of neutrinos the oldest light and the galaxies fit as well as in the usual theory,* [600.1 against 600.0,](https://github.com/ryangrvr/TestingGRUT/blob/05900a23ca686fddf10218378e0611f99660fe12/research/reality_framework/zero_and_one_20261230/sky_3.106.txt) *and the slant that fits best is 0.972 ± 0.003. GRUT says 0.972*
+- *With 3.11 kinds of neutrinos the oldest light and the galaxies fit as well as in the usual theory,* [600.1 against 600.0,](https://github.com/ryangrvr/TestingGRUT/blob/6d5075c8de6d6b812f4b2283b47004e4d4ad5366/research/reality_framework/zero_and_one_20261230/sky_3.106.txt) *and the slant that fits best is 0.972 ± 0.003. GRUT says 0.972*
 
 ## What must not be found
 
 - **A neutrino that is its own opposite**
 - **Dark matter in a detector.** *It is the twist of space itself, about 2 · 10⁻⁹ eV (1.4 to 2.7), and acts on nothing but gravity*
 - **A second weak force,** however heavy
-- **A growth of empty space that changes.** *There is a hint of it: 2.4 sigma in our own test, [2.7 to 3.2](https://arxiv.org/abs/2607.27410) for the surveyors. **This is where GRUT is most in danger.** The usual theory, with a constant growth, is in the same danger*
+- **A growth of empty space that changes.** *There is a hint of it: 2.4 sigma in our own test, [2.7 to 3.5](https://arxiv.org/abs/2607.27410) for the surveyors. **This is where GRUT is most in danger.** The usual theory, with a constant growth, is in the same danger*
 - **All neutrinos together lighter than 0.059 eV** *(added on 1 January 2027).* *With a constant growth [the sky says](https://arxiv.org/abs/2503.14744) less than 0.064, and less than 0.053 if one counts more carefully. It is already getting tight, for the usual theory too*
 - **A space bent like a saddle.** *The measurements lean that way: 1.7 sigma in our own test, [2.0 to 2.2](https://arxiv.org/abs/2607.27410) for the surveyors. That is in danger too*
 
 ## What follows, and is not finished
 
-**The dark matter falls into clumps.** *[A first calculation](https://github.com/ryangrvr/TestingGRUT/blob/05900a23ca686fddf10218378e0611f99660fe12/research/reality_framework/zero_and_one_20261230/CLUMPS.md) gives dense cores as heavy as an asteroid, and looser clumps of a tenth to a third of the Earth. It needs no new number. But it is not settled, and so it is no prediction yet.*
+**The dark matter falls into clumps.** *[A first calculation](https://github.com/ryangrvr/TestingGRUT/blob/6d5075c8de6d6b812f4b2283b47004e4d4ad5366/research/reality_framework/zero_and_one_20261230/CLUMPS.md) gives dense cores as heavy as an asteroid, and looser clumps of a tenth to a third of the Earth. It needs no new number. But it is not settled, and so it is no prediction yet.*
 
 ## Checked by a second hand
 

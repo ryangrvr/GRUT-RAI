@@ -1,7 +1,7 @@
 """Builds the release from one frozen commit of TestingGRUT, and nothing else.   python tools/assemble.py <TestingGRUT checkout> [commit] [commit of the paper]
 Takes the page GRUT.md as THEORY.md (links to other pages become fixed links to that commit), every program that the checker whole.py needs, with its data, and the textbook as a PDF. Writes MANIFEST.json."""
 import sys,os,re,ast,json,hashlib,subprocess
-repo=sys.argv[1];commit=sys.argv[2] if len(sys.argv)>2 else '05900a23';out=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));D='research/reality_framework/zero_and_one_20261230'
+repo=sys.argv[1];commit=sys.argv[2] if len(sys.argv)>2 else '6d5075c8';out=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));D='research/reality_framework/zero_and_one_20261230'
 git=lambda *a:subprocess.run(['git','-C',repo,*a],capture_output=True,check=True).stdout
 full=git('rev-parse',commit).decode().strip();web='https://github.com/ryangrvr/TestingGRUT/blob/%s/'%full;have=set(git('ls-tree','-r','--name-only',full,D+'/').decode().split('\n'))
 get=lambda f:git('show','%s:%s/%s'%(full,D,f))
@@ -16,7 +16,7 @@ while todo:
         if D+'/'+d in have:files.add(d)
 os.makedirs(out+'/code',exist_ok=True);man={}
 for f in sorted(files):b=get(f);open(out+'/code/'+f,'wb').write(b);man['code/'+f]=hashlib.sha256(b).hexdigest()
-pc=git('rev-parse',sys.argv[3] if len(sys.argv)>3 else '18d1df4d').decode().strip();pp='paper_grut_1.0/'
+pc=git('rev-parse',sys.argv[3] if len(sys.argv)>3 else '0c433cc3').decode().strip();pp='paper_grut_1.0/'
 for f in git('ls-tree','-r','--name-only',pc,pp).decode().split():
     r=f[len(pp):]
     if r.startswith('check/') or r in('main.tex','refs.tex','refs.json') or r.startswith('figures/') or r.endswith('_paper.pdf'):

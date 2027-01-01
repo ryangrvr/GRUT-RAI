@@ -1,8 +1,8 @@
 {
  "source": "ryangrvr/TestingGRUT",
  "version": "1.0.1",
- "commit": "05900a23ca686fddf10218378e0611f99660fe12",
- "paper_commit": "18d1df4d863ef9e76d034ce57a90c87eac8f18b4",
+ "commit": "6d5075c8de6d6b812f4b2283b47004e4d4ad5366",
+ "paper_commit": "0c433cc399b44750d42c8a3a62715ab22db7eadf",
  "files": {
   "code/bending_star.py": "1f67740d2d731d0a372194aaaf38d1fee046a02836be5b22c220b42edaa283ab",
   "code/bending_table.py": "642d66ecec06ebb96bdad42ef51fa967641cc2722c994c4b37af5c06b6caae0c",
@@ -55,7 +55,7 @@
   "code/yardstick.json": "b1cccfcd2bb5685c7153429511fc5636d15ce28fa335b245c5454829e0981fe3",
   "code/yardstick_burst.py": "f99f982744f27d7a2321d460ad55128bb9b0bdbac07bc41d66d596ecf7d48402",
   "code/yardstick_law.py": "d5b74867fac971e898f957eff2961441b1a039cd940931d1dda2928a8e278e44",
-  "PAPER.pdf": "b74ae58fbb2936c97e4baa6fc92518bc4e7fffa4b5a649098399d506510d0bc4",
+  "PAPER.pdf": "bf0798635a9ba1845b617487bb9d0a3408f2f3f06dc2c355c9639c5203919584",
   "paper/check/algebra.py": "d859e820bb5d1accac8097ec956ad7385e8486b37853efaf5dee59267c4d8923",
   "paper/check/algebra.txt": "858233361ed71114d8461c291094b35df2dc1cd2bb5c5116f6401d91b19eff49",
   "paper/check/exact_burst.py": "4b8ed9f246c416ee3ffd9d11d5a1811bb1e175ce8fc7cc94e5143e932ecc00c7",
@@ -70,10 +70,10 @@
   "paper/figures/neff_k.png": "46c22f8d6db5562a88d415369c419ba3ce67c4a73960aacfee63998a57de64a5",
   "paper/figures/ns_r.pdf": "0645382eee4d0d22a0fcdba4e0045a6c0a4c96acbf0c84a9a38c1f15b780cc68",
   "paper/figures/ns_r.png": "1bc6fea0ec03a09957bc0582db03cddfcc21658c5f4907d95374d1d55e453502",
-  "paper/main.tex": "2a10a06b5d8ebd928cf5fc1ff537babede766e708c1ad274363bcf21aae943be",
+  "paper/main.tex": "7b42408d05c5963900f4ea4e91150fa6fb6f754888c250c7777fbc00d30f84e6",
   "paper/refs.json": "76d787cc8963b51bd31a95016294c2f18f4d865860e7438fb075b20caf725b5a",
   "paper/refs.tex": "588790528fd5290713af89f0eecb7edd47687ca799437a12b2ebc53e71d330bf",
-  "TEXTBOOK.pdf": "525f9dd51b8ae8b0e1a573149426acc1d7154828967162fc2b279619bd22e5cd",
-  "THEORY.md": "5629bdaf5bc72e6458f7c066f9a01b9b11a38f37e5c96a632bf9f004c8b3df56"
+  "TEXTBOOK.pdf": "3ce3a9385ccee3c74ca3a053da28b552bd49d13ae6bb1f667bfd07d2b8e4ac58",
+  "THEORY.md": "a3d5d27e834d1cb2a3c859212ebb1a5d7a56ca255f90745b621057a5d959da61"
  }
 }

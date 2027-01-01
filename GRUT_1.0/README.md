@@ -39,7 +39,7 @@ cd code && python whole.py           # less than a minute on four cores
 
 - **[The deciding test was repeated by a second hand,](PREDICTIONS.md#checked-by-a-second-hand)** in another way, and it holds
 - **[Is the missing matter a matter of "the same" and "different"?](https://github.com/ryangrvr/TestingGRUT/blob/d438a45065bf4da21fa6ac135da11cb7aa4a2ecd/research/reality_framework/zero_and_one_20261230/DIFFERENT.md)** *Our own parts know one kind of tie that holds only between different families, and it brings just the two heavy relations that would be needed. But what they tie has to be chosen by hand.* So it is a road, and there is no version 1.1
-- **[Into what clumps does the dark matter fall?](https://github.com/ryangrvr/TestingGRUT/blob/05900a23ca686fddf10218378e0611f99660fe12/research/reality_framework/zero_and_one_20261230/CLUMPS.md)** *Nothing has to be added for it. Four of five tests hold, and one failed: the clumps are lighter than first thought*
+- **[Into what clumps does the dark matter fall?](https://github.com/ryangrvr/TestingGRUT/blob/6d5075c8de6d6b812f4b2283b47004e4d4ad5366/research/reality_framework/zero_and_one_20261230/CLUMPS.md)** *Nothing has to be added for it. Four of five tests hold, and one failed: the clumps are lighter than first thought*
 - *A relation between the weights of electron, muon and tau, known since 1981, does not follow from 1.0*
 
 ## Where it comes from

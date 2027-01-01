@@ -16,13 +16,13 @@
   "folder": "GRUT_1.0/README.md",
   "record": "GRUT_1_0_ADOPTION_01.md",
   "source_repository": "ryangrvr/TestingGRUT",
-  "source_commit": "05900a23ca686fddf10218378e0611f99660fe12",
+  "source_commit": "6d5075c8de6d6b812f4b2283b47004e4d4ad5366",
   "authority": "owner direction 2026-12-31 (adoption) and 2027-01-01 UTC ('we are publishing tonight')",
   "standing": "working theory on known laws, not a theory of everything; zero confirmed novel predictions",
   "check": "30 of 30 links hold, 672 of 672 wrong values caught (GRUT_1.0/code/whole.py)",
   "relation_to_earlier_records": "a new form; does not rest on provenance/claims.json, and no earlier verdict is overturned",
   "paper": "GRUT_1.0/PAPER.pdf",
-  "paper_source_commit": "18d1df4d863ef9e76d034ce57a90c87eac8f18b4",
+  "paper_source_commit": "0c433cc399b44750d42c8a3a62715ab22db7eadf",
   "change_since_1.0": "three assumptions said in full, newer measurements, paper added; no number that the theory foretells changed"
  },
  "branch_roles": {
