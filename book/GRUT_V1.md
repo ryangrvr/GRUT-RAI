@@ -1145,11 +1145,12 @@ These are the gaps, the largest first. None of them is hidden in the rest of the
 
     *We know what the missing piece would look like.* It would be two heavy relations of the same kind as the Higgs relation, but such that they tie **different** families together. And our own parts have a place for them. The Higgs relation is a tie made of one basic step. The next kind is made of three steps, it holds only between different families, and it brings exactly two relations like that. But which families they tie, and how strongly, we would have to choose by hand. So they are not in the theory.
 2. **Three families.** Everything we are made of comes three times, with different masses. GRUT gives one family. We have tried nine ways to get three, and all have failed.
-3. **Why the Higgs relation is so small.** All weights hang on it. Its size is one of the numbers in the law, and it is tiny. Besides, the swing pulls on it, and something has to cancel that to one part in a million million. That is an old riddle, and it stays one here.
-4. **All the numbers.** How strong the forces are, how heavy things are, how fast space grows. GRUT says what can be. How much of it there is, it does not say.
-5. **Why it began as it did.** The beginning fits, but why the turning was far from rest, we do not know. And one number of its law has to be about $10^{119}$, or empty space would grow far too fast. That is an old riddle, and nobody has solved it.
-6. **Which possibility happens.** This cannot follow from what we assume.
-7. **The deepest level of quantum gravity.** At the finest size nobody can calculate what happens, and we cannot either.
+3. **One theory out of two halves.** The looks give matter, its forces and the places. The free yardstick gives the beginning and the dark matter. Both come from one sentence: nobody outside compares. But neither half follows from the other yet. Without the looks none of the three numbers that we foretell would change.
+4. **Why the Higgs relation is so small.** All weights hang on it. Its size is one of the numbers in the law, and it is tiny. Besides, the swing pulls on it, and something has to cancel that to one part in a million million. That is an old riddle, and it stays one here.
+5. **All the numbers.** How strong the forces are, how heavy things are, how fast space grows. GRUT says what can be. How much of it there is, it does not say.
+6. **Why it began as it did.** The beginning fits, but why the turning was far from rest, we do not know. And one number of its law has to be about $10^{119}$, or empty space would grow far too fast. That is an old riddle, and nobody has solved it.
+7. **Which possibility happens.** This cannot follow from what we assume.
+8. **The deepest level of quantum gravity.** At the finest size nobody can calculate what happens, and we cannot either. And the twist acts far more weakly than gravity does. [Some suspect][s35] that no force can be weaker than gravity. This is not proven. If it is true, our law for the twist ends far below the heat of the burst, and something is missing there.
 
 ### What does not fit, for others and for us
 
@@ -1157,16 +1158,16 @@ Two measurements fit neither the usual theory nor GRUT. The first is lithium. Th
 
 ## How to prove it wrong
 
-A theory that cannot be wrong says nothing. This is what GRUT forbids. Each statement was written down with a date.
+A theory that cannot be wrong says nothing. This is what GRUT forbids, each with its date.
 
 | GRUT is wrong in this form if | How it stands |
 |---|---|
 | **Long ripples in space do not go with the slant:** 0.963 with 0.0039, 0.968 with 0.0045, 0.973 with 0.0051, each within 0.0003 *(this concerns the beginning)* | Not measured yet. Below 0.034 |
-| **There are fewer than 3.07 or more than 3.13 kinds of neutrinos,** counted by their warmth *(this too)* | **It stands,** but [measured][s1] are 2.99 ± 0.07, 1.1 to 2 sigma off. The lower number is where our calculation ends |
+| **There are fewer than 3.07 or more than 3.13 kinds of neutrinos,** counted by their warmth *(this too)* | **It stands,** but [measured][s1] are 2.99 ± 0.07, 1.1 to 2 sigma off. 3.07 holds for the lightest top quark still allowed. With its measured weight it is 3.08 |
 | **The growth of empty space changes** | **Most in danger.** There are hints of it, 2.5 sigma in our own test and [2.7 to 3.5][s32] for the surveyors, depending on what is included |
 | **All neutrinos together weigh less than 0.059 electron volts.** From how they turn into each other one knows that it must be at least that much, and with a constant growth of empty space the sky can weigh them | **In danger.** [Measured][s31] is less than 0.064, and less than 0.053 if one counts more carefully |
-| **Space is bent like a saddle and not like a ball** | **In danger.** The measurements lean that way, by 1.9 sigma in our own test and by [2.0 to 2.2][s32] for the surveyors |
-| **A detector sees dark matter** | [One possible event][s7] was reported in September 2026, at 2.6 sigma if one counts all places where it could have shown up. It is not confirmed |
+| **Space is bent like a saddle and not like a ball** | **In danger.** The measurements lean that way, by 1.9 sigma in our own test and by [2.0 to 2.2][s32] for the surveyors. A space that looks flat does not refute us |
+| **A detector sees dark matter** | [One possible event][s7] was reported in September 2026, at 2.6 sigma over the whole search. It is not confirmed |
 | A neutrino is its own opposite | [Not seen][s8] in more than 10²⁶ years |
 | Four neutrons decay together without neutrinos | Not seen |
 | A second weak force is found, however heavy, or any thirteenth carrier | None seen |
@@ -1430,7 +1431,7 @@ At large field values the Higgs potential of the Standard Model becomes negative
 
 ![*Figure V.2.* $N_{\mathrm{eff}}$ against the coupling $k$, Eq. (6). Dashed: upper end of the measured range at $2\sigma$ [[14]](#sources). Gray: the Higgs field does not survive the end of inflation; light gray: boundary region.](textbook_figures/neff_k.png){width=72%}
 
-*Limitations.* Hypercharge is not on the lattice, the top quark enters only as an estimated loss, and the time between the end of the lattice runs and thermal equilibrium has not been followed. The heat itself is harmless: at $T_{\mathrm{rh}}=4\times10^{10}\,\mathrm{GeV}$ the published bound from thermal decay [[37]](#sources) allows a top quark of up to $176.5\,\mathrm{GeV}$, and $175.2\,\mathrm{GeV}$ at the highest temperature during reheating, $7\times10^{12}\,\mathrm{GeV}$. The lower edge $3.07$ belongs to $k=1.8$, which is already beyond the boundary found here. The window is what two constraints leave of a free parameter; it was not predicted beforehand.
+*Limitations.* Hypercharge is not on the lattice, the top quark enters only as an estimated loss, and the time between the end of the lattice runs and thermal equilibrium has not been followed. The heat itself is harmless: at $T_{\mathrm{rh}}=4\times10^{10}\,\mathrm{GeV}$ the published bound from thermal decay [[37]](#sources) allows a top quark of up to $176.5\,\mathrm{GeV}$, and $175.2\,\mathrm{GeV}$ at the highest temperature during reheating, $7\times10^{12}\,\mathrm{GeV}$. **The lower end and the top quark.** With $m_t=172.52\,\mathrm{GeV}$ the boundary $k=1.5$--$1.6$ gives $N_{\mathrm{eff}}=3.083$--$3.089$ as the lower end, which is $1.3$--$1.4\sigma$ above the measured value. With $m_t$ lower by two standard deviations ($171.86\,\mathrm{GeV}$) the field survives at $k=1.8$, which gives $3.07$. With $m_t$ higher by two it already escapes at $k=1.5$, and the window becomes narrower. The range $3.07$--$3.13$ includes this uncertainty. The window is what two constraints leave of a free parameter; it was not predicted beforehand.
 
 ### V.7.4 Dark matter {#f-secdm}
 
@@ -1475,10 +1476,10 @@ The fits are equally good. The best-fit tilt with DESI lies on the value that th
 
 |               | GRUT                                                                   | Standard model | Measured                                                             |
 |:--------------|:---------------------------------------------------------------------------|:---------------|:---------------------------------------------------------------------|
-| $N_{\mathrm{eff}}$ | $3.07$--$3.13$                                                             | $3.044$        | $2.990\pm0.070$; $\Delta N_{\mathrm{eff}}<0.107$ (95%) [[14]](#sources) |
+| $N_{\mathrm{eff}}$ | $3.07$--$3.13$ ($3.08$--$3.13$ at the measured $m_t$) | $3.044$        | $2.990\pm0.070$; $\Delta N_{\mathrm{eff}}<0.107$ (95%) [[14]](#sources) |
 | $n_s$         | $0.963$--$0.975$                                                           | free           | $0.9682\pm0.0032$; with DESI $0.9728\pm0.0029$ [[12]](#sources)    |
 | $r(n_s)$      | Table V.2, $\pm0.0003$ | free           | $<0.034$ (95%) [[12]](#sources)                                    |
-| $\alpha_s$ | $-0.0007$ to $-0.0009$ | free | $0.0062\pm0.0052$ [[39]](#sources) |
+| $\alpha_s$ | $-0.0007$ to $-0.0009$ | free | $0.0062\pm0.0052$ [[42]](#sources) |
 
 : Table V.4. The linked numbers. Two parameters, $e$ and $k$, are chosen. The first three rows were frozen on 31 December 2026; $\alpha_s$ was calculated later the same day.
 
@@ -1488,7 +1489,7 @@ GRUT Version 1 is refuted if $N_{\mathrm{eff}}$ or $n_s$ is found more than $3\s
 |:-------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Dark energy that evolves                                                                         | **Under pressure.** DESI DR2 with CMB $2.7\sigma$, with supernovae $3.0$--$3.5\sigma$ depending on the sample [[24]](#sources); DES combination $3.0\sigma$ [[25]](#sources)                                                                                                                                                                         |
 | Sum of neutrino masses below $0.059\,\mathrm{eV}$; inverted mass ordering with the present limit | **Under pressure.** For constant dark energy $\sum m_\nu<0.064\,\mathrm{eV}$ (95%), or $<0.053\,\mathrm{eV}$ with the Feldman--Cousins construction, which is below the minimum of $0.059\,\mathrm{eV}$ from oscillations; a more general analysis finds $3\sigma$ [[26]](#sources). The standard model with constant dark energy has the same problem |
-| Open spatial curvature, $\Omega_K>0$                                                             | **Under pressure.** Leans that way by $1.9\sigma$ in our fit and by $2.0$--$2.2\sigma$ in the newest DESI combinations [[24]](#sources)                                                                                                                                                                                                                |
+| Open spatial curvature, $\Omega_K>0$                                                             | **Under pressure.** Leans that way by $1.9\sigma$ in our fit and by $2.0$--$2.2\sigma$ in the newest DESI combinations [[24]](#sources). A measurement consistent with $\Omega_K=0$ cannot refute the theory, because inflation makes the curvature unmeasurably small                                                                                                                                                                                                                |
 | Majorana neutrinos (neutrinoless double beta decay)                                              | Not seen [[27]](#sources)                                                                                                                                                                                                                                                                                                                              |
 | Non-gravitational scattering of dark matter                                                      | One candidate event, global significance $2.6\sigma$ [[28]](#sources)                                                                                                                                                                                                                                                                                  |
 | A second weak force, mirror matter, or a further gauge boson coupled to matter                   | None seen                                                                                                                                                                                                                                                                                                                                                |
@@ -1512,11 +1513,13 @@ We went through all six scalar representations that couple $\nu_R$ to a member o
 
 3.  *The initial state.* Why $\chi$ began far from its minimum is not known.
 
-4.  *Quantum gravity.* The theory is an effective one. Nothing is said about the Planck scale. The extremely small coupling $g_W\sim10^{-39}$ of the scale symmetry may conflict with general conjectures about gauge forces in quantum gravity.
+4.  *Quantum gravity.* The theory is an effective one. Nothing is said about the Planck scale. The coupling of the scale symmetry, $g_W\sim4\times10^{-39}$, is in conflict with conjectures about gauge forces in quantum gravity, if they apply. The magnetic form of the weak gravity conjecture [[39]](#sources) would put the cutoff at $g_WM\sim10^{-20}\,\mathrm{GeV}$, which is below $m_w$ itself and 33 orders of magnitude below $H_{\mathrm{inf}}$. Its tower form for Stückelberg masses [[40]](#sources) gives $g_W^{1/3}M\sim4\times10^5\,\mathrm{GeV}$, also far below. The group of scale transformations is not compact, and the magnetic argument need not hold for it. But it has also been argued that in quantum gravity all continuous gauge groups are compact [[41]](#sources). None of this is proven. A larger $g_W$ would overproduce $w_\mu$, whose abundance grows as $m_w^{1/2}$, unless it were too heavy to be produced during inflation. Then it would be neither dark matter nor dark radiation.
 
-5.  *Measurement.* Which outcome occurs does not follow from the assumptions.
+5.  *Two sectors.* The algebraic construction (Sections [V.3](#f-secalg) and V.4) and the gravity--Higgs sector (Section [V.6](#f-secgrav)) share assumption A7, and neither is derived from the other. The values of $n_s$, $r$, $N_{\mathrm{eff}}$ and $m_w$ use the known field content of the Standard Model and nothing else from the construction. Part VI states what would join the two.
 
-6.  *Independence of the construction.* The chain was built with the result in view, and several assumptions (A10--A16) were selected because they lead to the observed world. For A6 the alternatives have been counted (Section [V.3.3](#f-sectwelve)); for the others they have not.
+6.  *Measurement.* Which outcome occurs does not follow from the assumptions.
+
+7.  *Independence of the construction.* The chain was built with the result in view, and several assumptions (A10--A16) were selected because they lead to the observed world. For A6 the alternatives have been counted (Section [V.3.3](#f-sectwelve)); for the others they have not.
 
 |                                           |     |                          |        |
 |:------------------------------------------|----:|:-------------------------|-------:|
@@ -1577,6 +1580,8 @@ Inserting Eq. (1) into $\tfrac{M^2}{2}(R+\beta X)$ and integrating $-\tfrac12\b
 | Lattice $96^3$, $L=14,20,30$, nine seeds, to $t=25$   | $1.15,\,1.30,\,1.45$      | $1.60$ at 22 and 23                 |
 | Lattice $64^3$, $L=20$, two seeds, to $t=60$          | $1.15$--$1.45$            |                                     |
 | Hartree, no lattice, to $t=60$                        | $1.13,\,1.3,\,1.5$        | $1.6$ at 52; $1.7$ at 28            |
+| Hartree, $m_t=171.86\,\mathrm{GeV}$, to $t=60$ | $1.15,\,1.5,\,1.8$ | |
+| Hartree, $m_t=173.18\,\mathrm{GeV}$, to $t=60$ | $1.15$ | $1.5$ at 51; $1.8$ at 24 |
 | Hartree with transverse $W$, $Z$, to $t=60$ | $1.3,\,1.5,\,1.55$ | $1.6$ at 55; $1.7$ at 28 |
 | One component, $e\to\infty$, as in [[15]](#sources) | $1.5$                     | $1.8$ at 20.1 (published: about 20) |
 
@@ -1673,25 +1678,33 @@ A first version should say what it can carry, and leave the door open where it e
 
 **What would close it:** a sentence made only of the sixteen assumptions that gives three copies with the same charges, lets all three mix, and forbids a fourth.
 
-### 3. Why does one state stay exactly the same?
+### 3. Are the two halves one theory?
+
+**What we know.** The looks give matter, its forces and the places. The free yardstick gives the beginning, the dark matter and the three numbers that we foretell. Both use the same sentence: nobody outside says how what is here belongs to what is there. But if one took the looks away, none of the three numbers would change.
+
+**What has been tried:** nothing yet. But there is a thought. The sixth look gives places as pairs of facts. They know directions and light, but no sizes, and the tenth change gives them their size. So far we take one and the same tenth change for the whole world. By our own sentence each place should have its own, and something has to compare them. That could be the yardstick from which the second half starts.
+
+**What would close it.** What compares the pairs from place to place has to bring the step, the turning and the twist by itself. Whatever else it brings has to vanish. And then the same three squares have to be left, and no fourth. If one of these fails, GRUT consists of two theories that fit together, and the next version has to say so.
+
+### 4. Why does one state stay exactly the same?
 
 This is assumption 6, and the forces hang on it. Two of thirty equally simple sentences give our world. **What would close it:** to show that the two lines at the beginning already contain it.
 
-### 4. The 35 numbers
+### 5. The 35 numbers
 
 **What has been tried.** We looked for relations between the weight of the electron, the strength of gravity and electricity. None followed from the law. That electron, muon and tau fit a simple rule is striking, but we have no reason for it.
 
 **What would close a part of it:** a single relation between two of the numbers that follows from the law and was written down before it was compared. Guessing combinations until one fits does not count.
 
-### 5. Two numbers that are far too large and far too small
+### 6. Two numbers that are far too large and far too small
 
 The number of the square of gravity is about $10^{119}$, and the one that ties the Higgs relation to it is about $10^{-33}$. In our law the slow growth of empty space and the small weight of things are these two numbers. **They are still put in, but they are now numbers of one law.** What would close it: a reason for either.
 
-### 6. The finest size
+### 7. The finest size
 
 GRUT says how space bends and how matter moves in it. What happens where both are equally strong, it does not say. And the free yardstick is only assumed for the law before quantum theory corrects it. **What would close it:** to show that the yardstick stays free with these corrections, or what becomes of it.
 
-### 7. Which possibility happens
+### 8. Which possibility happens
 
 The laws give the chances. Nothing in them says what will happen in a single case. We do not know whether this can be closed at all.
 
@@ -1872,7 +1885,7 @@ Every number that we have calculated comes from a short program that anyone can 
 
 This book and its programs have the DOI [10.5281/zenodo.25857351](https://doi.org/10.5281/zenodo.25857351). The newest version, and everything that was published under the name GRUT before, is at [10.5281/zenodo.19803663](https://doi.org/10.5281/zenodo.19803663). Earlier forms of GRUT rest on other foundations. This book does not use them, and what was found about them there still holds.
 
-**How it was made.** The research is directed by the author. AI systems did the calculations, the programs, the drafts and the mutual review under this direction, and the exchange is public. The reviewer named in Part IV refuted and corrected many steps on the way, but has not read this version as a whole. No one from outside has reviewed this work. The book may be used by anyone who names it (CC BY 4.0).
+**How it was made.** The research is directed by the author. AI systems did the calculations, the programs, the drafts and the mutual review under this direction, and the exchange is public. The reviewer named in Part IV refuted and corrected many steps on the way, but has not read this version as a whole. Right after it was published, a first review came in. It pointed out four places that were not exact enough, and they are corrected in this copy. There has been no peer review. The book may be used by anyone who names it (CC BY 4.0).
 
 ### Words
 
@@ -1944,12 +1957,15 @@ Numbers in square brackets in Part V mean this list. In the other parts the word
 36. Figueroa, D. G.; Rajantie, A.; Torrenti, F.: *Higgs-curvature coupling and post-inflationary vacuum instability.* [arXiv:1709.00398](https://arxiv.org/abs/1709.00398) (2017)
 37. Markkanen, Tommi; Rajantie, Arttu; Stopyra, Stephen: *Cosmological Aspects of Higgs Vacuum Metastability.* [arXiv:1809.06923](https://arxiv.org/abs/1809.06923) (2018)
 38. Dai, Liang; Miralda-Escudé, Jordi: *Gravitational Lensing Signatures of Axion Dark Matter Minihalos in Highly Magnified Stars.* [arXiv:1908.01773](https://arxiv.org/abs/1908.01773) (2019)
-39. Calabrese, E. et al.: *The Atacama Cosmology Telescope: DR6 Constraints on Extended Cosmological Models.* [arXiv:2503.14454](https://arxiv.org/abs/2503.14454) (2025)
-40. Naidu, Rohan P. et al.: *A Cosmic Miracle: A Remarkably Luminous Galaxy at $z_{\mathrm{spec}}=14.44$ Confirmed with JWST.* [arXiv:2505.11263](https://arxiv.org/abs/2505.11263) (2025)
-41. DESI Collaboration et al.: *DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints.* [arXiv:2503.14738](https://arxiv.org/abs/2503.14738) (2025)
-42. ATLAS Collaboration: *Observation of light-by-light scattering in ultraperipheral Pb+Pb collisions with the ATLAS detector.* [arXiv:1904.03536](https://arxiv.org/abs/1904.03536) (2019)
-43. CMS; ATLAS Collaborations: *Combination of the W boson polarization measurements in top quark decays using ATLAS and CMS data at $\sqrt{s} =$ 8 TeV.* [arXiv:2005.03799](https://arxiv.org/abs/2005.03799) (2020)
-44. Lambert, S. B.; Poncin-Lafitte, C. Le: *Determination of the relativistic parameter gamma using very long baseline interferometry.* [arXiv:0903.1615](https://arxiv.org/abs/0903.1615) (2009)
+39. Arkani-Hamed, N. et al.: *The String Landscape, Black Holes and Gravity as the Weakest Force.* [arXiv:hep-th/0601001](https://arxiv.org/abs/hep-th/0601001) (2006)
+40. Reece, M.: *Photon Masses in the Landscape and the Swampland.* [arXiv:1808.09966](https://arxiv.org/abs/1808.09966) (2018)
+41. Banks, T.; Seiberg, N.: *Symmetries and Strings in Field Theory and Gravity.* [arXiv:1011.5120](https://arxiv.org/abs/1011.5120) (2010)
+42. Calabrese, E. et al.: *The Atacama Cosmology Telescope: DR6 Constraints on Extended Cosmological Models.* [arXiv:2503.14454](https://arxiv.org/abs/2503.14454) (2025)
+43. Naidu, Rohan P. et al.: *A Cosmic Miracle: A Remarkably Luminous Galaxy at $z_{\mathrm{spec}}=14.44$ Confirmed with JWST.* [arXiv:2505.11263](https://arxiv.org/abs/2505.11263) (2025)
+44. DESI Collaboration et al.: *DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints.* [arXiv:2503.14738](https://arxiv.org/abs/2503.14738) (2025)
+45. ATLAS Collaboration: *Observation of light-by-light scattering in ultraperipheral Pb+Pb collisions with the ATLAS detector.* [arXiv:1904.03536](https://arxiv.org/abs/1904.03536) (2019)
+46. CMS; ATLAS Collaborations: *Combination of the W boson polarization measurements in top quark decays using ATLAS and CMS data at $\sqrt{s} =$ 8 TeV.* [arXiv:2005.03799](https://arxiv.org/abs/2005.03799) (2020)
+47. Lambert, S. B.; Poncin-Lafitte, C. Le: *Determination of the relativistic parameter gamma using very long baseline interferometry.* [arXiv:0903.1615](https://arxiv.org/abs/0903.1615) (2009)
 
 [s1]: https://arxiv.org/abs/2603.13226
 [s4]: https://arxiv.org/abs/1508.07161
@@ -2011,6 +2027,7 @@ Numbers in square brackets in Part V mean this list. In the other parts the word
 [p17]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/GRUT.md
 [s33]: https://arxiv.org/abs/1908.01773
 [s34]: https://arxiv.org/abs/1809.06923
+[s35]: https://arxiv.org/abs/hep-th/0601001
 [p35]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/DIFFERENT.md
 [p36]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/NAMES.md
 [p37]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/CLUMPS.md

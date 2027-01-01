@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| **[The book](BOOK.pdf)** | **All of it, 78 pages.** The story from the beginning until today in plain words, the tests, the theory in formulas, and how it can grow. [Read it as Markdown](book/GRUT_V1.md) |
+| **[The book](BOOK.pdf)** | **All of it, 79 pages.** The story from the beginning until today in plain words, the tests, the theory in formulas, and how it can grow. [Read it as Markdown](book/GRUT_V1.md) |
 | **[The theory in short](THEORY.md)** | What is assumed, what follows, the law in one line, and what is missing |
 | **[What it foretells](PREDICTIONS.md)** | Three numbers, and what would refute them |
 | **[The programs](code/README.md)** | What each one shows, and to which chapter it belongs |
@@ -38,6 +38,7 @@
 - **Nothing of its own has been confirmed by measurement**
 - **Some measurements lean against it:** constant dark energy by 2.7 to 3.5 sigma, a closed space by about 2 sigma, and its number of neutrinos by 1.1 to 2 sigma. There is also almost no room left for the weight of the neutrinos
 - **It does not say** why there are three families of matter, why matter was left over, or the values of its 35 numbers. *With its parts alone no matter would be left over. So a piece is missing*
+- **Its two halves are not one yet.** *The first gives matter and forces, the second the beginning and dark matter. They share one sentence, but neither follows from the other*
 - **No one outside the project has reviewed it**
 
 ## Check it yourself

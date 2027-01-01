@@ -1,17 +1,23 @@
 # Versions
 
-## Noted for 1.1
+## Noted for the next version
 
-*Version 1 is not changed. What comes up is collected here. [In full](https://github.com/ryangrvr/TestingGRUT/blob/a1a72a4a118d6246ffb41f51dfa1d21656340cbb/research/reality_framework/zero_and_one_20261230/AFTER_V1.md).*
+*[In full](https://github.com/ryangrvr/TestingGRUT/blob/332940dfdffd35d468fc45f2910a93befb2e04a5/research/reality_framework/zero_and_one_20261230/AFTER_V1.md), with what would decide it.*
 
-- **The lower end of the neutrino number:** 3.08 with the measured weight of the top quark, and 3.07 if it is two spreads lighter. Version 1 gives only 3.07. The range that was foretold stays 3.07 to 3.13
-- **How weakly the dark thing is tied:** conjectures about quantum gravity speak against it, and more sharply than Version 1 says
-- **The shape of space:** that it looks flat can never refute the theory, and only a confirmed saddle can. This belongs in the table too
-- **The largest open question inside the theory:** the first half of the book (matter and forces) and the second (the beginning and dark matter) share one sentence, but neither follows from the other yet
+- **Are the two halves of the book one theory?** The first gives matter and forces, the second the beginning and dark matter. They share one sentence, and neither follows from the other yet
 
 ## Version 1, 31 December 2026
 
 The first version of GRUT in its present form. Published on Zenodo the same day, DOI [10.5281/zenodo.25857351](https://doi.org/10.5281/zenodo.25857351). The files there are those of the commit `e9272164`.
+
+**Corrected copy.** A first review came in right after the book was published, and before anyone had downloaded it. It found four places that were not exact enough, and they are corrected in this copy:
+
+1. The range for the neutrinos begins at 3.07 only for the lightest top quark that is still allowed. With its measured weight it begins at 3.08. *The range that was foretold, 3.07 to 3.13, is unchanged*
+2. A space that looks flat does not refute the theory. Only a confirmed saddle does
+3. How sharply conjectures about quantum gravity speak against so weak a twist, now with numbers and sources
+4. That the two halves of the book do not follow from each other yet is now named as an open question
+
+No assumption, no number that is put in, no number that is foretold and no program is different.
 
 - One book: the story, the tests, the theory in formulas, and how it can grow
 - Sixteen assumptions, 35 numbers put in, one law, one beginning

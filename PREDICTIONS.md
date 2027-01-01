@@ -20,7 +20,7 @@
 
 *Added later, with Version 1:*
 
-- **3.07 is where our calculation ends.** *[With the carriers of the weak force on the grid](https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/FINISH.md#1-the-carriers-of-the-weak-force) the edge stays where it was, and the heat after the burst does no harm. The top quark is in it only as an estimate*
+- **3.07 holds for the lightest top quark that the measurements still allow.** *With its measured weight the range begins at 3.08. [With the carriers of the weak force in the calculation](https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/FINISH.md#1-the-carriers-of-the-weak-force) the edge stays where it was, and the heat after the burst does no harm*
 - **The slant itself changes a little with the size of the spots,** *by −0.0007 to −0.0009 per step (the running). That follows from the same two numbers. [Measured](https://arxiv.org/abs/2503.14454) is +0.006 ± 0.005*
 - *With 3.11 kinds of neutrinos the oldest light and the galaxies fit as well as in the usual theory,* [600.1 against 600.0,](https://github.com/ryangrvr/TestingGRUT/blob/6d5075c8de6d6b812f4b2283b47004e4d4ad5366/research/reality_framework/zero_and_one_20261230/sky_3.106.txt) *and the slant that fits best is 0.972 ± 0.003. GRUT says 0.972*
 
@@ -31,7 +31,7 @@
 - **A second weak force,** however heavy
 - **A growth of empty space that changes.** *There is a hint of it: 2.5 sigma in our own test, [2.7 to 3.5](https://arxiv.org/abs/2607.27410) for the surveyors. **This is where GRUT is most in danger.** The usual theory, with a constant growth, is in the same danger*
 - **All neutrinos together lighter than 0.059 eV** *(added later, with Version 1).* *With a constant growth [the sky says](https://arxiv.org/abs/2503.14744) less than 0.064, and less than 0.053 if one counts more carefully. It is already getting tight, for the usual theory too*
-- **A space bent like a saddle.** *The measurements lean that way: 1.9 sigma in our own test, [2.0 to 2.2](https://arxiv.org/abs/2607.27410) for the surveyors. That is in danger too*
+- **A space bent like a saddle.** *The measurements lean that way: 1.9 sigma in our own test, [2.0 to 2.2](https://arxiv.org/abs/2607.27410) for the surveyors. That is in danger too. A space that only looks flat does not refute us: the burst has made the ball too large to measure*
 
 ## What follows, and is no prediction
 
