@@ -52,3 +52,66 @@ I had asked at the end of the bridge whether the number of looks is the height o
 | **It clashes** | if the count has to go on at rest |
 
 **What none of this can show:** that such a growth really happened. *A way is only a way. If one is found, I say what it costs and what could refute it.*
+
+---
+
+*Everything below was written after the calculation.* Program: [crossing.py](../code/crossing.py) ([what it printed](../code/crossing.txt), [the edges](../code/crossing_edges.json)). *The thin margin at the edge was calculated again a thousand times more tightly. It stays the same to six digits.*
+
+## The verdict
+
+| Way | Verdict |
+|---|---|
+| **1. The second reviewer's** | **The silence stands,** by their own gate. *The pages need only 48 to 212 questions. But the world has to last as well, and for that it takes 2.8 to 3.6 × 10¹¹* |
+| **2. Let the count choose** | **Does not cross, in neither reading.** *Both take a world just at an edge, with a curvature share of 0.77 today* |
+| **3a. One look, one question** | **Does not cross.** 0 of 100 |
+| **3b. One times itself, like an edge** | **Does not cross.** 0 of 100 |
+| **3c. One times itself, like a room** | **A matter of luck.** 93 of 100 |
+| **3d. The whole, times itself** | **Crosses.** 100 of 100 |
+| **4. Does it go on by itself?** | **Yes. From the first world that lasts, the law carries the count alone, until today, and then it stands still** |
+
+> **The gap can be crossed, but not with what is in Version 1. It takes one sentence more: the world does not add to itself one question at a time, it takes itself as a whole, twice.** *And once a world lasts, nothing more is needed. What rolls away is what the room gains.*
+
+## 1. One count, from the sixth look until today
+
+What a world can hold, at each time, with e = 100:
+
+| When | Yes-or-no questions |
+|---|---:|
+| After the sixth look | 6 |
+| *The gap* | |
+| The first world that lasts | 3 × 10¹¹ |
+| The patterns in the oldest light are made | 3 × 10¹² |
+| The first heat | 3 × 10¹⁴ |
+| Things become heavy | 5 × 10⁶⁵ |
+| Atoms | 6 × 10¹¹³ |
+| Today | 3 × 10¹²² |
+| At rest. *There it stands still* | 5 × 10¹²² |
+
+**That answers the question at the end of the bridge.** The number of looks need not push the swing. *The law does it already:* along the whole burst, what rolls away and what the room gains are equal to one part in a hundred thousand. *That is known as the first law of horizons, and it is the sentence of the book "what matter weighs, the room has to give", seen from the other side.* And because the count ends at rest, the growth of empty space stays as constant as Version 1 says. *There is no clash, and no help either: the measurements that lean against a constant growth still do.*
+
+## 2. Why small steps fail
+
+*The world falls back or lasts on a very thin edge.* A world that lies above it by less than 5 to 47 millionths of itself lasts, but it is strongly curved today. **With small steps the first world that lasts always lies in that thin strip.** With one question more each time it would miss by some millions of questions. With large steps one jumps over the strip.
+
+*And the lucky and the unlucky choice end alike.* If each question more halves the chance, the world sits at the lower edge. If it doubles the chance, it sits at the upper one. **Both known rules for the beginning, that of Vilenkin and that of Hartle and Hawking, give with our law a world that is strongly curved today.** *That is known for hills like ours, too. It means that neither can be our beginning.*
+
+## 3. The whole, times itself
+
+From 6 questions it takes 36 steps to 4 × 10¹¹. **The 36 means nothing.** From every other beginning between 1 and 1000 it works as well, in all 400,000 cases. *It works because the worlds that last reach over a factor of about eight, and a step of two cannot jump over that.*
+
+**Is there a reason for it?** *Found only afterwards, and so it does not count as a derivation.* The book says: "For each thing that it wants to tell apart, it needs one question that is surely unused." If a world wants to recognize not one thing but *all of itself*, it needs as many unused questions again as it has. That doubles them. **So the sentence would be: after the sixth look the world recognizes itself as a whole.**
+
+**What it costs, and what speaks against it:**
+
+- **It is a new assumption.** By the rules of the book that makes a Version 2 and not a 1.1
+- **It is not a law of motion.** *All the small worlds on the way fall back together. What keeps count from one to the next, I cannot say*
+- **The rules that are in the book fail,** the edge as well as the single look. *I had hoped for the edge, because there relations are counted*
+- **It foretells nothing of its own.** *Every long burst gives a world without visible curvature*
+
+**What would refute it:** any curvature of space that is measured, of either sign.
+
+## 4. What follows for the plan
+
+*For 1.1:* the table in section 1 can go in, and with it the reason for assumption 10. Both need no new assumption, and both make Version 1 clearer. **The crossing itself belongs to Version 2, if it gets a reason of its own.** Until then it stands here.
+
+**B/C stands, with zero confirmed novel predictions.**

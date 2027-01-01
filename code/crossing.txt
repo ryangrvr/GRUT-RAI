@@ -1,0 +1,37 @@
+e    75: lasts from 2.793e+11 questions ; curvature can no longer be seen from 1.3e+07 more on ; lasts up to 2.162e+12, and there it is flat enough up to 3.8e+09 less
+e    85: lasts from 3.038e+11 questions ; curvature can no longer be seen from 8.4e+06 more on ; lasts up to 2.358e+12, and there it is flat enough up to 3.7e+09 less
+e    95: lasts from 3.220e+11 questions ; curvature can no longer be seen from 5.6e+06 more on ; lasts up to 2.504e+12, and there it is flat enough up to 3.6e+09 less
+e   105: lasts from 3.358e+11 questions ; curvature can no longer be seen from 3.9e+06 more on ; lasts up to 2.615e+12, and there it is flat enough up to 3.6e+09 less
+e   115: lasts from 3.464e+11 questions ; curvature can no longer be seen from 2.8e+06 more on ; lasts up to 2.701e+12, and there it is flat enough up to 3.6e+09 less
+e   125: lasts from 3.548e+11 questions ; curvature can no longer be seen from 2.1e+06 more on ; lasts up to 2.769e+12, and there it is flat enough up to 3.6e+09 less
+e   132: lasts from 3.597e+11 questions ; curvature can no longer be seen from 1.7e+06 more on ; lasts up to 2.808e+12, and there it is flat enough up to 3.5e+09 less
+e   140: lasts from 3.644e+11 questions ; curvature can no longer be seen from 1.4e+06 more on ; lasts up to 2.846e+12, and there it is flat enough up to 3.5e+09 less
+
+1. the second reviewer: pages that are written in a burst of 62 steps
+   the twelve carriers alone  0.26 questions in one horizon, renewed 3 times at each step:   48 in all
+   everything light           1.14 questions in one horizon, renewed 3 times at each step:  212 in all
+   but the world has to last as well, and for that it needs 2.8e+11 to 3.6e+11. So the least number is above 1e10: by the gate the silence stands
+
+2. let the count of questions choose, among the worlds that never fall back
+   each question more halves the chance : the most likely one has 3.293e+11 questions, curvature share today 0.77. One that is flat enough is less likely by 2^-5e+06
+   each question more doubles the chance: the most likely one has 2.564e+12 questions, curvature share today 0.77. One that is flat enough is less likely by 2^-4e+09
+   without asking that it lasts, the second rule takes the world at rest, 5e+122 questions: empty from the start, no burst, no matter
+
+3. let it grow by a rule, and take the first world that lasts
+   a one look, one question           first lasting world lies on average 1.5e-12 of itself above the edge ; not curved today in   0 of 100
+   b one times itself, like an edge   first lasting world lies on average 1.7e-06 of itself above the edge ; not curved today in   0 of 100
+   c one times itself, like a room    first lasting world lies on average 1.3e-04 of itself above the edge ; not curved today in  93 of 100
+   d the whole times itself           first lasting world lies on average 2.4e-01 of itself above the edge ; not curved today in 100 of 100
+   needed above the edge: 4.7e-05 of itself at e = 75, 3.9e-06 at e = 140
+   by the last rule it takes 36 steps from 6 to 4.12e+11. And from other beginnings than 6, for every number from 1 to 1000 and all 400 values: not curved in 100.00 of 100
+
+4. does it go on by itself once it runs? A world with all it contains can hold 24 pi^2 M^4 / (all that is in it, per room)
+   what rolls away against what the room gains, from the first moment through 236 steps: they differ by 1e-05 at most
+      after the sixth look                   6e+00 questions
+      the first that lasts                   3e+11 questions
+      when the patterns we see were made     3e+12 questions
+      first heat, 1e15 GeV                   3e+14 questions
+      things become heavy, 160 GeV           5e+65 questions
+      atoms, 0.26 eV                         6e+113 questions
+      today                                  3e+122 questions
+      at rest, and there it stands still     5e+122 questions

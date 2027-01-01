@@ -9,7 +9,8 @@
 | | Question | State |
 |---|---|---|
 | 1 | [Does the algebra do work, or is it only a filing cabinet?](SWAP_TEST.md) | **Done.** The numbers foretold do not need it. One statement that can be measured comes from it alone: that space is closed |
-| 2 | [The bridge: from what the world can contain to how it runs](BRIDGE.md) | **Begun.** Capacity gives a reason for the twelve carriers, and for the beginning high on the hill. Between 64 parts and 3 × 10¹¹ questions there is a gap |
+| 2 | [The bridge: from what the world can contain to how it runs](BRIDGE.md) | **Done.** Capacity gives a reason for the twelve carriers, and for the beginning high on the hill. Between 64 parts and 3 × 10¹¹ questions there is a gap |
+| 2b | [Crossing the gap](CROSSING.md) | **Done.** Only one of four rules crosses, and it needs a new assumption: the whole, times itself. *That would be Version 2.* From the first world that lasts, the law carries the count alone until today |
 | 3 | The grid: electricity as well, the top quark, and the way to an even warmth | Open. *What would count is written down before it runs* |
 | 4 | The dark waves: do the clumps last in a galaxy? Two calculations differ by a fifth | Open |
 | 5 | Does the free yardstick survive the corrections of quantum theory? | Open |
@@ -24,4 +25,4 @@
 - No number that was foretold is changed afterwards
 - What fails stays visible
 
-The log, with the time at which each criterion was written: [TestingGRUT](https://github.com/ryangrvr/TestingGRUT/tree/0fbfcc3d3070816feb9143d35bf7fa6dae90c2c7/research/reality_framework/zero_and_one_20261230)
+The log, with the time at which each criterion was written: this branch, and for the first two questions [TestingGRUT](https://github.com/ryangrvr/TestingGRUT/tree/0fbfcc3d3070816feb9143d35bf7fa6dae90c2c7/research/reality_framework/zero_and_one_20261230)
