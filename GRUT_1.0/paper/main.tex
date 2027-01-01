@@ -1,0 +1,377 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern,microtype}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{adjustbox,caption}\captionsetup{skip=7pt,font=small}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,longtable,array,graphicx,enumitem,xcolor}
+\usepackage[colorlinks,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\newcommand{\Mp}{M}\newcommand{\Rn}{\mathring{R}}\newcommand{\eps}{\varepsilon}\newcommand{\dd}{\partial}
+\newcommand{\GeV}{\,\mathrm{GeV}}\newcommand{\eV}{\,\mathrm{eV}}\newcommand{\Neff}{N_{\rm eff}}
+\newcommand{\st}[1]{\textsc{#1}}
+\newcommand{\repo}{https://github.com/ryangrvr/TestingGRUT}
+\newcommand{\ver}{1.0.1}
+\setlist{itemsep=2pt,topsep=3pt}
+\theoremstyle{definition}\newtheorem{ass}{A}
+\title{\textbf{GRUT 1.0}\\[4pt]\large One self-related structure: a Standard Model family,\\ Weyl-invariant gravity with torsion, and three linked cosmological numbers}
+\author{D.~Ryan Grover\\\small Independent researcher, Grand Responsive Universe Theory (GRUT) program}
+\date{1 January 2027 \quad$\cdot$\quad Version \ver}
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent GRUT (Grand Responsive Universe Theory) starts from one idea: there is a single thing, and it is related to nothing but itself. We write this as two lines, $0=1-1$ and $1=1\times1\times\cdots$, and make it precise with sixteen named assumptions. Repeated Cayley--Dickson doubling, one multiplication rule, one common sign and one common imaginary unit then select the gauge algebra $su(3)\oplus su(2)\oplus u(1)$ with exactly twelve generators, one family of sixteen Weyl fermions with the observed charges including a right-handed neutrino, and a relation with the quantum numbers of the Higgs doublet. Further doublings supply spin, the Lorentz group, and a de~Sitter space-time. Requiring that no one outside fixes how internal frames, local frames and \emph{units of length} compare from place to place leads to Yang--Mills theory and to Einstein--Cartan gravity with local Weyl invariance, whose gravity--Higgs sector is the sum of two squares with six numbers. The Planck mass, the cosmological constant and the electroweak scale enter only as pure numbers. In this theory the parity-odd torsion scalar drives inflation, and the torsion trace is a massive vector that can be the dark matter. With two numbers chosen, three observables are linked: $\Neff=3.07$--$3.13$, the scalar tilt $n_s$, and the tensor-to-scalar ratio $r(n_s)$, with $r=0.0048$ at $n_s=0.9705$. We confirm the last relation with the exact mode equations. \textbf{Limits.} The resulting laws are the known ones. Nothing specific to GRUT has been confirmed by measurement, and $\Neff$ leans away from the present value by $1.1$--$2\sigma$. The theory requires constant dark energy, which recent surveys disfavor at $2.7$--$3.2\sigma$, and closed space, against which they lean by about $2\sigma$. Three families and 35 numbers are put in. With its present content the theory leaves no baryon asymmetry, so a piece is missing. GRUT 1.0 is a working theory built on known laws; it is not a complete theory of everything.
+\end{abstract}
+\tableofcontents
+
+\section{Scope and status}
+This paper states GRUT 1.0 in standard notation, so that each step can be checked. A textbook in plain language~\cite{textbook} and all programs~\cite{code} accompany it. We use four labels throughout:
+\begin{center}\begin{tabular}{@{}ll@{}}\toprule
+\st{Derived} & follows by calculation from the listed assumptions\\
+\st{Assumed} & one of the assumptions of Section~\ref{sec:ass}\\
+\st{Input} & a measured number or fact that the theory does not supply\\
+\st{Known} & established by others; cited and not repeated here\\\bottomrule\end{tabular}\end{center}
+
+\paragraph{What is claimed.} (i) One chain of reasoning leads from the two lines to the field content and the Lagrangian of the Standard Model with Dirac neutrinos plus gravity. (ii) The gravity--Higgs sector has a compact form in which inflation, reheating and dark matter come from the geometry. (iii) This gives three observables linked by two numbers, and a list of statements that would refute the theory.
+\paragraph{What is not claimed.} No law of nature in this paper is new. The mathematics is known, and most ingredients of the cosmology have been found before, as cited. No result specific to GRUT has been confirmed experimentally. The end point was known while the chain was built; wherever a choice was guided by it, we list the choice as an assumption.
+
+Conventions: $\hbar=c=k_B=1$, signature $(-,+,+,+)$, reduced Planck mass $\Mp=2.435\times10^{18}\GeV$.
+
+\section{The assumptions}\label{sec:ass}
+\textbf{From the idea}
+\begin{ass}\label{a1} \emph{It sees itself.} Each step pairs what there is with its mirror image (Cayley--Dickson doubling).\end{ass}
+\begin{ass}\label{a2} Something joined with something never gives nothing (no zero divisors).\end{ass}
+\begin{ass}\label{a3} \emph{It acts on itself}: after $=$ change $\times$ before.\end{ass}
+\begin{ass}\label{a4} It tells itself from its opposite, everywhere in the same way: one common sign, that is, one complex structure.\end{ass}
+\begin{ass}\label{a5} What preserves that sign acts, and appears as a gauge generator.\end{ass}
+\begin{ass}\label{a6} One state is left exactly unchanged, as a vector and not only as a ray, by as many generators as possible.\end{ass}
+\begin{ass}\label{a7} Nothing comes from outside: no further parts, no units, no preferred slicing, and no external rule for comparing internal frames, local frames or units of length at different places. What compares has a dynamics of its own, built from its field strength.\end{ass}
+\par\medskip\noindent\textbf{From established physics}
+\begin{ass}\label{a8} Quantum theory, with one imaginary unit shared by all changes.\end{ass}
+\begin{ass}\label{a9} All observers are equivalent.\end{ass}
+\par\medskip\noindent\textbf{Chosen}
+\begin{ass}\label{a10} At the beginning there was only space, with the parity-odd torsion scalar far from its minimum and every other field in its lowest state.\end{ass}
+\begin{ass}\label{a11} The first eight parts stay distinguished from those added later.\end{ass}
+\begin{ass}\label{a12} The two copies that appear at the fifth doubling are spin states and not two families.\end{ass}
+\begin{ass}\label{a13} The sixth doubling describes places: incidence of pairs of states. The tenth change sets their scale.\end{ass}
+\begin{ass}\label{a14} At a place there is only what is made of its two states (no mirror fermions).\end{ass}
+\begin{ass}\label{a15} In the infinite product $1\times1\times\cdots$ the order does not matter.\end{ass}
+\begin{ass}\label{a16} The law has the simplest form: polynomial terms, torsion entering only through curvature and through the comparison of units, and no kinetic term with a negative direction.\end{ass}
+
+\noindent\emph{Made explicit in version \ver:} the last sentence of A\ref{a7}, the last clause of A\ref{a10} and the torsion clause of A\ref{a16}. They were used in version 1.0 without being listed. No number changes.
+
+\section{From one thing to one family}\label{sec:alg}
+\subsection{Why eight}
+Doubling sends an algebra to pairs $(a,b)(c,d)=(ac\mp\bar d b,\;da+b\bar c)$. With the upper sign one obtains $\mathbb R,\mathbb C,\mathbb H,\mathbb O$ and then the sedenions; with the lower sign the first step already contains $(1+s)(1-s)=0$. The norm is multiplicative up to eight dimensions and fails at sixteen, for example $(e_1+e_{10})(e_4-e_{15})=0$. Hence A\ref{a2} fixes the sign and allows exactly three doublings with full multiplication (Hurwitz; \st{known}~\cite{math/0105155}). Commutativity is lost at the second step and associativity at the third.
+
+\subsection{Color and electric charge}
+Let change, before and after be octonions with $a=c\,b$ (A\ref{a3}). The transformations $(g_c,g_b,g_a)$ with $g_a(c\,b)=g_c(c)\,g_b(b)$ form $\mathrm{Spin}(8)$, of dimension 28. Demanding one common complex structure on all three (A\ref{a4}) leaves a subalgebra of dimension ten,
+\begin{equation} spin(8)\;\longrightarrow\; su(3)\oplus u(1)_1\oplus u(1)_2 ,\end{equation}
+under which ``before'' and ``after'' each split into a singlet and a triplet with charges $(q_1;q_2)=(\mp\tfrac12;\,-1\text{ or }\tfrac13)$, the upper sign for ``before''. One state is left unchanged only by the combination $Q=q_1+\tfrac12q_2$ (A\ref{a6}), which gives
+\begin{equation} Q:\qquad -1,\quad -\tfrac13\ (\times3),\quad 0,\quad +\tfrac23\ (\times3).\end{equation}
+The thirds follow from three colors. Related constructions are \st{known}~\cite{1603.04078,2006.16265}.
+
+\subsection{Both chiralities and twelve generators}\label{sec:twelve}
+At sixteen parts zero divisors appear, so not every change may act. Changes that never annihilate and share one imaginary unit (A\ref{a2}, A\ref{a8}) form a set of nine anticommuting operators $\Gamma_1,\dots,\Gamma_9$ on $\mathbb C^{16}$ with
+\begin{equation}\Gamma_1\Gamma_2\cdots\Gamma_9=i .\end{equation}
+The products $\Gamma_a\Gamma_b$ and $i\Gamma_a$ generate $so(10)$ acting on its $\mathbf{16}$. Three reductions follow.
+\begin{enumerate}
+\item Keeping the sign of A\ref{a4} (A\ref{a5}) leaves 15 generators, $su(3)\oplus su(2)_L\oplus su(2)_R\oplus u(1)_{B-L}$.
+\item At most 12 of these annihilate a given vector (A\ref{a6}). The maximum is reached on the color singlets. These are related by $SU(2)_L\times SU(2)_R$ rotations and by the exchange of the two $su(2)$ factors, so the choice is unique up to naming: we call the invariant state $\nu_R$ and the surviving $su(2)$ the weak one. The stabilizer is
+\begin{equation} su(3)\oplus su(2)_L\oplus u(1)_Y .\end{equation}
+For a ray instead of a vector the count would be 13. We checked the maximum over 4000 states with independent code.
+\item Under it $\mathbf{16}=(\mathbf3,\mathbf2)_{1/6}+(\mathbf1,\mathbf2)_{-1/2}+(\bar{\mathbf3},\mathbf1)_{-2/3}+(\bar{\mathbf3},\mathbf1)_{1/3}+(\mathbf1,\mathbf1)_{1}+(\mathbf1,\mathbf1)_{0}$, written as left-handed fields.
+\end{enumerate}
+The sums $\sum Y$, $\sum Y^3$, and $\sum Y$ over weak doublets and over color triplets vanish, so the theory is free of gauge and mixed anomalies. Gauge bosons beyond the twelve would violate A\ref{a5} or A\ref{a6}: there is no second weak force, and no gauge boson that mediates proton decay.
+
+\subsection{The Higgs relation}\label{sec:higgsrel}
+A bilinear tie between two members of the $\mathbf{16}$ is a product of an odd number of the ten steps. The ties by one, three and five steps number $10$, $120$ and $126$ and together exhaust $16\times16=256$. The one-step tie that distinguishes the first eight parts from the second eight (A\ref{a11}) has, under the twelve generators, the quantum numbers $(\mathbf1,\mathbf2)_{1/2}$ of the Higgs doublet. Nine of the twelve generators leave its direction unchanged and three do not, which is the observed pattern of massless and massive gauge bosons.
+
+\paragraph{What is not derived.} The theory gives one family. We take the number of families, all Yukawa couplings and all gauge couplings as \st{input}.
+
+\section{Spin, space and time}
+\subsection{The fifth doubling}
+With 32 parts and the same nine changes, the operators commuting with all changes form an algebra of real dimension eight, spanned by $1$, $i$, three rotations and three boosts: the Lorentz algebra $sl(2,\mathbb C)$. Each fermion carries spin $\tfrac12$ (A\ref{a12}), and the halves with and without weak charge have opposite chirality. A state $\psi$ defines
+\begin{equation} X=\psi\psi^\dagger=\begin{pmatrix}t+z&x-iy\\x+iy&t-z\end{pmatrix},\qquad \det X=t^2-x^2-y^2-z^2 .\end{equation}
+For a sum over unit states, $\det\sum_j\psi_j\psi_j^\dagger=\sum_{j<k}\big(1-|\langle\psi_j|\psi_k\rangle|^2\big)$. Read as proper time, it is a sum over differences between pairs of states and never decreases when states are added. That reading is an interpretation; the identity is exact.
+
+\subsection{The sixth doubling}
+With 64 parts, a state has four complex components with an invariant form of signature $(2,2)$: a twistor. A totally null pair of such states is labeled by four real numbers, and the pairing of two such planes gives the interval $t^2-x^2-y^2-z^2$ up to scale (\st{known}: Penrose~\cite{1712.02196}). The tenth change, which reverses $i$ and therefore cannot act as a gauge generator, serves as the structure that fixes the scale (A\ref{a13}). It reduces the conformal group to $SO(4,1)$, so that empty space is de~Sitter space in its closed slicing,
+\begin{equation} ds^2=-d\tau^2+\ell^2\cosh^2(\tau/\ell)\,d\Omega_3^2 .\end{equation}
+The length $\ell$ is \st{input}. Spatial sections are closed. After inflation the curvature is small; its sign remains a prediction (Section~\ref{sec:false}).
+
+\section{Laws for matter and gauge fields}
+\subsection{Matter}
+Suppose every solution, and every superposition of solutions, is normalized on \emph{every} space-like hypersurface (A\ref{a7}--A\ref{a9}). For a two-component state the only invariant current is $J^\mu=\psi^\dagger\bar\sigma^\mu\psi$. By polarization $\nabla_\mu(\phi^\dagger\bar\sigma^\mu\psi)=0$ must hold for all pairs of solutions, which leaves
+\begin{equation} i\bar\sigma^\mu D_\mu\psi=\text{(terms without derivatives)} .\end{equation}
+For sixteen two-component fields the admissible terms form $so(64)$, of dimension 2016. They split into gauge connections $(4\times256=1024)$, symmetric mass matrices $(272)$, and antisymmetric tensor couplings $(720)$ that need a background tensor and vanish in empty space. Gauge and Yukawa couplings are therefore the only possibilities. With a mass term $E^2=p^2+m^2$.
+
+\subsection{Gauge fields}
+No external comparison of internal frames (A\ref{a7}) gives local gauge invariance. With at most two derivatives (A\ref{a16}) each simple or abelian factor has one Lagrangian, $-\tfrac1{4g^2}F_{\mu\nu}F^{\mu\nu}$; for $su(3)$ we rely on the known result. On closed spatial sections Gauss's law makes every total gauge charge vanish.
+
+\section{Gravity with free units}\label{sec:grav}
+\subsection{Fields}
+The same principle applied to local frames gives a tetrad $e^a_\mu$ and an independent Lorentz connection $\omega^{ab}_\mu$. We write its torsion in terms of the trace vector $v_\mu$ and the axial vector $a_\mu$; the remaining tensor part vanishes on shell here. The two curvature scalars are
+\begin{align} R&=\Rn+2\mathring\nabla_\mu v^\mu-\tfrac23v^2+\tfrac1{24}a^2,&
+X&=-\tfrac12\mathring\nabla_\mu a^\mu+\tfrac13a_\mu v^\mu, \label{eq:split}\end{align}
+with $X$ proportional to $\eps^{\mu\nu\rho\sigma}R_{\mu\nu\rho\sigma}$~\cite{2108.05897}. Applied to units of length it gives local Weyl invariance, under which $g\to\Omega^2g$, $(R,X)\to\Omega^{-2}(R,X)$ and $H\to\Omega^{-1}H$, while $\omega^{ab}$ and $a_\mu$ are inert. The torsion trace shifts, $v_\mu\to v_\mu+3\,\dd_\mu\ln\Omega$ up to a sign convention, so that
+\begin{equation} W_\mu=\tfrac13v_\mu \end{equation}
+is the gauge field of local scale transformations. No additional field is needed. That torsion can play this role is \st{known}~\cite{2108.05897}.
+
+\subsection{The law: two squares}
+No dimensionful constant is allowed. The most general polynomial of weight four in $R$, $X$ and $|H|^2$ has six coefficients and can be written as
+\begin{equation}\boxed{\;\begin{aligned}\frac{\mathcal L}{\sqrt{-g}}={}&a\,\big(R+eX+\eta|H|^2\big)^2+c\,\big(X+s|H|^2\big)^2-\lambda|H|^4\\&-\frac{1}{4g_W^2}W_{\mu\nu}W^{\mu\nu}-|D_\mu H|^2+\mathcal L_{\rm gauge}+\mathcal L_{\rm ferm}\end{aligned}\;}\label{eq:law}\end{equation}
+with $D_\mu H=(\dd_\mu+W_\mu-iA_\mu)H$.
+
+\paragraph{Why these squares.} The following statement fixes the action, including parity-odd terms.
+
+\smallskip\noindent\emph{Proposition.} Let $Q$ be a Lorentz-invariant quadratic form in the curvature $R^{ab}{}_{\mu\nu}$ of an independent Lorentz connection. If its kinetic form, the part quadratic in $\dot\omega^{ab}_i$, has no negative direction, then up to total derivatives $Q$ is a combination of $R^2$, $RX$ and $X^2$.
+
+\smallskip\noindent\emph{Proof.} There are ten invariants, two of them total derivatives (Euler and Pontryagin). The 18 velocities split under rotations into spins $0$, $1$ and $2$, each occurring twice (boost and rotation parts), so that the kinetic form consists of three symmetric $2\times2$ blocks $K_0,K_1,K_2$. All ten invariants satisfy the single linear relation $\operatorname{tr}K_1+\operatorname{tr}K_2=0$. If no block has a negative direction, both traces are non-negative and hence zero, so $K_1=K_2=0$. The invariants with this property have three independent kinetic forms, those of $R^2$, $RX$ and $X^2$. The relation was obtained by solving the invariance conditions explicitly (\texttt{check/squares.py}). $\square$
+
+\smallskip\noindent The criterion is sufficient for health and not necessary: for small fluctuations other quadratic torsion theories are free of ghosts and tachyons because constraints remove the dangerous modes~\cite{1812.02675}. The spin-zero modes are the ones known to remain healthy in the nonlinear theory~\cite{gr-qc/0112030}. Selecting by the kinetic form is part of A\ref{a16}.
+\paragraph{What is left out.} Weyl invariance also allows explicit torsion terms, such as $a^2|H|^2$, $a^2R$ and $(a^2)^2$~\cite{2406.11956}. A\ref{a16} excludes them. They would not matter for the results below unless their coefficients exceeded about $10^6$: during inflation $a^2\lesssim10H^2$, so that a coefficient $\kappa$ changes the kinetic term of Eq.~\eqref{eq:einstein} by a relative amount of order $10^{-8}\kappa$.
+
+\subsection{Reduction}\label{sec:red}
+Introduce $F=\dd\mathcal L/\dd R$ and $G=\dd\mathcal L/\dd X$. Then $\mathcal L=FR+GX-V$, and the Weyl gauge $F=\Mp^2/2$ defines the unit of length. With $\beta\equiv G/F$,
+\begin{equation} V=\frac{\Mp^4}{16a}+\frac{\Mp^4}{16c}(\beta-e)^2-\frac{\eta\Mp^2}2|H|^2+\lambda|H|^4+\frac{s\Mp^2}{2}(e-\beta)|H|^2 .\label{eq:V}\end{equation}
+Each number has one task (Table~\ref{tab:six}). Equation~\eqref{eq:split} makes $a_\mu$ algebraic, $a_\mu=-6(\dd_\mu\beta+\tfrac23\beta v_\mu)$. After insertion the trace vector appears quadratically, and completing the square gives
+\begin{equation} v_\mu=-\frac{3\beta\,\dd_\mu\beta}{2(1+\beta^2)}+3w_\mu .\end{equation}
+The first term is a pure gradient and has no field strength, so that $w_\mu$ decouples exactly:
+\begin{equation}\frac{\mathcal L}{\sqrt{-g}}=\frac{\Mp^2}2\Rn-\frac{3\Mp^2}{4}\frac{(\dd\beta)^2}{1+\beta^2}-\frac1{4g_W^2}w_{\mu\nu}w^{\mu\nu}-3\Mp^2(1+\beta^2)w_\mu w^\mu-V-|D H|^2+\dots\label{eq:einstein}\end{equation}
+Gravity is Einstein's. There is one additional scalar, $\beta=\sinh\!\big(\sqrt{2/3}\,\chi/\Mp\big)$ with $\chi$ canonical, and one additional vector, of mass
+\begin{equation} m_w^2=6\,g_W^2\,\Mp^2\,(1+\beta^2)>0 .\label{eq:mw}\end{equation}
+Fermions couple minimally to $a_\mu$, which adds only terms suppressed by powers of $\Mp$. In this first-order form the curvature enters linearly, so that the count of degrees of freedom is exact and not limited to small fluctuations. The cosmological constant is $\Lambda=\Mp^2/16a$.
+
+\begin{table}[t]\centering\small\caption{The six numbers of the gravity--Higgs sector, with values for $e=90$, $k=1.3$.}\label{tab:six}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}clll@{}}\toprule
+& Decides & Relation & Value\\\midrule
+$a$ & cosmological constant & $\Lambda=\Mp^2/16a$ & $8.5\times10^{118}$\\
+$e$ & tilt of the primordial spectrum & position of the minimum & $\gtrsim75$; $75$--$140$ from CMB + DESI\\
+$c$ & amplitude of the spectrum & $m_\chi^2=\Mp^2(1+e^2)/12c$ & $3.4\times10^{12}$\\
+$\eta$ & electroweak scale & $v^2=\eta\Mp^2/2\lambda$ & $2.6\times10^{-33}$\\
+$s$ & Higgs coupling to $\chi$; reheating & $k=2cs/(e-\beta_*)$ & $1.8\times10^{-11}$\\
+$\lambda$ & Higgs self-coupling & $m_h^2=2\lambda v^2$ & $0.129$\\\bottomrule\end{tabular}\end{adjustbox}\end{table}
+
+\paragraph{The electroweak scale.} The coefficient written in front of $|H|^4$ when the squares are multiplied out is not the measured $\lambda$. With this distinction $v=246\GeV$ needs no dimensionful input; it corresponds to the pure number $\eta$. Why $\eta$ is small is not explained, and the $s$-term contributes of order $10^{8}\GeV$ to the Higgs mass parameter at one loop, which must cancel to about one part in $10^{12}$. The hierarchy problem is therefore restated and not solved.
+\paragraph{Quantum corrections.} Equation~\eqref{eq:law} is the classical law. Running couplings usually break Weyl invariance. The symmetry can be kept if the regularization scale is tied to $F^{1/2}$, in which case only ratios $E/F^{1/2}$ run, at the price of treating the theory as an effective one. We do not prove that this extends to all orders.
+
+\subsection{Consequences}
+\begin{itemize}
+\item \emph{Strength of gravity.} $\Mp^2=4aR_0$ with $R_0=4\Lambda$ in the vacuum: the Planck mass is the unit set by the vacuum curvature. Gravity attracts because $R_0>0$.
+\item \emph{Solar system.} The static spherical solution of $R^2$ alone is $f=1-2m/r-\Lambda r^2/3$ for any $m$ and $\Lambda$, hence $1.751''$ for light at the solar limb and $42.98''$ per century for Mercury, as in general relativity.
+\item \emph{Matter conservation laws.} At weight four the only fermion bilinears coupled to $H$ are the four Yukawa terms. A Majorana mass $\nu_R\nu_R$ has weight three and would need a scalar of weight one that the theory does not have. Baryon and lepton number are therefore conserved perturbatively, $B-L$ exactly. \textbf{Neutrinos are Dirac particles.} This follows from A\ref{a7} and A\ref{a16}.
+\item \emph{A second route to Einstein's equation.} Requiring that the vacuum entanglement of small balls stays balanced against their boundary area also gives it~\cite{1505.04753}. GRUT 1.0 does not use this route as an assumption.
+\end{itemize}
+
+\section{The beginning}\label{sec:infl}
+\subsection{Inflation}
+By A\ref{a10} the scalar $\chi$ starts far from its minimum, on the potential
+\begin{equation} U(\chi)=\frac{\Mp^4}{16c}\Big[\sinh\!\Big(\sqrt{\tfrac23}\tfrac{\chi}{\Mp}\Big)-e\Big]^2 ,\end{equation}
+which is flat for $|\beta|\ll e$. Inflation driven by this torsion mode is \st{known}~\cite{2207.08830,2501.16416}. For $e\to\infty$ one finds $n_s\simeq0.963$, which the combination of CMB and DESI data excludes at $3.4\sigma$~\cite{2512.10613}. For finite $e$ the tilt rises and $r$ rises with it. We integrated the exact equations for the background and for the scalar and tensor modes, with the amplitude fixed to $A_s=2.10\times10^{-9}$ and the number of $e$-folds ($\simeq52$) fixed by the reheating temperature below (Table~\ref{tab:nsr}, Fig.~\ref{fig:nsr}). The relation frozen in version 1.0 from the slow-roll formulas differs from the exact one by at most $5\times10^{-5}$ in $r$.
+
+\begin{table}[t]\centering\small\caption{The linked primordial numbers for $k=1.3$, from the exact mode equations. $\alpha_s=dn_s/d\ln k$.}\label{tab:nsr}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}cccccc@{}}\toprule
+$e$ & $n_s$ & $r$ & $\alpha_s$ & $H_{\rm inf}$ [GeV] & $T_{\rm rh}$ [GeV]\\\midrule
+$3000$ & 0.9630 & 0.0039 & $-0.0007$ & $1.56\times10^{13}$ & $3.4\times10^{10}$\\
+113 & 0.9683 & 0.0046 & $-0.0008$ & $1.67\times10^{13}$ & $3.8\times10^{10}$\\
+95 & 0.9705 & 0.0048 & $-0.0008$ & $1.72\times10^{13}$ & $4.0\times10^{10}$\\
+84 & 0.9728 & 0.0051 & $-0.0009$ & $1.77\times10^{13}$ & $4.1\times10^{10}$\\
+77 & 0.9747 & 0.0054 & $-0.0009$ & $1.82\times10^{13}$ & $4.3\times10^{10}$\\\bottomrule\end{tabular}\end{adjustbox}\end{table}
+\begin{figure}[t]\centering\includegraphics[width=.72\linewidth]{figures/ns_r.pdf}
+\caption{The line on which GRUT 1.0 must lie, with its stated uncertainty of $\pm0.0003$ in $r$. Horizontal bars: measured $n_s$ with $1\sigma$ errors~\cite{2512.10613}; their height has no meaning. The present upper limit is $r<0.034$ (95\%).}\label{fig:nsr}\end{figure}
+
+\subsection{Reheating and extra radiation}\label{sec:neff}
+Near the minimum $1+\beta^2\propto e^{2\sqrt{2/3}\,\delta\chi/\Mp}$, so that $\chi$ couples to every field whose normalization depends on the unit of length. Gauge fields and massless fermions do not. The Higgs doublet (four real fields) and the longitudinal mode of $w_\mu$ do. Let
+\begin{equation} k\equiv\frac{m_H^2(\text{inflation})}{12H_{\rm inf}^2}\simeq\frac{2cs}{e}\end{equation}
+measure the coupling $s$; $k=\tfrac16$ is conformal coupling. At leading order
+\begin{equation}\Gamma(\chi\to HH^\dagger)=\frac{(1-6k)^2m_\chi^3}{48\pi\Mp^2},\qquad \Gamma(\chi\to w_Lw_L)=\frac{m_\chi^3}{48\pi\Mp^2},\qquad m_\chi\simeq3.5\times10^{13}\GeV .\end{equation}
+The Higgs channel vanishes at $k=\tfrac16$, as it must. The $w_L$ quanta remain relativistic and act as dark radiation,
+\begin{equation}\boxed{\;\Neff=3.044+\frac{2.86}{(1-6k)^2}\;}\qquad T_{\rm rh}\simeq3\text{--}5\times10^{10}\GeV .\label{eq:neff}\end{equation}
+The same effect is \st{known} in Weyl-invariant $R^2$ inflation~\cite{2203.15452}. The combined measurement $\Neff=2.990\pm0.070$~\cite{2603.13226} requires $k>1.13$ at $2\sigma$.
+
+\subsection{Stability of the Higgs field}
+At large field values the Higgs potential of the Standard Model becomes negative. During inflation the $s$-term gives the field a mass and holds it near zero. Afterwards the same term drives a parametric resonance, and for large $k$ the field is carried over the barrier. We simulated $\chi$, the four Higgs components and $w_L$ on lattices up to $128^3$ with the two-loop running $\lambda(h)$ for $m_t=172.52\GeV$. For $e\to\infty$ the potential coincides with that of Starobinsky inflation with a nonminimal coupling $\xi\to k$, and the code reproduces the published instability time~\cite{2206.05926}. The field survives for $k\le1.5$ and escapes for $k\ge1.65$. Nine further runs at $96^3$ with other random seeds and box sizes, and a separate Hartree calculation without a lattice, place the boundary between $1.5$ and $1.6$. Hence
+\begin{equation} 1.13<k\lesssim1.6\quad(\text{up to }1.8\text{ for a lighter top quark})\quad\Longrightarrow\quad \Neff=3.07\text{--}3.13 .\end{equation}
+\begin{figure}[t]\centering\includegraphics[width=.72\linewidth]{figures/neff_k.pdf}
+\caption{$\Neff$ against the coupling $k$, Eq.~\eqref{eq:neff}. Dashed: upper end of the measured range at $2\sigma$~\cite{2603.13226}. Gray: the Higgs field does not survive the end of inflation; light gray: boundary region.}\label{fig:neff}\end{figure}
+\emph{Limitations.} Gauge fields and the top quark are not on the lattice, and we have not computed the thermal stage for this potential. If they stabilize the field, larger $k$ becomes possible and the lower edge moves toward $3.05$. The value $3.07$ marks the end of our calculation and is not a firm wall. The window is what two constraints leave of a free parameter; it was not predicted beforehand.
+
+\subsection{Dark matter}\label{sec:dm}
+The vector $w_\mu$ couples to fermions and gauge fields only through gravity, because their actions do not depend on the unit of length. Inflation populates its longitudinal mode with the power spectrum $(kH/2\pi m_w)^2$ evaluated at horizon exit~\cite{1504.02102}. Here $m_w$ then grows with $1+\beta^2$, Eq.~\eqref{eq:mw}, by a factor of about 45 between the exit of the relevant modes and today, while the amplitude stays frozen outside the horizon. Two independent calculations agree within 20\%. The observed abundance requires
+\begin{equation} m_w=(1.4\text{--}2.7)\times10^{-9}\eV ,\qquad g_W\approx(3\text{--}5)\times10^{-39} . \end{equation}
+The mass is fitted to the abundance, so the abundance is no prediction. That a Weyl gauge boson can be dark matter is \st{known}~\cite{1904.04493,2006.02811}. The isocurvature contribution on CMB scales is negligible, and direct detection is not expected. Dark matter of this origin is strongly clumped on very small scales~\cite{2203.10100}. Because the mass grew after inflation, GRUT 1.0 relates $r$ to the clump mass differently from a vector of constant mass. That calculation is not finished and is not part of this version.
+
+\section{The later history}
+From $T_{\rm rh}$ on the theory contains the Standard Model with Dirac neutrinos, general relativity, a cosmological constant and $w_\mu$. The history is therefore the standard one, and agreement shows consistency and not evidence for GRUT. We calculated the following with simple programs, after fixing the tolerances in advance.
+\begin{table}[h]\centering\small\caption{Twelve laboratory and cosmological quantities. Seventeen measured inputs enter. Cosmological rows use $\Neff=3.044$.}\label{tab:twelve}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lll@{\quad}lll@{}}\toprule
+Quantity & Calc. & Measured & Quantity & Calc. & Measured\\\midrule
+Ly-$\alpha$ [nm] & 121.567 & 121.567 & Electroweak crossover [GeV] & 153 & 159.5$^{a}$\\
+H $2p$ splitting [GHz] & 10.94 & 10.97 & Helium fraction & 0.242 & 0.245\\
+Electron $g$ (tree level) & 2 & 2.0023 & Recombination [kyr] & 369 & 373$^{a}$\\
+$m_W$ [GeV] & 79.95 & 80.37 & Age [Gyr] & 13.79 & 13.80$^{a}$\\
+$\Gamma(Z\to\nu\bar\nu)$ [GeV] & 0.498 & 0.499 & Light deflection & $1.751''$ & $1.751''$\\
+Muon lifetime [$\mu$s] & 2.188 & 2.197 & Mercury [per century] & $42.98''$ & $42.98''$\\\bottomrule
+\multicolumn{6}{@{}l}{\footnotesize $^{a}$ More precise calculation by others, or inferred from the same data; not directly measured.}\end{tabular}\end{adjustbox}\end{table}
+
+\noindent\emph{CMB and BAO.} We fitted six parameters to 613 Planck band powers, with and without DESI distances, for flat space (the curvature that the theory allows is fitted separately below):
+\begin{center}\small\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lccccc@{}}\toprule
+& $\chi^2$ CMB & $\chi^2$ CMB + DESI & $H_0$ & $n_s$ & Age [Gyr]\\\midrule
+GRUT \ver, $\Neff=3.106$ ($k=1.3$) & 584.0 & 600.1 & $68.8\pm0.3$ & $0.9721\pm0.0033$ & 13.70\\
+Standard model, $\Neff=3.044$ & 583.1 & 600.0 & $68.5\pm0.3$ & $0.970$ & 13.8\\\bottomrule\end{tabular}\end{adjustbox}\end{center}
+The fits are equally good. The best-fit tilt with DESI lies on the value that the theory gives for $e\simeq90$. The CMB alone prefers $n_s=0.9654\pm0.0044$, which is $1.4\sigma$ below it.
+
+\noindent\emph{Where both fail.} The theory gives $H_0=68.8\pm0.3\,\mathrm{km\,s^{-1}Mpc^{-1}}$ against the local $73.0\pm1.0$~\cite{2112.04510}, and the standard lithium abundance, which is three to four times too high~\cite{1203.3551}. GRUT resolves neither.
+
+\section{Predictions and ways to fail}\label{sec:false}
+\begin{table}[h]\centering\small\caption{The linked numbers, frozen on 31 December 2026. Two parameters, $e$ and $k$, are chosen.}\label{tab:pred}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}llll@{}}\toprule
+ & GRUT 1.0 & Standard model & Measured\\\midrule
+$\Neff$ & $3.07$--$3.13$ & $3.044$ & $2.990\pm0.070$; $\Delta\Neff<0.107$ (95\%)~\cite{2603.13226}\\
+$n_s$ & $0.963$--$0.975$ & free & $0.9682\pm0.0032$; with DESI $0.9728\pm0.0029$~\cite{2512.10613}\\
+$r(n_s)$ & Table~\ref{tab:nsr}, $\pm0.0003$ & free & $<0.034$ (95\%)~\cite{2512.10613}\\\bottomrule\end{tabular}\end{adjustbox}\end{table}
+\noindent GRUT 1.0 is refuted in this form if $\Neff$ or $n_s$ is found more than $3\sigma$ outside its range, or if $n_s$ and $r$ do not lie on the line of Fig.~\ref{fig:nsr}. The enhanced Simons Observatory aims at $\sigma(\Neff)=0.045$~\cite{2503.00636}. That can refute the range, but telling $3.08$ from $3.044$ would need about $0.01$. LiteBIRD can test $r$~\cite{2202.02773}. The theory is also refuted by any of the following:
+\begin{longtable}{@{}p{.50\linewidth}p{.45\linewidth}@{}}\toprule
+Observation & Present status\\\midrule\endhead
+Dark energy that evolves & \textbf{Under pressure.} DESI DR2 with CMB $2.7\sigma$, with supernovae $3.2\sigma$~\cite{2607.27410}; DES combination $3.0\sigma$~\cite{2605.27221}\\
+Sum of neutrino masses below $0.059\eV$; inverted mass ordering with the present limit & \textbf{Under pressure.} For constant dark energy $\sum m_\nu<0.064\eV$ (95\%), or $<0.053\eV$ with the Feldman--Cousins construction, which is below the minimum of $0.059\eV$ from oscillations; a more general analysis finds $3\sigma$~\cite{2503.14744}. The standard model with constant dark energy has the same problem\\
+Open spatial curvature, $\Omega_K>0$ & \textbf{Under pressure.} Leans that way by $1.7\sigma$ in our fit and by $2.0$--$2.2\sigma$ in the newest DESI combinations~\cite{2607.27410}\\
+Majorana neutrinos (neutrinoless double beta decay) & Not seen~\cite{2406.11438}\\
+Non-gravitational scattering of dark matter & One candidate event, global significance $2.6\sigma$~\cite{2609.02823}\\
+A second weak force, mirror matter, or a further gauge boson coupled to matter & None seen\\
+Two masses that gravity cannot entangle & Not tested; proposals exist~\cite{1707.06050}\\\bottomrule\end{longtable}
+\noindent The first two entries are not independent: evolving dark energy would relieve the neutrino bound, and it is what GRUT 1.0 forbids. If either is confirmed, this form of the theory is wrong. Most of these statements are shared with the standard model or decide something it leaves open. If they hold, that is weak support. Only $\Neff$ is a number that differs from it.
+
+\section{What is missing}\label{sec:missing}
+\subsection{The baryon asymmetry}\label{sec:bau}
+This is the most serious gap. Inflation dilutes any initial asymmetry. $B-L$ is conserved, so sphalerons erase $B+L$ unless the right-handed neutrinos hold a net number of $2.5\times10^{-10}$ per unit entropy~\cite{hep-ph/9907562}. In GRUT 1.0 their number changes only through Yukawa couplings of order $3\times10^{-13}$, which yields about $10^4$ times too few. Two further routes fail as well. Production by torsion exchange falls short by at least three orders of magnitude at any reheating temperature. The anomaly-induced coupling of $\chi$ to hypercharge gives a helicity parameter $\xi\lesssim4\times10^{-4}$, where about 4 is needed~\cite{1905.13318}. \textbf{With its present content GRUT 1.0 leaves no matter.} The Standard Model has the same problem.
+
+We went through all six scalar representations that couple $\nu_R$ to a member of the $\mathbf{16}$. Those that conserve $B-L$, do not destabilize the proton and tie the two chiralities are a second $(\mathbf1,\mathbf2)_{1/2}$ and its colored partner $(\bar{\mathbf3},\mathbf2)_{-1/6}$. A sufficient asymmetry requires two heavy ones ($10^{11}$--$10^{13}\GeV$) that connect \emph{different} families. The three-step ties of Section~\ref{sec:higgsrel} are antisymmetric, hold only between different families, and contain exactly two such doublets; this $\mathbf{120}$ is \st{known}~\cite{hep-ph/0406262}. They can produce enough matter, but at the cost of new parameters and without a new observable. We therefore do not include them.
+
+\subsection{Other open points}
+\begin{enumerate}
+\item \emph{Three families.} Nine attempts to derive them failed and are documented~\cite{code}.
+\item \emph{The numbers.} 35 are put in (Table~\ref{tab:count}). Two are extreme, $a\sim10^{119}$ and $\eta\sim10^{-33}$, and unexplained.
+\item \emph{The initial state.} Why $\chi$ began far from its minimum is not known.
+\item \emph{Quantum gravity.} The theory is an effective one. Nothing is said about the Planck scale. The extremely small coupling $g_W\sim10^{-39}$ of the scale symmetry may conflict with general conjectures about gauge forces in quantum gravity.
+\item \emph{Measurement.} Which outcome occurs does not follow from the assumptions.
+\item \emph{Independence of the construction.} The chain was built with the result in view, and several assumptions (A\ref{a10}--A\ref{a16}) were selected because they lead to the observed world.
+\end{enumerate}
+\begin{table}[h]\centering\small\caption{Numbers put in. The standard model with the same content needs 35, or 34 if the Planck mass is taken as the unit, as it is here.}\label{tab:count}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lr@{\qquad\qquad}lr@{}}\toprule
+Gauge couplings and $\theta_{\rm QCD}$ & 4 & Number of families & 1\\
+Gravity and Higgs: $a,e,c,\eta,s,\lambda$ & 6 & Baryon asymmetry & 1\\
+Fermion masses & 12 & Present temperature & 1\\
+Mixing angles and phases & 8 & Spatial curvature radius & 1\\
+Coupling $g_W$ (dark matter) & 1 & \textbf{Total} & \textbf{35}\\\bottomrule\end{tabular}\end{adjustbox}\end{table}
+
+\section{Forms that were refuted}
+Earlier versions of the theory made statements that failed by criteria written down before the calculation. They are part of the result.
+\begin{itemize}
+\item \emph{A beginning with all sixteen kinds equally occupied} gives $\Neff=3.23$, excluded at $3.5\sigma$.
+\item \emph{Inflation driven by the Higgs field} gives $n_s=0.960$, excluded at more than $4\sigma$, and is impossible once units are free at each place.
+\item \emph{An independent vector $W_\mu$} with mass term $\kappa R(v-W)^2$: its mass follows the curvature and would have been larger by $10^{55}$ during inflation. It was replaced by the torsion trace.
+\item \emph{An older form of the theory with matter on a fixed discrete network}, which is not part of the present chain: gravity loses its long range as soon as matter is dynamical.
+\item \emph{Three families from the strength of gravity, from torsion ties, and from the charged-lepton mass relation}~\cite{hep-ph/0505220}: each needs an additional demand that the theory does not contain.
+\end{itemize}
+
+\section{Reproducibility}
+The programs, raw outputs and the history of every claim are public~\cite{code}. One program, \texttt{whole.py}, checks 30 links of the chain by their numbers in about half a minute. It then replaces the values it reads by wrong ones, 672 in all, and must notice every one. It reads 169 of the 1740 numbers that the programs print, so it is a regression test and not a proof. The algebra of Section~\ref{sec:alg}, the reduction of Section~\ref{sec:red} and the numbers of Table~\ref{tab:nsr} were obtained a second time with independent code (\texttt{paper\_grut\_1.0/check}).
+
+\section{Conclusion}
+GRUT 1.0 connects, in one chain, the matter content and forces of one Standard Model family, space-time, gravity without dimensionful constants, an inflationary beginning and a dark matter candidate. Its laws are the known ones. What it adds is the chain, the two-square form of the gravity--Higgs sector with torsion as the origin of both inflation and dark matter, and a narrow window in which three observables are tied together. Measurements of $\Neff$, $n_s$ and $r$ in the coming years can refute it. It leaves the baryon asymmetry, the number of families and its 35 numbers unexplained.
+
+\paragraph{Relation to earlier records.} Earlier forms of GRUT, published under the concept DOI \href{https://doi.org/10.5281/zenodo.19803663}{10.5281/zenodo.19803663}, rest on a different framework. GRUT 1.0 does not depend on them, and the verdicts given there are unchanged.
+\paragraph{Use of AI.} The research program is directed by the author. AI systems carried out calculations, programming, drafting and mutual review under the author's direction, in the exchange documented in~\cite{code}. The work has had no external peer review.
+\paragraph{License.} CC BY 4.0.
+
+\appendix
+\section{The algebra, explicitly}\label{app:alg}
+\paragraph{Octonions.} With $e_0=1$ and the products obtained from three doublings, left multiplications $L_{e_1},\dots,L_{e_7}$ anticommute and square to $-1$. Writing $so(8)$ as real antisymmetric $8\times8$ matrices, the linear conditions $g_a(cb)=(g_cc)\,b+c\,(g_bb)$ on triples have a solution space of dimension 28. Requiring $[g_x,J_x]=0$ with $J$ the left or right multiplication by one unit, in the version that is compatible on all three factors, leaves dimension 10.
+\paragraph{Sixteen states.} A convenient basis uses five commuting generators $h_i=-\tfrac i2\Gamma_{2i-1}\Gamma_{2i}$ of $so(10)$ with eigenvalues $\pm\tfrac12$. The $\mathbf{16}$ has an even number of negative signs (up to convention). Then
+\begin{equation} T_3=\tfrac12(h_4+h_5),\quad T_{3R}=\tfrac12(h_4-h_5),\quad B-L=-\tfrac23(h_1+h_2+h_3),\quad Y=T_{3R}+\tfrac12(B-L)\end{equation}
+up to the sign of $T_{3R}$, and $Q=T_3+Y$. The common sign of A\ref{a4} is $\propto h_1+h_2+h_3$. Its commutant in $so(10)$ has dimension 15.
+\paragraph{Ties.} With a charge conjugation matrix $B$, $B\Gamma^{(n)}$ maps the $\mathbf{16}$ to its dual for odd $n$. The products with $n=1$ and $5$ are symmetric and those with $n=3$ antisymmetric under exchange. With Lorentz and Fermi statistics, antisymmetric ties exist only between different families. All counts of Section~\ref{sec:alg} are reproduced by \texttt{check/algebra.py}.
+
+\section{Reduction of the gravity--Higgs sector}\label{app:red}
+Inserting Eq.~\eqref{eq:split} into $\tfrac{\Mp^2}{2}(R+\beta X)$ and integrating $-\tfrac12\beta\mathring\nabla\!\cdot a$ by parts gives
+\begin{equation}\frac{\Mp^2}2\Big[\Rn-\tfrac23v^2+\tfrac1{24}a^2+\tfrac13\beta\,a\!\cdot\!v+\tfrac12a\!\cdot\!\dd\beta\Big].\end{equation}
+Variation of $a_\mu$ gives $a_\mu=-6(\dd_\mu\beta+\tfrac23\beta v_\mu)$ and, after insertion,
+\begin{equation}\frac{\Mp^2}2\Big[\Rn-\tfrac23(1+\beta^2)v^2-2\beta\,v\!\cdot\!\dd\beta-\tfrac32(\dd\beta)^2\Big].\end{equation}
+Completing the square leads to Eq.~\eqref{eq:einstein}. The Higgs kinetic term contains $W_\mu=-\tfrac14\dd_\mu\ln(1+\beta^2)+w_\mu$, hence $|(\dd+W)H|^2=\sqrt{1+\beta^2}\,|(\dd+w)\mathcal H|^2$ with $\mathcal H=(1+\beta^2)^{-1/4}H$. This is the origin of the $k$-independent part of $\Gamma(\chi\to HH^\dagger)$.
+
+\emph{Pure $R^2$.} For $\mathcal L=aR^2$ the gauge $F=2aR=\Mp^2/2$ makes $R$ constant, torsion vanishes, and the field equation becomes $\Rn_{\mu\nu}=\Lambda g_{\mu\nu}$. Its static spherical solution is the Schwarzschild--de~Sitter metric. \emph{Graviton couplings.} A soft massless spin-two wave can couple to particles of any mass, including zero, only with one universal strength (\st{known}: Weinberg); we verified this for processes with six different particles.
+
+\section{Methods for the beginning}\label{app:infl}
+\paragraph{Background and modes.} With $N$ the number of $e$-folds, $\chi''=-(3-\tfrac12\chi'^2)(\chi'+U_{,\chi}/U)$ and $H^2=U/(3-\tfrac12\chi'^2)$ in units $\Mp=1$. Curvature and tensor modes obey $\mathcal R''+(1-\epsilon+2z'/z)\mathcal R'+(k/aH)^2\mathcal R=0$ with $z=a\chi'$ and $z\propto a$, respectively, starting from the Bunch--Davies state five $e$-folds before horizon exit. Inflation ends at $\epsilon=1$.
+\paragraph{Number of $e$-folds.} For the pivot scale $0.05\,\mathrm{Mpc}^{-1}$,
+\begin{equation} N_*=\ln\frac{H_*}{k_*}+\ln\frac{(43/11g_*)^{1/3}T_0}{T_{\rm rh}}-\frac13\ln\frac{\rho_{\rm end}}{\rho_{\rm rh}},\qquad T_{\rm rh}=\Big(\frac{90}{\pi^2g_*}\Big)^{1/4}\sqrt{\Gamma_{\rm tot}\Mp}\,\Big(\frac{\Gamma_H}{\Gamma_{\rm tot}}\Big)^{1/4},\end{equation}
+with $g_*=106.75$ and matter-like oscillations of $\chi$ between the end of inflation and reheating.
+\paragraph{Dark radiation.} If a fraction $x=\Gamma_w/\Gamma_H$ of the visible energy density goes into $w_L$ at $T_{\rm rh}$, then
+\begin{equation}\Delta\Neff=x\,\frac{g_*}{1.75}\Big(\frac{10.75}{g_*}\Big)^{4/3}=2.86\,x .\end{equation}
+This assumes perturbative decay. On the lattice the share of the energy in $w_L$ and in the Higgs field during the first 25 inverse masses stays below $10^{-6}$, so that the perturbative count applies.
+\begin{table}[h]\centering\small\caption{Survival of the Higgs field after inflation. Times in units of $1/m_\chi$.}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lll@{}}\toprule
+Calculation & Survives & Escapes\\\midrule
+Lattice $128^3$, $L=20$, to $t=25$ & $k=1.2,\,1.3,\,1.4,\,1.5$ & $1.65$ at 21; $1.8$ at 17\\
+Lattice $96^3$, $L=14,20,30$, nine seeds, to $t=25$ & $1.15,\,1.30,\,1.45$ & $1.60$ at 22 and 23\\
+Lattice $64^3$, $L=20$, two seeds, to $t=60$ & $1.15$--$1.45$ & \\
+Hartree, no lattice, to $t=60$ & $1.13,\,1.3,\,1.5$ & $1.6$ at 52; $1.7$ at 28\\
+One component, $e\to\infty$, as in~\cite{2206.05926} & $1.5$ & $1.8$ at 20.1 (published: about 20)\\\bottomrule\end{tabular}\end{adjustbox}\end{table}
+
+\section{Abundance of the dark vector}\label{app:dm}
+A longitudinal mode has the action $\tfrac12\int dt\,a^3\big[\tfrac{m^2}{k^2+a^2m^2}|\dot A|^2-\tfrac{m^2}{a^2}|A|^2\big]$. Outside the horizon and for $k\gg am$ the solution with constant $A$ dominates, whatever $m(t)$ does as long as $m^2>0$: corrections are of order $(k/aH)^2$. Followed numerically through the end of inflation and twelve oscillations of $\chi$, the amplitude is constant to 1--3\% up to the end of inflation and to better than $10^{-6}$ afterwards. At horizon exit $\mathcal P_A=(kH/2\pi m)^2$ with the mass at that time. The energy density today is then
+\begin{equation}\rho\propto m_0^2\int\frac{dk}{k}\Big(\frac{kH_k}{2\pi m_k}\Big)^2T^2(k),\end{equation}
+with the transfer function of the constant-mass case~\cite{1504.02102} after inflation, because $m$ is constant by the time $H\simeq m$. Relative to constant mass the density is larger by $(m_0/m_k)^2\simeq(1+e^2)/(1+\beta_k^2)\simeq2\times10^3$. For a constant mass our code reproduces the published value $6\times10^{-6}\eV$ at $H=10^{14}\GeV$ (we find $6.9\times10^{-6}$).
+%CLUMPAPP%
+
+\section{The history of the universe in GRUT 1.0}\label{app:hist}
+We call a process active when its rate times the doubling time of a comoving volume exceeds one. With measured couplings and masses this single rule gives Table~\ref{tab:hist}. It is a rule of thumb, accurate to about a factor of ten in time.
+\begin{table}[h]\centering\small\caption{When each part comes into play.}\label{tab:hist}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lll@{}}\toprule
+Event & This rule & Detailed calculations by others\\\midrule
+Inflation; dark matter and primordial perturbations are made & before the heat & \\
+Reheating; all three gauge interactions active & $10^{-28}$ s & \\
+Electron Yukawa coupling active (last of the charged fermions) & $7\times10^{-16}$ s & \\
+Electroweak crossover & $1.0\times10^{-11}$ s & $10^{-11}$ s~\cite{1508.07161}\\
+Quarks confined & $3.6\times10^{-6}$ s & $2\times10^{-5}$ s~\cite{1812.08235}\\
+Neutrinos decouple & 0.15 s & 1 s\\
+Helium & 248 s & 200--250 s\\
+Matter--radiation equality & 51\,800 yr & 51\,000 yr\\
+Atoms form & 371\,000 yr & 373\,000 yr\\
+First stars & 180--190 Myr & 100--200 Myr\\
+Expansion accelerates & 7.5 Gyr & 7.7 Gyr\\
+Today & 13.7--13.8 Gyr & 13.8 Gyr\\\bottomrule\end{tabular}\end{adjustbox}\end{table}
+Right-handed neutrinos never come into play. The gauge interactions are in equilibrium from reheating on; gravity becomes important for structure only after matter--radiation equality.
+
+\section{Dictionary}\label{app:dict}
+\begin{longtable}{@{}p{.30\linewidth}p{.64\linewidth}@{}}\toprule
+In the textbook & In this paper\\\midrule\endhead
+Look & Cayley--Dickson doubling\\
+Change; state & operator acting by multiplication; vector of the representation\\
+Carrier & gauge boson\\
+Half that moves; half that stays & left-handed doublets; right-handed singlets\\
+Higgs relation & Higgs doublet $H$\\
+Fact & rank-one Hermitian matrix $\psi\psi^\dagger$\\
+Place & totally null two-plane in twistor space\\
+Step; turning; turning seen in the mirror & tetrad; Lorentz connection and $R$; Holst scalar $X$\\
+Yardstick & local unit of length, Weyl gauge\\
+Twist, lengthwise & torsion; its trace $v_\mu$, $W_\mu=v_\mu/3$\\
+Swing & the scalar $\beta=\sinh(\sqrt{2/3}\,\chi/\Mp)$\\
+Mixed piece & the number $e$\\
+Burst; heat & inflation; reheating temperature\\
+Slant; long ripples & scalar tilt $n_s$; tensor-to-scalar ratio $r$\\
+Kinds of neutrinos, by their warmth & $\Neff$\\
+Whirls & electroweak sphalerons and instantons\\
+Overload; unused capacity & maximally mixed state; $\log_2D-S$\\\bottomrule\end{longtable}
+
+\section{Changes since version 1.0}\label{app:log}
+\begin{itemize}
+\item Three assumptions made explicit (Section~\ref{sec:ass}); no number changed.
+\item The relation $r(n_s)$ confirmed with the exact mode equations; running $\alpha_s$ added as a consequence.
+\item The uniqueness of the quadratic action proved, including parity-odd terms, and its criterion stated (Section~\ref{sec:grav}).
+\item The fit to CMB and DESI data repeated with the theory's own $\Neff$; $H_0$ changes from 68.3 to 68.8.
+\item The status of evolving dark energy updated from $2.8$--$4.2\sigma$ to $2.7$--$3.2\sigma$, and that of open curvature from $1.9$ to $2.0$--$2.2\sigma$; the bound on the sum of neutrino masses, which is now in tension with constant dark energy, added to the list of ways to fail.
+\item The lower edge of the $\Neff$ range described as the limit of the calculation.
+\end{itemize}
+
+\input{refs}
+\end{document}

@@ -1,0 +1,14 @@
+mixed piece   3000: steps 52.04 slant 0.9630 ripples 0.00394 running -0.00069 | growth 1.557e+13 GeV, swing 3.16e+13 GeV, heat 3.42e+10 GeV
+mixed piece    400: steps 52.05 slant 0.9634 ripples 0.00399 running -0.00070 | growth 1.565e+13 GeV, swing 3.17e+13 GeV, heat 3.45e+10 GeV
+mixed piece    160: steps 52.07 slant 0.9656 ripples 0.00423 running -0.00074 | growth 1.612e+13 GeV, swing 3.27e+13 GeV, heat 3.60e+10 GeV
+mixed piece    113: steps 52.10 slant 0.9683 ripples 0.00455 running -0.00079 | growth 1.671e+13 GeV, swing 3.38e+13 GeV, heat 3.79e+10 GeV
+mixed piece     95: steps 52.13 slant 0.9705 ripples 0.00483 running -0.00084 | growth 1.723e+13 GeV, swing 3.48e+13 GeV, heat 3.97e+10 GeV
+mixed piece     84: steps 52.15 slant 0.9728 ripples 0.00512 running -0.00089 | growth 1.774e+13 GeV, swing 3.58e+13 GeV, heat 4.14e+10 GeV
+mixed piece     77: steps 52.17 slant 0.9747 ripples 0.00539 running -0.00093 | growth 1.820e+13 GeV, swing 3.67e+13 GeV, heat 4.29e+10 GeV
+mixed piece     73: steps 52.19 slant 0.9762 ripples 0.00559 running -0.00096 | growth 1.853e+13 GeV, swing 3.74e+13 GeV, heat 4.41e+10 GeV
+frozen table against the exact equations:
+   slant 0.9630: ripples frozen 0.0039, exact 0.00395, off by +0.00005 (allowed 0.0003)
+   slant 0.9680: ripples frozen 0.0045, exact 0.00452, off by +0.00002 (allowed 0.0003)
+   slant 0.9705: ripples frozen 0.0048, exact 0.00482, off by +0.00002 (allowed 0.0003)
+   slant 0.9730: ripples frozen 0.0051, exact 0.00515, off by +0.00005 (allowed 0.0003)
+   slant 0.9750: ripples frozen 0.0054, exact 0.00542, off by +0.00002 (allowed 0.0003)

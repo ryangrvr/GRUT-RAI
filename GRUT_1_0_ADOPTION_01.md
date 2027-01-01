@@ -6,6 +6,8 @@
 
 *In the owner's own words, on 31 December 2026:* **"once you've figured it out here then update the main grut rai repo".** *"Here" is [TestingGRUT](https://github.com/ryangrvr/TestingGRUT), where GRUT 1.0 was built, checked by a second hand, and frozen.*
 
+*1 January 2027: on the owner's word "we are publishing tonight" it was brought up to **1.0.1**. Three assumptions are said in full, some measurements are newer, a [paper](GRUT_1.0/PAPER.pdf) has been added, and no number that GRUT foretells has changed. What follows here was written for 1.0 and holds for 1.0.1 too, except that the source is now commit `05900a23`.*
+
 ## 2. What was done
 
 | | |

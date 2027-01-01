@@ -2,25 +2,28 @@
  "record": "CURRENT_STATE",
  "schema_version": 1,
  "nature": "machine-readable source of truth for the project's CURRENT boundary. Hand-maintained; the current-boundary blocks in STATE.md and README.md are RENDERED from this file by provenance/emit_current_state.py and checked by provenance/test_current_state_sync.py. Historical banners in those files are not rewritten. This file asserts nothing beyond the records it cites.",
- "as_of_date": "2026-12-31",
+ "as_of_date": "2027-01-01",
  "canonical_repository": "ryangrvr/grut-rai",
  "active_research_branch": "master-w25bu9",
  "head_commit_at_sync": {
-  "commit": "b935099",
-  "subject": "publication recorded, DOI 10.5281/zenodo.23069654",
+  "commit": "18daeef",
+  "subject": "GRUT 1.0 brought in from TestingGRUT",
   "note": "The last commit whose state this file records. The commit that adds or updates this file is its descendant; `git log -1 -- CURRENT_STATE.json` gives that commit."
  },
  "current_theory": {
-  "name": "GRUT 1.0",
+  "name": "GRUT 1.0.1",
   "frozen": "2026-12-31",
   "folder": "GRUT_1.0/README.md",
   "record": "GRUT_1_0_ADOPTION_01.md",
   "source_repository": "ryangrvr/TestingGRUT",
-  "source_commit": "18e0aac3fb9e1ff0392826db80e436990a2ef44c",
-  "authority": "owner direction 2026-12-31",
+  "source_commit": "05900a23ca686fddf10218378e0611f99660fe12",
+  "authority": "owner direction 2026-12-31 (adoption) and 2027-01-01 UTC ('we are publishing tonight')",
   "standing": "working theory on known laws, not a theory of everything; zero confirmed novel predictions",
   "check": "30 of 30 links hold, 672 of 672 wrong values caught (GRUT_1.0/code/whole.py)",
-  "relation_to_earlier_records": "a new form; does not rest on provenance/claims.json, and no earlier verdict is overturned"
+  "relation_to_earlier_records": "a new form; does not rest on provenance/claims.json, and no earlier verdict is overturned",
+  "paper": "GRUT_1.0/PAPER.pdf",
+  "paper_source_commit": "18d1df4d863ef9e76d034ce57a90c87eac8f18b4",
+  "change_since_1.0": "three assumptions said in full, newer measurements, paper added; no number that the theory foretells changed"
  },
  "branch_roles": {
   "master-w25bu9": {
@@ -65,7 +68,7 @@
   "snapshot_source_commit": "c7f6220",
   "snapshot_date": "2026-09-30",
   "not_yet_on_public_face": [
-   "GRUT 1.0 (GRUT_1.0/, frozen 2026-12-31; not deposited, the owner decides)"
+   "GRUT 1.0.1 (GRUT_1.0/, published in this repository on 2027-01-01; the Zenodo deposit is prepared and is uploaded by the owner)"
   ],
   "cadence_rule": "the repo record stays canonical and current; Zenodo versions are batched and published by the owner when ready (STATE.md, 2026-09-27 boundary)",
   "pending_release": "NONE. The 2026-09-30 working-theory release is DEPOSITED: DOI 10.5281/zenodo.23069654 (owner-reported, 2026-09-30). Deeper campaign records are reached through the cited repository snapshot.",

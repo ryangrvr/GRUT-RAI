@@ -1,6 +1,8 @@
 {
  "source": "ryangrvr/TestingGRUT",
- "commit": "18e0aac3fb9e1ff0392826db80e436990a2ef44c",
+ "version": "1.0.1",
+ "commit": "05900a23ca686fddf10218378e0611f99660fe12",
+ "paper_commit": "18d1df4d863ef9e76d034ce57a90c87eac8f18b4",
  "files": {
   "code/bending_star.py": "1f67740d2d731d0a372194aaaf38d1fee046a02836be5b22c220b42edaa283ab",
   "code/bending_table.py": "642d66ecec06ebb96bdad42ef51fa967641cc2722c994c4b37af5c06b6caae0c",
@@ -53,7 +55,25 @@
   "code/yardstick.json": "b1cccfcd2bb5685c7153429511fc5636d15ce28fa335b245c5454829e0981fe3",
   "code/yardstick_burst.py": "f99f982744f27d7a2321d460ad55128bb9b0bdbac07bc41d66d596ecf7d48402",
   "code/yardstick_law.py": "d5b74867fac971e898f957eff2961441b1a039cd940931d1dda2928a8e278e44",
-  "TEXTBOOK.pdf": "ec5c6c65d0e87929fdc24aef7e31bfec495f09d187b8e73fb980b64261e90a8c",
-  "THEORY.md": "cd5846b1fb952f1a85faddf44fae012dc11567bd5192734b1e87e31d2e75a22b"
+  "PAPER.pdf": "b74ae58fbb2936c97e4baa6fc92518bc4e7fffa4b5a649098399d506510d0bc4",
+  "paper/check/algebra.py": "d859e820bb5d1accac8097ec956ad7385e8486b37853efaf5dee59267c4d8923",
+  "paper/check/algebra.txt": "858233361ed71114d8461c291094b35df2dc1cd2bb5c5116f6401d91b19eff49",
+  "paper/check/exact_burst.py": "4b8ed9f246c416ee3ffd9d11d5a1811bb1e175ce8fc7cc94e5143e932ecc00c7",
+  "paper/check/exact_burst.txt": "98e7dfa4eb8a0708a73ec3484147f46083b4d701eb7cbed2a6481d0a36857211",
+  "paper/check/phases.py": "870763c6313b045ccd56da6b231dafe1c607610b465d9bb65b380ea401a799c6",
+  "paper/check/reduction.py": "b5b4932a080c22137f9e979b281a970332ffe52e9607d3e9760bc4e16c5597ce",
+  "paper/check/reduction.txt": "27dfd5d9f0f78b76e7a757eafd49a397bec8f4711e3e561e346595b8950f0190",
+  "paper/check/squares.py": "aa91fb3702581fa9df53a903770be95d4b809c84852b16ba37a2e905b90f306d",
+  "paper/check/squares.txt": "476dd914838c862479563a3f08421ce20cd13e44d7a83566437c73ef832d8d33",
+  "paper/figures/draw.py": "ab052e866e6b412914c64668c393ad9ff790d8d59eef26ea3320b7f935e9e024",
+  "paper/figures/neff_k.pdf": "dc0c1782b64c90d3d15a436427a27b50e02efcea6bd64fcdcb5adc393d71328e",
+  "paper/figures/neff_k.png": "46c22f8d6db5562a88d415369c419ba3ce67c4a73960aacfee63998a57de64a5",
+  "paper/figures/ns_r.pdf": "0645382eee4d0d22a0fcdba4e0045a6c0a4c96acbf0c84a9a38c1f15b780cc68",
+  "paper/figures/ns_r.png": "1bc6fea0ec03a09957bc0582db03cddfcc21658c5f4907d95374d1d55e453502",
+  "paper/main.tex": "2a10a06b5d8ebd928cf5fc1ff537babede766e708c1ad274363bcf21aae943be",
+  "paper/refs.json": "76d787cc8963b51bd31a95016294c2f18f4d865860e7438fb075b20caf725b5a",
+  "paper/refs.tex": "588790528fd5290713af89f0eecb7edd47687ca799437a12b2ebc53e71d330bf",
+  "TEXTBOOK.pdf": "525f9dd51b8ae8b0e1a573149426acc1d7154828967162fc2b279619bd22e5cd",
+  "THEORY.md": "5629bdaf5bc72e6458f7c066f9a01b9b11a38f37e5c96a632bf9f004c8b3df56"
  }
 }

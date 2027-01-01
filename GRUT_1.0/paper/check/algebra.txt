@@ -1,0 +1,11 @@
+A. doubling with a minus: smallest |xy|/(|x||y|) in 2000 draws: {2: np.float64(1.0), 4: np.float64(1.0), 8: np.float64(1.0)} ; sixteen: (e1+e10)(e4-e15) = False
+B. ways to carry change, before and after: 28 (Spin(8))
+   one sign for all three: 10 are left (SU(3) x U(1) x U(1))
+C. nine changes on 16 states, anticommuting: True ; one after the other they give i: True 1j
+   rotations among the nine and their i: 45 ; those that keep the color sign: 15
+   most of the fifteen that leave one state alone, over 4000 states: 12 ; at the neutral state: 12
+D. (half, y, charge): how many {('left', -0.5, -1.0): 1, ('left', -0.5, 0.0): 1, ('left', 0.167, -0.333): 3, ('left', 0.167, 0.667): 3, ('right (opposite)', -0.667, -0.667): 3, ('right (opposite)', 0.0, 0.0): 1, ('right (opposite)', 0.333, 0.333): 3, ('right (opposite)', 1.0, 1.0): 1}
+   sums that must vanish: y 4e-16, y^3 1e-16, y over weak pairs -1e-16, y over color 6e-17
+E. ties by 1, 3, 5 steps: {1: (np.int64(10), 'the same if exchanged'), 3: (np.int64(120), 'turned round'), 5: (np.int64(126), 'the same if exchanged')}
+   carriers that leave one direction of the one-step tie alone: 9 of 12
+F. how many of the fifteen leave a state of each kind alone: {('weak', -0.5): 12, ('single', -0.67): 8, ('single', 0.33): 8, ('weak', 0.17): 8, ('single', 0.0): 12, ('single', 1.0): 12}

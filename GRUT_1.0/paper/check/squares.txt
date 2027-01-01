@@ -1,0 +1,8 @@
+Lorentz invariant squares of the 36 numbers: 10
+numbers with a time derivative: 18
+independent kinetic forms: 8 (the others are total derivatives or have none)
+the 9 numbers of the three 2 x 2 forms (boost part, turning part, mixed; spin 0, 1, 2): 8 independent, so 1 relation(s) that hold for EVERY invariant square:
+   sum of  spin 0: (+0.000 boost -0.000 turn -0.000 mixed)  spin 1: (+1.000 boost +1.000 turn +0.000 mixed)  spin 2: (+1.000 boost +1.000 turn +0.000 mixed)  = 0
+certificate with positive weights for spin 1 and 2 and none negative for spin 0: found
+   weights: [ 0. -0. -0.  1.  1.  0.  1.  1.  0.]  check on all invariants: 5e-16
+squares whose part of spin 1 and 2 vanishes have 3 kinetic forms: R^2, RX, X^2
