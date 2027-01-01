@@ -94,7 +94,7 @@ MANIFEST.json     the fingerprint of every file
 
 ## How it was made
 
-GRUT is a research program on the path toward a theory of everything, directed by D. Ryan Grover. AI systems did the calculations, the programs, the drafts and the mutual review under this direction. The workshop, with every step and wrong turn that led here, is open in [TestingGRUT](https://github.com/ryangrvr/TestingGRUT).
+GRUT is a research program on the path toward a theory of everything, directed by D. Ryan Grover. **GRUT-RAI, short for GRUT ResponsiveAI, is its public home.** AI systems did the calculations, the programs, the drafts and the mutual review under this direction. The workshop, with every step and wrong turn that led here, is open in [TestingGRUT](https://github.com/ryangrvr/TestingGRUT).
 
 Earlier forms of GRUT rest on other foundations and are retired. [Where to find them](HISTORY.md).
 
