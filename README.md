@@ -1,5 +1,7 @@
 # GRUT, Version 1
 
+> **This is the testing branch for Version 1.1.** Nothing here is published, and all of it may still fall. The published Version 1 is on [GRUT_RAI_V1](https://github.com/ryangrvr/GRUT-RAI/tree/GRUT_RAI_V1). [What is being worked on](v1.1/README.md)
+
 [![check](https://github.com/ryangrvr/GRUT-RAI/actions/workflows/check.yml/badge.svg?branch=GRUT_RAI_V1)](https://github.com/ryangrvr/GRUT-RAI/actions/workflows/check.yml) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25857351-193c3b)](https://doi.org/10.5281/zenodo.25857351)
 
 **The Grand Responsive Universe Theory.** *How much of the known world follows if there is only one thing, and it is related to nothing but itself?*

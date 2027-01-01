@@ -1,0 +1,6 @@
+over the sixteen: weak 2.000, y 3.3333 -> one strength for all three would mean sin^2 = weak/(weak+y) = 0.3750
+electric and weak    are equal at 1e+13 GeV, 1/strength 42.4 ; the third has 36.8
+weak and strong      are equal at 1e+17 GeV, 1/strength 47.0 ; the third has 36.4
+electric and strong  are equal at 2e+14 GeV, 1/strength 40.3 ; the third has 44.0
+measured error of the strong one: +- 0.06. So they miss each other by far more than that, with known matter alone
+if they were one: sin^2 at the Z would be 0.208 ; measured 0.23122

@@ -1,0 +1,29 @@
+1. all that could act, stirring as long as it likes
+   all 45                                                             45 changes | families [16]                        | unused at best 0.00 of 4 questions | states left exactly alone 0
+   those that keep the sign (assumptions 4 and 5)                     15 changes | families [2, 2, 6, 6]                | unused at best 3.00 of 4 questions | states left exactly alone 0
+   neighbour: those that keep the sign in states only                 21 changes | families [8, 8]                      | unused at best 1.00 of 4 questions | states left exactly alone 0
+
+2. the most that leave all four questions unused (the best state lies in a family of one)
+   from those that keep the sign: first form                          13 changes | families [1, 1, 2, 3, 3, 6]          | unused at best 4.00 of 4 questions | states left exactly alone 0
+   from those that keep the sign: and "here or not here" as well      12 changes | families [1, 1, 2, 3, 3, 6]          | unused at best 4.00 of 4 questions | states left exactly alone 1
+   neighbour, sign in states only: first form                         13 changes | families [1, 1, 2, 3, 3, 6]          | unused at best 4.00 of 4 questions | states left exactly alone 0
+   neighbour, sign in states only: and "here or not here" as well     12 changes | families [1, 1, 2, 3, 3, 6]          | unused at best 4.00 of 4 questions | states left exactly alone 1
+   from all 45, without the sign: first form                          25 changes | families [1, 5, 10]                  | unused at best 4.00 of 4 questions | states left exactly alone 0
+   from all 45, without the sign: and "here or not here" as well      24 changes | families [1, 5, 10]                  | unused at best 4.00 of 4 questions | states left exactly alone 1
+   "here or not here": a state that is half there and half not stays whole only if the changes leave it exactly alone. A turn of the i alone would tell the two halves apart
+
+3. the second reviewer's rule, first form: there is a state made of the parts on which the change acts, and the result is again one of the parts
+   of the 45, by their simplest members: 36 of 36 products of two, 9 of 9 others pass
+   its second form: 1. goes along with the i, 2. never turns something into nothing, 3. the result lies within the sixteen
+   the nine changes: 9 of 9 pass. The 45 in their simplest form: 45 of 45 pass
+   the twelve: of 12 kinds 0 pass, and of 300 mixtures of them 0. Each of them turns the unchanged state into nothing, so condition 2 throws out just the twelve
+   and condition 3 cuts nothing: a change of the sixteen always ends within the sixteen
+   its third form, on the 15: there is a state v with T v = (a real number) x v. Such a T only turns, so the number can only be zero
+      color                                    8 kinds, 8 of them have such a state
+      the weak force                           3 kinds, 3 of them have such a state
+      its mirror, which the book leaves out    3 kinds, 3 of them have such a state
+      the one left over                        1 kinds, 0 of them have such a state
+      so the three that it wants to throw out pass as well, each with a state of its own. Only ONE state for all of them gives the twelve, and that is assumption 6 again
+   its fourth form: a change is kept if it does not lead out of the states without color, of which the neutral one is the only one
+      states without color: 4 of 16. Of the 15, 15 do not lead out of them, the three of the mirrored weak force among them: True
+      if each of these 4 has to stay exactly as it is: 8 changes are left (color alone). If one of them: 12, and that is assumption 6

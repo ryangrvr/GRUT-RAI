@@ -1,0 +1,111 @@
+how: none | programs run first: {'charges': 'runs', 'second': 'runs', 'islands': 'runs', 'two_pairs': 'runs', 'map': 'runs', 'remember': 'runs'} | stopped: []
+ 1 holds  To see itself, a thing doubles, always with a minus
+ 2 holds  Something with something never gives nothing: for three looks
+ 3 holds  Third look: color with eight carriers, charges in thirds
+ 4 holds  Fourth look: twelve carriers, and the charges of a family of sixteen
+ 5 holds  It is consistent as a quantum theory: three sums are zero
+ 6 holds  The Higgs relation leaves nine carriers without mass, light among them
+ 7 holds  Fifth look: three directions to turn, three to move, spin one half
+ 8 holds  Sixth look: places, three directions and time, a closed space that grows
+ 9 holds  One kind of thing at a place, and no mirror matter
+10 holds  1 = 1 x 1 x 1 x ...: three directions, near and far, matter exactly once
+11 holds  Each step has its way back, and that works only with two and two
+12 holds  What keeps the tenth change: four steps and six turnings, one comparison; the size is free, and the twist alone is not in the law
+13 holds  Found exactly once on every cut: the law of motion, and E^2 = p^2 + m^2
+14 holds  The same whatever the carriers do: one law for light, one for the weak and strong force
+15 holds  One moment tells sizes and clocks, if weight is the same everywhere
+16 holds  Relations go with the edge, and matter adds what it weighs
+17 holds  0 = 1 - 1 between matter and room: one kind of space around a star, light and Mercury
+18 holds  If the relation |DH|^2 is all that weighs, the balance tells the two gravities apart (a condition, not a proof)
+19 holds  Without a yardstick: only squares of turning and mirrored turning have healthy swings
+20 holds  Einstein, the growth of empty space, and waves of gravity come from the square of the turning
+21 holds  The swing of the turning costs (3/4) b^2/(1+b^2) and is a burst only with the mixed piece
+22 holds  The lengthwise twist does not act on matter or light, and has a weight that is always positive
+23 holds  The law of gravity and Higgs relation is two squares with six numbers, and the size of the Higgs relation is in it
+24 holds  No meeting of two parts of matter changes the number of quarks or of light parts: a neutrino is not its own opposite
+25 holds  The amount of dark matter comes from the burst (compared with the known formula)
+26 holds  The swing falls apart into the Higgs relation and the dark wave: heat and kinds of neutrinos hang on one number k
+27 holds  The Higgs relation survives the burst if k is not too large (coarse grid here, the finer one in SHAKE.md)
+28 holds  How much matter there is, is fixed only after things have become heavy
+29 holds  Twelve things that have been measured
+30 holds  The history as one calculation
+31 holds  Of 30 equally simple sentences about what stays the same, 2 give the forces of our world
+32 holds  The burst has a greatest length
+33 holds  When the parts come into play, by one rule
+34 holds  A change at the start is noticed at the end
+hold: 34 of 34
+
+how: signs | programs run first: {'charges': 'stops: ValueError: max() iterable argument is empty', 'second': 'stops: ValueError: max() iterable argument is empty', 'islands': 'runs', 'two_pairs': 'stops: ValueError: max() iterable argument is empty', 'map': 'runs', 'remember': 'stops: ValueError: max() iterable argument is empty'} | stopped: ['charges', 'second', 'spin', 'places', 'mirror', 'one_theory', 'whirls', 'sentences']
+ 1 holds  To see itself, a thing doubles, always with a minus
+ 2 FALLS  Something with something never gives nothing: for three looks
+ 3 FALLS  Third look: color with eight carriers, charges in thirds
+ 4 FALLS  Fourth look: twelve carriers, and the charges of a family of sixteen
+ 5 FALLS  It is consistent as a quantum theory: three sums are zero
+ 6 FALLS  The Higgs relation leaves nine carriers without mass, light among them
+ 7 FALLS  Fifth look: three directions to turn, three to move, spin one half
+ 8 FALLS  Sixth look: places, three directions and time, a closed space that grows
+ 9 FALLS  One kind of thing at a place, and no mirror matter
+10 holds  1 = 1 x 1 x 1 x ...: three directions, near and far, matter exactly once
+11 holds  Each step has its way back, and that works only with two and two
+12 FALLS  What keeps the tenth change: four steps and six turnings, one comparison; the size is free, and the twist alone is not in the law
+13 holds  Found exactly once on every cut: the law of motion, and E^2 = p^2 + m^2
+14 holds  The same whatever the carriers do: one law for light, one for the weak and strong force
+15 holds  One moment tells sizes and clocks, if weight is the same everywhere
+16 holds  Relations go with the edge, and matter adds what it weighs
+17 holds  0 = 1 - 1 between matter and room: one kind of space around a star, light and Mercury
+18 holds  If the relation |DH|^2 is all that weighs, the balance tells the two gravities apart (a condition, not a proof)
+19 holds  Without a yardstick: only squares of turning and mirrored turning have healthy swings
+20 holds  Einstein, the growth of empty space, and waves of gravity come from the square of the turning
+21 holds  The swing of the turning costs (3/4) b^2/(1+b^2) and is a burst only with the mixed piece
+22 holds  The lengthwise twist does not act on matter or light, and has a weight that is always positive
+23 holds  The law of gravity and Higgs relation is two squares with six numbers, and the size of the Higgs relation is in it
+24 holds  No meeting of two parts of matter changes the number of quarks or of light parts: a neutrino is not its own opposite
+25 holds  The amount of dark matter comes from the burst (compared with the known formula)
+26 holds  The swing falls apart into the Higgs relation and the dark wave: heat and kinds of neutrinos hang on one number k
+27 holds  The Higgs relation survives the burst if k is not too large (coarse grid here, the finer one in SHAKE.md)
+28 FALLS  How much matter there is, is fixed only after things have become heavy
+29 holds  Twelve things that have been measured
+30 holds  The history as one calculation
+31 FALLS  Of 30 equally simple sentences about what stays the same, 2 give the forces of our world
+32 holds  The burst has a greatest length
+33 holds  When the parts come into play, by one rule
+34 holds  A change at the start is noticed at the end
+hold: 23 of 34
+
+how: neighbour | programs run first: {'charges': 'stops: AssertionError', 'second': 'stops: AssertionError', 'islands': 'runs', 'two_pairs': 'stops: AssertionError', 'map': 'runs', 'remember': 'stops: AssertionError'} | stopped: ['charges', 'second', 'spin', 'mirror', 'one_theory', 'whirls', 'sentences']
+ 1 holds  To see itself, a thing doubles, always with a minus
+ 2 FALLS  Something with something never gives nothing: for three looks
+ 3 FALLS  Third look: color with eight carriers, charges in thirds
+ 4 FALLS  Fourth look: twelve carriers, and the charges of a family of sixteen
+ 5 FALLS  It is consistent as a quantum theory: three sums are zero
+ 6 FALLS  The Higgs relation leaves nine carriers without mass, light among them
+ 7 FALLS  Fifth look: three directions to turn, three to move, spin one half
+ 8 holds  Sixth look: places, three directions and time, a closed space that grows
+ 9 FALLS  One kind of thing at a place, and no mirror matter
+10 holds  1 = 1 x 1 x 1 x ...: three directions, near and far, matter exactly once
+11 holds  Each step has its way back, and that works only with two and two
+12 FALLS  What keeps the tenth change: four steps and six turnings, one comparison; the size is free, and the twist alone is not in the law
+13 holds  Found exactly once on every cut: the law of motion, and E^2 = p^2 + m^2
+14 holds  The same whatever the carriers do: one law for light, one for the weak and strong force
+15 holds  One moment tells sizes and clocks, if weight is the same everywhere
+16 holds  Relations go with the edge, and matter adds what it weighs
+17 holds  0 = 1 - 1 between matter and room: one kind of space around a star, light and Mercury
+18 holds  If the relation |DH|^2 is all that weighs, the balance tells the two gravities apart (a condition, not a proof)
+19 holds  Without a yardstick: only squares of turning and mirrored turning have healthy swings
+20 holds  Einstein, the growth of empty space, and waves of gravity come from the square of the turning
+21 holds  The swing of the turning costs (3/4) b^2/(1+b^2) and is a burst only with the mixed piece
+22 holds  The lengthwise twist does not act on matter or light, and has a weight that is always positive
+23 holds  The law of gravity and Higgs relation is two squares with six numbers, and the size of the Higgs relation is in it
+24 holds  No meeting of two parts of matter changes the number of quarks or of light parts: a neutrino is not its own opposite
+25 holds  The amount of dark matter comes from the burst (compared with the known formula)
+26 holds  The swing falls apart into the Higgs relation and the dark wave: heat and kinds of neutrinos hang on one number k
+27 holds  The Higgs relation survives the burst if k is not too large (coarse grid here, the finer one in SHAKE.md)
+28 FALLS  How much matter there is, is fixed only after things have become heavy
+29 holds  Twelve things that have been measured
+30 holds  The history as one calculation
+31 FALLS  Of 30 equally simple sentences about what stays the same, 2 give the forces of our world
+32 holds  The burst has a greatest length
+33 holds  When the parts come into play, by one rule
+34 holds  A change at the start is noticed at the end
+hold: 24 of 34
+
