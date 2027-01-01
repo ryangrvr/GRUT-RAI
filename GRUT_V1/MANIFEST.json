@@ -1,7 +1,7 @@
 {
  "source": "ryangrvr/TestingGRUT",
  "version": "1",
- "commit": "b615366eea169b3ab1a7af72b0919003c1fa014e",
+ "commit": "143c6a64e1060584e1612ad43a2cc6b219baa158",
  "check_commit": "7e024ac785a947937aa2dc36d8dbc7b41e7b5d1b",
  "files": {
   "code/arrow.json": "1cf3b4acf09b8cd78827c786ff8855efbb12c77dd6f074baf555887179a8e47e",
@@ -138,8 +138,11 @@
   "check/squares.txt": "476dd914838c862479563a3f08421ce20cd13e44d7a83566437c73ef832d8d33",
   "check/stays_gauge.py": "8cccbd7a317acf74212fd1126811f30b0d0e2097025e80d57884b50dc74b5a37",
   "check/stays_gauge.txt": "e0d758bce5c67fc5ee437365c61a59f66c83c7e491a111fcba608d2fc8dc880e",
-  "BOOK.pdf": "a9f7a9b7c8b9b42b4bf28aa59376fc1fcac7b852dc056de1a1763ff30320d535",
-  "book/GRUT_V1.md": "b9e4ad487410fee1cc5e196131f685a2649cd0702b4e76aa3a406d953c03586c",
+  "check/stays.py": "b4c3d43afc3ee0c31c2b51c96f269021702fe4708be554d40c97635403f61f69",
+  "check/stays.txt": "f618b140345b6909a99dc81417a065c7fbd81adcf26b2d8f563eba9993306aae",
+  "check/shake_again.txt": "36c323c65d04c7423db163e8c4facc58e5cff92e180f1b93b92f241e6d34c4c8",
+  "BOOK.pdf": "cb0f9918dd12e7105db32108068560d18a6ee5148e0b21265195224708f873b9",
+  "book/GRUT_V1.md": "996340e450860803ed98423390c69bb127bad544e031f85f0ba59780985dfd12",
   "book/GRUT_V1.css": "c78a25716f2224020406142d0fb2be24b09ba4939ed67db7a4f54e9a488d4edb",
   "book/print.css": "9502307b39fa2e801f841933b139842744ffc926746fe60ac20ac8e034d1c8ec",
   "book/build_pdf.sh": "56072f074c211e92e21ca617fb9850af4816239832b1c035279dfe3028a32acc",
@@ -151,6 +154,6 @@
   "book/textbook_figures/shares.png": "ff1e0ae2b214582f5b668cf0fc4c6473fe1ccb6575680dd451f4f6fd5a533ebb",
   "book/textbook_figures/shot.js": "5c2c8909297e5ac0790cb0dde4f1f955315c255e5b3342623b25fa09897b4e1f",
   "book/textbook_figures/sky.png": "7ff6612786fe30d9d3901e30b03cdeabde08bde35ac2fefa301abdb1d6cde2d2",
-  "THEORY.md": "b7f04be3f4e1b395020dcd91c9d385aa5ab6807b51f77e030ead9610c98af0af"
+  "THEORY.md": "ee2cf5a01ad3a498cec2faa856113bb43d2cc18a23f294b761ff0db362a76eee"
  }
 }

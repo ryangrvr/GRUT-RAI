@@ -34,7 +34,7 @@ You can follow the story with school mathematics. Some formulas go well beyond t
 
 **It can fail, and soon.** It says three things about the beginning that can be measured. A few of its other statements are under pressure from measurements already. They are all in Part IV.
 
-*The numbers that GRUT foretells were written down on 31 December 2026 and have not been changed since. This book is Version 1, the first that is published as a whole.*
+*The numbers that GRUT foretells were written down on 31 December 2026 and have not been changed since. Earlier forms of GRUT were published under names such as "Working Theory v1-R2". They rest on other foundations. This book is Version 1 of the present form and takes their place.*
 
 ### Five labels
 
@@ -1163,8 +1163,8 @@ A theory that cannot be wrong says nothing. This is what GRUT forbids. Each stat
 |---|---|
 | **Long ripples in space do not go with the slant:** 0.963 with 0.0039, 0.968 with 0.0045, 0.973 with 0.0051, each within 0.0003 *(this concerns the beginning)* | Not measured yet. Below 0.034 |
 | **There are fewer than 3.07 or more than 3.13 kinds of neutrinos,** counted by their warmth *(this too)* | **It stands,** but [measured][s1] are 2.99 ± 0.07, 1.1 to 2 sigma off. The lower number is where our calculation ends |
-| **The growth of empty space changes** | **At the edge.** There are hints of it, 2.5 sigma in our own test and [2.7 to 3.5][s32] for the surveyors, depending on what is included |
-| **All neutrinos together weigh less than 0.059 electron volts.** From how they turn into each other one knows that it must be at least that much, and with a constant growth of empty space the sky can weigh them | **At the edge.** [Measured][s31] is less than 0.064, and less than 0.053 if one counts more carefully |
+| **The growth of empty space changes** | **Most in danger.** There are hints of it, 2.5 sigma in our own test and [2.7 to 3.5][s32] for the surveyors, depending on what is included |
+| **All neutrinos together weigh less than 0.059 electron volts.** From how they turn into each other one knows that it must be at least that much, and with a constant growth of empty space the sky can weigh them | **In danger.** [Measured][s31] is less than 0.064, and less than 0.053 if one counts more carefully |
 | **Space is bent like a saddle and not like a ball** | **In danger.** The measurements lean that way, by 1.9 sigma in our own test and by [2.0 to 2.2][s32] for the surveyors |
 | **A detector sees dark matter** | [One possible event][s7] was reported in September 2026, at 2.6 sigma if one counts all places where it could have shown up. It is not confirmed |
 | A neutrino is its own opposite | [Not seen][s8] in more than 10²⁶ years |
@@ -1174,7 +1174,7 @@ A theory that cannot be wrong says nothing. This is what GRUT forbids. Each stat
 | Large things become definite only because they are large | Not seen |
 | Two masses cannot be tied together by gravity alone, in an experiment where it would have to show | It [can be tested][s9], but it is very hard |
 
-"In danger" means 2 to 3 sigma off. More than 3 we count as refuted, once it is confirmed.
+"In danger" means 2 to 3 sigma off. More than 3 we count as refuted, once it is confirmed. For the growth of empty space some of the surveyors' combinations are above 3 already. They are not confirmed.
 
 **Two of our beginnings were refuted in just this way.** The growth of empty space and the shape of space lean the wrong way too, but they are not refuted yet. They come partly from the same measured distances, so they are not two separate witnesses. The statement about the ripples we have changed twice, each time with the beginning, and then made it narrower. It is only as good as the beginning.
 
@@ -1426,7 +1426,7 @@ Near the minimum $1+\beta^2\propto e^{2\sqrt{2/3}\,\delta\chi/M}$, so that $\chi
 
 At large field values the Higgs potential of the Standard Model becomes negative. During inflation the $s$-term gives the field a mass and holds it near zero. Afterwards the same term drives a parametric resonance, and for large $k$ the field is carried over the barrier. We simulated $\chi$, the four Higgs components and $w_L$ on lattices up to $128^3$ with the two-loop running $\lambda(h)$ for $m_t=172.52\,\mathrm{GeV}$. For $e\to\infty$ the potential coincides with that of Starobinsky inflation with a nonminimal coupling $\xi\to k$, and the code reproduces the published instability time [[15]](#sources). The field survives for $k\le1.5$ and escapes for $k\ge1.65$. Nine further runs at $96^3$ with other random seeds and box sizes, and a separate Hartree calculation without a lattice, place the boundary between $1.5$ and $1.6$.
 
-**Gauge fields.** We then put the $SU(2)_L$ gauge field on the lattice, with link variables, $g_2=0.55$ and the same potential, and started it either at rest or from vacuum fluctuations (`shake_gauge.py`; Gauss's law holds to $2\times10^{-3}$). At $64^3$, for the same Higgs fluctuations, it shifts the time of the instability by $-1.5$ to $+4$ units of $1/m_\chi$ and the largest stable $k$ by at most $0.1$. At $96^3$ with the gauge field the Higgs field survives for $k=1.5$ and escapes for $k=1.65$ and $1.8$. A separate calculation without a lattice, which includes the transverse $W$ and $Z$ modes in the Hartree approximation, finds the boundary between $1.55$ and $1.6$ with and without them. This agrees with a published study for another inflaton potential, which finds a "rather minimal impact" [[36]](#sources). The top quark cannot be put on a classical lattice. An energy loss into top quarks at the perturbative rate ($0.02$ per unit of time) does not change the boundary within the same accuracy. Hence $$1.13<k\lesssim1.6\quad(\text{up to }1.8\text{ for a lighter top quark})\quad\Longrightarrow\quad N_{\mathrm{eff}}=3.07\text{--}3.13 .$$
+**Gauge fields.** We then put the $SU(2)_L$ gauge field on the lattice, with link variables, $g_2=0.55$ and the same potential, and started it either at rest or from vacuum fluctuations (`shake_gauge.py`; Gauss's law holds to $2\times10^{-3}$, and to $7\times10^{-2}$ when the loss into top quarks below is added). At $64^3$, for the same Higgs fluctuations, it shifts the time of the instability by $-1.5$ to $+4$ units of $1/m_\chi$ and the largest stable $k$ by at most $0.1$. At $96^3$ with the gauge field the Higgs field survives for $k=1.5$ and escapes for $k=1.65$ and $1.8$. A separate calculation without a lattice, which includes the transverse $W$ and $Z$ modes in the Hartree approximation, finds the boundary between $1.55$ and $1.6$ with and without them. This agrees with a published study for another inflaton potential, which finds a "rather minimal impact" [[36]](#sources). The top quark cannot be put on a classical lattice. An energy loss into top quarks at the perturbative rate ($0.02$ per unit of time) does not change the boundary within the same accuracy. Hence $$1.13<k\lesssim1.6\quad(\text{up to }1.8\text{ for a lighter top quark})\quad\Longrightarrow\quad N_{\mathrm{eff}}=3.07\text{--}3.13 .$$
 
 ![*Figure V.2.* $N_{\mathrm{eff}}$ against the coupling $k$, Eq. (6). Dashed: upper end of the measured range at $2\sigma$ [[14]](#sources). Gray: the Higgs field does not survive the end of inflation; light gray: boundary region.](textbook_figures/neff_k.png){width=72%}
 
@@ -1571,14 +1571,16 @@ Inserting Eq. (1) into $\tfrac{M^2}{2}(R+\beta X)$ and integrating $-\tfrac12\b
 | Calculation                                           | Survives                  | Escapes                             |
 |:------------------------------------------------------|:--------------------------|:------------------------------------|
 | Lattice $128^3$, $L=20$, to $t=25$                    | $k=1.2,\,1.3,\,1.4,\,1.5$ | $1.65$ at 21; $1.8$ at 17           |
-| With $SU(2)_L$ gauge fields, $64^3$ and $96^3$, $L=20$, two seeds, to $t=25$ | $1.3,\,1.5$ | $1.65$ at 22; $1.7$ at 21--22; $1.8$ at 20--21 |
+| Lattice $64^3$, $L=20$, two seeds, to $t=25$ | $1.3$; $1.5$ in one of two | $1.5$ at 24.8 in one of two; $1.6$ at 22 and 24; $1.7$ at 21; $1.8$ at 20 |
+| The same with $SU(2)_L$ gauge fields | $1.3,\,1.5$; $1.6$ in two of four, one of them probably escaping when the run ended | $1.6$ at 23 and 24 in two of four; $1.7$ at 21--25; $1.8$ at 21--22; $2.0$ at 16--19 |
+| With $SU(2)_L$ gauge fields, $96^3$, one seed, to $t=25$ | $1.5$ | $1.65$ at 22; $1.8$ at 20 |
 | Lattice $96^3$, $L=14,20,30$, nine seeds, to $t=25$   | $1.15,\,1.30,\,1.45$      | $1.60$ at 22 and 23                 |
 | Lattice $64^3$, $L=20$, two seeds, to $t=60$          | $1.15$--$1.45$            |                                     |
 | Hartree, no lattice, to $t=60$                        | $1.13,\,1.3,\,1.5$        | $1.6$ at 52; $1.7$ at 28            |
 | Hartree with transverse $W$, $Z$, to $t=60$ | $1.3,\,1.5,\,1.55$ | $1.6$ at 55; $1.7$ at 28 |
 | One component, $e\to\infty$, as in [[15]](#sources) | $1.5$                     | $1.8$ at 20.1 (published: about 20) |
 
-: Table V.7. Survival of the Higgs field after inflation. Times in units of $1/m_\chi$.
+: Table V.6. Survival of the Higgs field after inflation. Times in units of $1/m_\chi$.
 
 ## V.D Abundance of the dark vector {#f-appdm}
 
@@ -1586,7 +1588,7 @@ A longitudinal mode has the action $\tfrac12\int dt\,a^3\left[\tfrac{m^2}{k^2+a^
 
 ## V.E The history of the universe in GRUT {#f-apphist}
 
-We call a process active when its rate times the doubling time of a comoving volume exceeds one. With measured couplings and masses this single rule gives Table V.6. It is a rule of thumb, accurate to about a factor of ten in time.
+We call a process active when its rate times the doubling time of a comoving volume exceeds one. With measured couplings and masses this single rule gives Table V.7. It is a rule of thumb, accurate to about a factor of ten in time.
 
 | Event                                                          | This rule             | Detailed calculations by others       |
 |:---------------------------------------------------------------|:----------------------|:--------------------------------------|
@@ -1603,7 +1605,7 @@ We call a process active when its rate times the doubling time of a comoving vol
 | Expansion accelerates                                          | 7.4 Gyr               | 7.7 Gyr                               |
 | Today                                                          | 13.7 Gyr              | 13.8 Gyr                              |
 
-: Table V.6. When each part comes into play, with $N_{\mathrm{eff}}=3.106$.
+: Table V.7. When each part comes into play, with $N_{\mathrm{eff}}=3.106$.
 
 Right-handed neutrinos never come into play. The gauge interactions are in equilibrium from reheating on; gravity becomes important for structure only after matter--radiation equality.
 
@@ -1909,8 +1911,8 @@ Numbers in square brackets in Part V mean this list. In the other parts the word
 3. Boyle, Latham: *The Standard Model, The Exceptional Jordan Algebra, and Triality.* [arXiv:2006.16265](https://arxiv.org/abs/2006.16265) (2020)
 4. Adamo, Tim: *Lectures on twistor theory.* [arXiv:1712.02196](https://arxiv.org/abs/1712.02196) (2017)
 5. Karananas, Georgios K. et al.: *Scale and Weyl Invariance in Einstein-Cartan Gravity.* [arXiv:2108.05897](https://arxiv.org/abs/2108.05897) (2021)
-6. Lin, Yun-Cherng; Hobson, Michael P.; Lasenby, Anthony N.: *Ghost and tachyon free Poincar\'e gauge theories: a systematic approach.* [arXiv:1812.02675](https://arxiv.org/abs/1812.02675) (2018)
-7. Yo, H. J.; Nester, J. M.: *Hamiltonian Analysis of Poincar\'e Gauge Theory: Higher Spin Modes.* [arXiv:gr-qc/0112030](https://arxiv.org/abs/gr-qc/0112030) (2001)
+6. Lin, Yun-Cherng; Hobson, Michael P.; Lasenby, Anthony N.: *Ghost and tachyon free Poincaré gauge theories: a systematic approach.* [arXiv:1812.02675](https://arxiv.org/abs/1812.02675) (2018)
+7. Yo, H. J.; Nester, J. M.: *Hamiltonian Analysis of Poincaré Gauge Theory: Higher Spin Modes.* [arXiv:gr-qc/0112030](https://arxiv.org/abs/gr-qc/0112030) (2001)
 8. Karananas, Georgios K.; Shaposhnikov, Mikhail; Zell, Sebastian: *Weyl-invariant Einstein-Cartan gravity: unifying the strong CP and hierarchy puzzles.* [arXiv:2406.11956](https://arxiv.org/abs/2406.11956) (2024)
 9. Jacobson, Ted: *Entanglement Equilibrium and the Einstein Equation.* [arXiv:1505.04753](https://arxiv.org/abs/1505.04753) (2015)
 10. Salvio, Alberto: *Inflating and Reheating the Universe with an Independent Affine Connection.* [arXiv:2207.08830](https://arxiv.org/abs/2207.08830) (2022)
@@ -1927,7 +1929,7 @@ Numbers in square brackets in Part V mean this list. In the other parts the word
 21. Fields, Brian D.: *The Primordial Lithium Problem.* [arXiv:1203.3551](https://arxiv.org/abs/1203.3551) (2012)
 22. The Simons Observatory Collaboration et al.: *The Simons Observatory: Science Goals and Forecasts for the Enhanced Large Aperture Telescope.* [arXiv:2503.00636](https://arxiv.org/abs/2503.00636) (2025)
 23. LiteBIRD Collaboration et al.: *Probing Cosmic Inflation with the LiteBIRD Cosmic Microwave Background Polarization Survey.* [arXiv:2202.02773](https://arxiv.org/abs/2202.02773) (2022)
-24. DESI Collaboration et al.: *DESI DR2 Results IV: Alcock-Paczy\'nski Measurements from the Lyman Alpha Forest and Cosmological Constraints.* [arXiv:2607.27410](https://arxiv.org/abs/2607.27410) (2026)
+24. DESI Collaboration et al.: *DESI DR2 Results IV: Alcock-Paczyński Measurements from the Lyman Alpha Forest and Cosmological Constraints.* [arXiv:2607.27410](https://arxiv.org/abs/2607.27410) (2026)
 25. DES Collaboration et al.: *Constraints on Dynamical Dark Energy from Multiple Probes in the Full Dark Energy Survey.* [arXiv:2605.27221](https://arxiv.org/abs/2605.27221) (2026)
 26. Elbers, W. et al.: *Constraints on Neutrino Physics from DESI DR2 BAO and DR1 Full Shape.* [arXiv:2503.14744](https://arxiv.org/abs/2503.14744) (2025)
 27. Abe, S. et al.: *Search for Majorana Neutrinos with the Complete KamLAND-Zen Dataset.* [arXiv:2406.11438](https://arxiv.org/abs/2406.11438) (2024)
@@ -1972,47 +1974,47 @@ Numbers in square brackets in Part V mean this list. In the other parts the word
 [s28]: https://arxiv.org/abs/2206.05926
 [s29]: https://arxiv.org/abs/2503.00636
 [s30]: https://arxiv.org/abs/2108.05897
-[p34]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/SHAKE.md
-[p33]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/YARDSTICK.md
-[p32]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/ROOM.md
-[p31]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/BURST.md
-[p30]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/BENDING.md
-[p29]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/RECORDS.md
-[p28]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/ENDLESS.md
-[p26]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/WEAVE.md
-[p27]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/ORDER.md
-[p25]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/STAR.md
-[p24]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/WHIRLS.md
-[p23]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/REMEMBER.md
-[p22]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/TWO_PAIRS.md
-[p21]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/PAIR.md
-[p20]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/CAPACITY.md
-[p19]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
+[p34]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/SHAKE.md
+[p33]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/YARDSTICK.md
+[p32]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/ROOM.md
+[p31]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/BURST.md
+[p30]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/BENDING.md
+[p29]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/RECORDS.md
+[p28]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/ENDLESS.md
+[p26]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/WEAVE.md
+[p27]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/ORDER.md
+[p25]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/STAR.md
+[p24]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/WHIRLS.md
+[p23]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/REMEMBER.md
+[p22]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/TWO_PAIRS.md
+[p21]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/PAIR.md
+[p20]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/CAPACITY.md
+[p19]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
 [s16]: https://arxiv.org/abs/2112.04510
-[p18]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/REVIEW.md
-[p1]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/UNFOLD.md
-[p2]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/CHARGES.md
-[p3]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
-[p4]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/SPIN.md
-[p5]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/TIME.md
-[p6]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/PLACES.md
-[p7]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/MIRROR.md
-[p8]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/MOTION.md
-[p9]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/LIGHT.md
-[p10]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/GRAVITY.md
-[p11]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/JOINED.md
-[p12]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/BECOMING.md
-[p13]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/DARK.md
-[p14]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/MAP.md
-[p15]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/WORKING.md
-[p16]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/COMPLETE.md
-[p17]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/GRUT.md
+[p18]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/REVIEW.md
+[p1]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/UNFOLD.md
+[p2]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/CHARGES.md
+[p3]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
+[p4]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/SPIN.md
+[p5]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/TIME.md
+[p6]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/PLACES.md
+[p7]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/MIRROR.md
+[p8]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/MOTION.md
+[p9]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/LIGHT.md
+[p10]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/GRAVITY.md
+[p11]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/JOINED.md
+[p12]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/BECOMING.md
+[p13]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/DARK.md
+[p14]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/MAP.md
+[p15]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/WORKING.md
+[p16]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/COMPLETE.md
+[p17]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/GRUT.md
 [s33]: https://arxiv.org/abs/1908.01773
 [s34]: https://arxiv.org/abs/1809.06923
-[p35]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/DIFFERENT.md
-[p36]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/NAMES.md
-[p37]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/CLUMPS.md
-[p38]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/FINISH.md
-[p39]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/LAYERS.md
-[p40]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/THREE.md
-[p41]: https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/COMMON.md
+[p35]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/DIFFERENT.md
+[p36]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/NAMES.md
+[p37]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/CLUMPS.md
+[p38]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/FINISH.md
+[p39]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/LAYERS.md
+[p40]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/THREE.md
+[p41]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/COMMON.md

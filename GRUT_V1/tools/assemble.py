@@ -20,6 +20,8 @@ def put(n,b):os.makedirs(os.path.dirname(out+'/'+n) or out,exist_ok=True);open(o
 for f in sorted(files):b=get(f);open(out+'/code/'+f,'wb').write(b);man['code/'+f]=hashlib.sha256(b).hexdigest()
 pc=git('rev-parse',sys.argv[3]).decode().strip();pp='paper_grut_1.0/check/'
 for f in git('ls-tree','-r','--name-only',pc,pp).decode().split():put('check/'+f[len(pp):],git('show',pc+':'+f))
+for f in('stays.py','stays.txt','shake_again.txt'):
+    if git('ls-tree','-r','--name-only',pc,'research/direction_20270101/'+f):put('check/'+f,git('show',pc+':research/direction_20270101/'+f))
 put('BOOK.pdf',git('show',full+':books/GRUT_V1.pdf'))
 for f in ['GRUT_V1.md','GRUT_V1.css','print.css','build_pdf.sh']+[x[6:] for x in git('ls-tree','-r','--name-only',full,'books/textbook_figures/').decode().split()]:put('book/'+f,git('show',full+':books/'+f))
 def link(m):

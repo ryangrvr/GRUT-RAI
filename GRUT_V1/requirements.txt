@@ -1,4 +1,7 @@
 numpy
 scipy
 sympy
+mpmath
 python-flint
+camb
+numba

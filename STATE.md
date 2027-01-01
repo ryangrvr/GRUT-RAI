@@ -2,8 +2,8 @@
 
 <!-- CURRENT-STATE:BEGIN (rendered from CURRENT_STATE.json by provenance/emit_current_state.py; do not edit by hand) -->
 > **CURRENT BOUNDARY 2027-01-01 — source of truth: [`CURRENT_STATE.json`](CURRENT_STATE.json).**
-> Canonical repository `ryangrvr/grut-rai`; active research branch `master-w25bu9` (state recorded through `01781f3`).
-> - **Current theory:** GRUT, Version 1, frozen 2026-12-31 ([`GRUT_V1/README.md`](GRUT_V1/README.md); record [`GRUT_1_0_ADOPTION_01.md`](GRUT_1_0_ADOPTION_01.md); source `ryangrvr/TestingGRUT` at `b615366e`). Working theory on known laws, not a theory of everything; zero confirmed novel predictions. The lines below are the standing of the earlier forms.
+> Canonical repository `ryangrvr/grut-rai`; active research branch `master-w25bu9` (state recorded through `967ffc2`).
+> - **Current theory:** GRUT, Version 1, frozen 2026-12-31 ([`GRUT_V1/README.md`](GRUT_V1/README.md); record [`GRUT_1_0_ADOPTION_01.md`](GRUT_1_0_ADOPTION_01.md); source `ryangrvr/TestingGRUT` at `143c6a64`). Working theory on known laws, not a theory of everything; zero confirmed novel predictions. The lines below are the standing of the earlier forms.
 > - **v4:** DEPOSITED_CLOSED (`V4_DEPOSIT_01.md`).
 > - **GR2:** GRAVITY_UNDERDETERMINED (`GR2_SYNTHESIS_OWNER_RULING_01.md`).
 > - **Level-0:** OPEN. The L0-1 formulability floor is **COMPLETE** (`L0_1_FLOOR_DEPOSIT_01.md`): O-1 CLASS-SPLIT · O-2 FALSIFIED · O-3 DISCHARGED · O-4 CLASS-SPLIT · O-5 DISCHARGED · O-6 FALSIFIED · O-7 FALSIFIED. Never cite a label without its scope (deposit §2).

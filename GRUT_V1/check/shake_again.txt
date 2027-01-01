@@ -1,0 +1,10 @@
+N 96 k 1.15 mt 172.52 al 0.1180 seed 11 L 20 mixed 90 parts 4 waves to 8: STAYS 25.02 | share in Higgs 3.9e-08, in dark wave 7.8e-09, room x4.3
+N 96 k 1.30 mt 172.52 al 0.1180 seed 12 L 20 mixed 90 parts 4 waves to 8: STAYS 25.02 | share in Higgs 4.7e-08, in dark wave 7.9e-09, room x4.3
+N 96 k 1.45 mt 172.52 al 0.1180 seed 13 L 20 mixed 90 parts 4 waves to 8: STAYS 25.02 | share in Higgs 6.5e-08, in dark wave 7.8e-09, room x4.3
+N 96 k 1.60 mt 172.52 al 0.1180 seed 14 L 20 mixed 90 parts 4 waves to 8: FALLS 21.67 | share in Higgs 4.5e-08, in dark wave 8.8e-09, room x3.9
+N 96 k 1.15 mt 172.52 al 0.1180 seed 15 L 14 mixed 90 parts 4 waves to 8: STAYS 25.01 | share in Higgs 3.8e-08, in dark wave 8.3e-09, room x4.2
+N 96 k 1.30 mt 172.52 al 0.1180 seed 16 L 14 mixed 90 parts 4 waves to 8: STAYS 25.01 | share in Higgs 4.3e-08, in dark wave 8.3e-09, room x4.2
+N 96 k 1.30 mt 172.52 al 0.1180 seed 18 L 30 mixed 90 parts 4 waves to 8: STAYS 25.03 | share in Higgs 4.6e-08, in dark wave 7.4e-09, room x4.3
+N 96 k 1.45 mt 172.52 al 0.1180 seed 17 L 14 mixed 90 parts 4 waves to 8: STAYS 25.01 | share in Higgs 5.5e-08, in dark wave 8.3e-09, room x4.2
+N 96 k 1.60 mt 172.52 al 0.1180 seed 19 L 14 mixed 90 parts 4 waves to 8: FALLS 23.04 | share in Higgs -7.3e-06, in dark wave 8.2e-09, room x4.1
+done

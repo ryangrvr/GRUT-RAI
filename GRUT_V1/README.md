@@ -22,6 +22,8 @@ pip install -r requirements.txt      # and a C compiler (gcc)
 cd code && python whole.py           # about a minute on four cores
 ```
 
+*Tested with Python 3.13. The sky fits (`sky_test.py`, `bend.py`, `weaken.py`) fetch the public Planck data the first time. Of the second hand's programs one needs to know where the others are:* `cd check && ZERO_AND_ONE=../code python stays_gauge.py`
+
 *It checks 33 links of the theory by their numbers. Then it puts 732 wrong values in, one after the other, and has to notice each.*
 
 ## What it is, and what it is not

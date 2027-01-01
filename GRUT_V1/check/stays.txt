@@ -1,0 +1,11 @@
+k 1.13: stays (strength now 3.9e-01 m)
+k 1.30: stays (strength now 5.2e-01 m)
+k 1.50: stays (strength now 7.8e-01 m)
+k 1.60: falls 52.1
+k 1.70: falls 27.8
+k 1.80: falls 23.9
+k 2.00: falls 21.3
+k 2.50: falls 14.6
+one part, large mixed piece, as in the study (they: 1.5 stays, 1.8 falls near 20): [(1.5, 'stays (strength now 7.0e-01 m)'), (1.8, 'falls 26.1')]
+top quark 171.86: [(1.15, 'stays (strength now 4.0e-01 m)'), (1.5, 'stays (strength now 8.0e-01 m)'), (1.8, 'stays (strength now 1.5e+00 m)')]
+top quark 173.18: [(1.15, 'stays (strength now 4.0e-01 m)'), (1.5, 'falls 50.7'), (1.8, 'falls 24.4')]
