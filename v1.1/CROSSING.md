@@ -63,7 +63,7 @@ I had asked at the end of the bridge whether the number of looks is the height o
 
 - *"In all 400,000 cases" was wrong.* **The doubling fails in 4 of them.** My program had rounded 99.999 to 100.00. Example: from 559 questions, with e = 83.308
 - *The calculation does not single out doubling.* **Three, four, five, six and seven times work as well,** from six in all 400 cases
-- *I had used a heat of 10¹⁵ GeV. Version 1 itself says about 4 × 10¹⁰.* With that, rule c may come over the line of 95. **So the verdicts on c and d below are open again.** They are decided anew in [the heat calculation](HEAT.md)
+- *I had used a heat of 10¹⁵ GeV. Version 1 itself says about 4 × 10¹⁰.* With that, rule c may come over the line of 95. **So the verdicts on c and d below are open again.** They were decided anew in [the heat calculation](HEAT.md#question-3-rule-c-lies-on-the-line-and-not-clearly-above-it): **c lies on the line, with 95.6 of 100, and doubling is neither needed nor singled out**
 
 | Way | Verdict |
 |---|---|

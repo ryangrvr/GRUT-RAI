@@ -43,3 +43,48 @@ With the heat of Version 1 for k = 1.13, 1.3 and 1.6. Every edge is calculated b
 ## A number in the book that does not fit
 
 *Found while preparing this.* Version 1 says that e is at least about 75, and that the slant is at most 0.975. **But e = 75 gives 0.9755.** For 0.975 it would have to be e = 76. *The ceiling is no law of the theory: e is free, and the range is what the measurements leave of it.* The third reviewer names 0.97617. *I do not have their files, and so I cannot say yet with which numbers that comes out.* This goes on the list of small things for 1.1.
+
+---
+
+*Everything below was written after the calculations.* Programs: [heat_flow.py](../code/heat_flow.py) ([printed](../code/heat_flow.txt)), [crossing_heat.py](../code/crossing_heat.py) ([printed](../code/crossing_heat.txt)), [crossing_share.py](../code/crossing_share.py) ([printed](../code/crossing_share.txt)).
+
+## Question 1: still running
+
+*The new grid has proven itself:* with electricity switched off it gives the old result to the last digit, the charges balance to three parts in a thousand, and a small electric wave moves with 1.002 times the speed of light. *The first time it did not pass: the energy of the wave was printed wrongly, by one power of the size. The old program prints the same wrong number. The book does not use it.*
+
+## Question 2: the formula of Version 1 stands
+
+| k | Kinds of neutrinos, book | Followed without a break | Heat when swing and warmth are equal |
+|---:|---:|---:|---:|
+| 1.13 | 3.1295 | 3.1295 | 2.2 × 10¹⁰ GeV |
+| 1.3 | 3.1058 | 3.1058 | 2.6 × 10¹⁰ GeV |
+| 1.5 | 3.0886 | 3.0886 | 3.0 × 10¹⁰ GeV |
+| 1.6 | 3.0826 | 3.0826 | 3.2 × 10¹⁰ GeV |
+
+- **The surplus of neutrinos is the same to all digits shown.** *That is no luck:* light and dark waves come from the same swing in the same share at every moment, and thin out alike. What could have changed it, that pairs are made more easily where there are some already and that a warm Higgs weighs something, does next to nothing, because the swing weighs so much more than the warmth
+- **The heat is lower by a third than the formula says, and within the published line.** *It is a question of what one calls "the heat":* there is no single moment
+- **The slant moves by +0.0002.** We see 0.24 steps more of the burst than by the formula. *That is less than the book claims to know*
+
+## Question 3: rule c lies on the line, and not clearly above it
+
+Not curved today, of 400 values of e:
+
+| Rule | k = 1.13 | k = 1.3 | k = 1.6 |
+|---|---:|---:|---:|
+| a. One more | 0 | 0 | 0 |
+| b. Like an edge | 0 | 0 | 0 |
+| **c. Like a room** | **382** | **388** | **378** |
+| d. Twice, and three, four … eight times | 400 | 400 | 400 |
+| *The line of 95 of 100* | *380* | *380* | *380* |
+
+**By the letter of the published line: c crosses for k = 1.13 and 1.3, and not for 1.6. "If only for some of them, it hangs on k, and I say so."**
+
+**But it does not hang on k. It hangs on luck.** *400 points scatter by about four.* Calculated without that luck, the share is **95.6 of 100 for all three.** With the wrong heat that I had used at first it would be 95.1. So the heat changes almost nothing, and the 93 and the 96 that were on the table were both scatter.
+
+**What follows:**
+- **A rule that is in the book can cross the gap, without a seventeenth assumption.** *The third reviewer was right to ask for this.* In about 1 of 23 cases it ends in a world that is curved today
+- **The line of 95 was mine, and nothing in nature says 95.** *The share lies so close to it that "crosses" and "luck" are only words here*
+- **Doubling is not needed, and it is not singled out.** Every rule whose steps grow by a fixed factor up to eight works. *It stays out of Version 2 until there is a reason for it*
+- **One thing speaks against c:** *the book says that relations go with the edge, and c counts the whole room. The edge itself, rule b, fails in all 400 cases.* Whoever takes c has to say why the room counts here
+
+*The edge itself has now been found in three ways:* b = −132.458 at e = 75.

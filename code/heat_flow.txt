@@ -1,0 +1,13 @@
+   k     heat in the book   here, when the swing and the warmth are equal   highest warmth | surplus of neutrinos: book, here without effects, here with them | energy law kept to
+   1.13  3.42e+10 GeV      2.19e+10 GeV   2.6e+12 GeV | 0.08553  0.08553  0.08553 | 6e-08   -> kinds of neutrinos 3.1295, book 3.1295
+   1.30  4.02e+10 GeV      2.57e+10 GeV   2.8e+12 GeV | 0.06180  0.06180  0.06180 | 6e-08   -> kinds of neutrinos 3.1058, book 3.1058
+   1.50  4.71e+10 GeV      3.02e+10 GeV   3.0e+12 GeV | 0.04465  0.04465  0.04465 | 5e-08   -> kinds of neutrinos 3.0886, book 3.0886
+   1.55  4.89e+10 GeV      3.13e+10 GeV   3.1e+12 GeV | 0.04148  0.04148  0.04148 | 6e-08   -> kinds of neutrinos 3.0855, book 3.0855
+   1.60  5.06e+10 GeV      3.24e+10 GeV   3.1e+12 GeV | 0.03864  0.03864  0.03864 | 6e-08   -> kinds of neutrinos 3.0826, book 3.0826
+   1.80  5.76e+10 GeV      3.69e+10 GeV   3.3e+12 GeV | 0.02975  0.02975  0.02975 | 6e-08   -> kinds of neutrinos 3.0738, book 3.0738
+
+what the unbroken history does to the slant: steps of the burst that we see, more than by the formula
+   e    77: +0.24 steps, slant 0.9748 -> 0.9751
+   e    90: +0.24 steps, slant 0.9715 -> 0.9717
+   e   113: +0.24 steps, slant 0.9683 -> 0.9685
+   e  3000: +0.24 steps, slant 0.9629 -> 0.9631

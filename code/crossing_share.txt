@@ -1,0 +1,4 @@
+k 1.30 heat 1000000000000000.0: strip / step from 0.149 (e=75) to 0.013 (e=140) ; share without luck 95.13 of 100 ; 400 points scatter by 1.1
+k 1.13 heat V1: strip / step from 0.133 (e=75) to 0.012 (e=140) ; share without luck 95.60 of 100 ; 400 points scatter by 1.0
+k 1.30 heat V1: strip / step from 0.133 (e=75) to 0.012 (e=140) ; share without luck 95.60 of 100 ; 400 points scatter by 1.0
+k 1.60 heat V1: strip / step from 0.133 (e=75) to 0.012 (e=140) ; share without luck 95.59 of 100 ; 400 points scatter by 1.0

@@ -1,0 +1,17 @@
+third way, the edge: b = -132.458433 at e = 75, -203.135233 at e = 115 ; the two others: -132.4547 to -132.4584, and -203.1218
+
+the heat I had used at first, 1e15 GeV: heat 1e15 GeV. Lasts from 2.79e+11 to 3.64e+11 questions ; strip that is curved today: 4.7e-05 to 3.9e-06 of it
+   not curved, of 400: one more 0, like an edge 0, like a room 376, twice 400, three times 400, four 400, five 400, six 400, seven 400, eight 400
+   twice, from every beginning between 1 and 1000: fails in 7 of 400000
+
+k = 1.13: heat 3.7e+10 to 3.1e+10 GeV. Lasts from 2.58e+11 to 3.26e+11 questions ; strip that is curved today: 4.3e-05 to 3.7e-06 of it
+   not curved, of 400: one more 0, like an edge 0, like a room 382, twice 400, three times 400, four 400, five 400, six 400, seven 400, eight 400
+   twice, from every beginning between 1 and 1000: fails in 1 of 400000
+
+k = 1.30: heat 4.3e+10 to 3.6e+10 GeV. Lasts from 2.59e+11 to 3.27e+11 questions ; strip that is curved today: 4.3e-05 to 3.7e-06 of it
+   not curved, of 400: one more 0, like an edge 0, like a room 388, twice 400, three times 400, four 400, five 400, six 400, seven 400, eight 400
+   twice, from every beginning between 1 and 1000: fails in 14 of 400000
+
+k = 1.60: heat 5.5e+10 to 4.6e+10 GeV. Lasts from 2.59e+11 to 3.27e+11 questions ; strip that is curved today: 4.4e-05 to 3.7e-06 of it
+   not curved, of 400: one more 0, like an edge 0, like a room 378, twice 400, three times 400, four 400, five 400, six 400, seven 400, eight 400
+   twice, from every beginning between 1 and 1000: fails in 1 of 400000
