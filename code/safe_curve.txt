@@ -1,0 +1,11 @@
+mt 171.53 al 0.1180: safe up to k 1.622 (neutrinos at least 3.0815) ; deadly from 1.625 ; without warm top quarks safe up to 1.625
+mt 171.70 al 0.1180: safe up to k 1.350 (neutrinos at least 3.1007) ; deadly from 1.357 ; without warm top quarks safe up to 1.357
+mt 171.86 al 0.1180: safe up to k 1.247 (neutrinos at least 3.1121) ; deadly from 1.254 ; without warm top quarks safe up to 1.244
+mt 172.00 al 0.1180: safe up to k 1.174 (neutrinos at least 3.1223) ; deadly from 1.181 ; without warm top quarks safe up to 1.171
+mt 172.10 al 0.1180: safe up to k 1.134 (neutrinos at least 3.1289) ; deadly from 1.141 ; without warm top quarks safe up to 1.131
+mt 172.10 al 0.1189: safe up to k 1.303 (neutrinos at least 3.1055) ; deadly from 1.307 ; without warm top quarks safe up to 1.317
+mt 172.19 al 0.1180: safe up to k 1.104 (neutrinos at least 3.1344) ; deadly from 1.111 ; without warm top quarks safe up to 1.101
+mt 172.35 al 0.1180: safe up to k 1.054 (neutrinos at least 3.1448) ; deadly from 1.061 ; without warm top quarks safe up to 1.051
+mt 172.52 al 0.1171: safe up to k 0.942 (neutrinos at least 3.1763) ; deadly from 0.948 ; without warm top quarks safe up to 0.935
+mt 172.52 al 0.1180: safe up to k 1.011 (neutrinos at least 3.1554) ; deadly from 1.018 ; without warm top quarks safe up to 1.008
+mt 172.52 al 0.1189: safe up to k 1.108 (neutrinos at least 3.1337) ; deadly from 1.114 ; without warm top quarks safe up to 1.104

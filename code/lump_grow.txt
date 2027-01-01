@@ -1,0 +1,11 @@
+most likely lumps just above the least height, with a floor behind the hill. Edge = where h is 20
+k 1.13: least nu 15.01, runs away at beat 29.0
+   floor 200 dr 0.010 step 0.4: edge lasts from beat 23.7 at radius 0.23 ; three times as large at beat 26.1 ; speed there 1.03 of light, later 1.06 ; at beat 89 radius 10.5
+   floor 200 dr 0.005 step 0.4: edge lasts from beat 23.7 at radius 0.23 ; three times as large at beat 26.1 ; speed there 1.03 of light, later 1.02 ; at beat 89 radius 10.3
+   floor 200 dr 0.010 step 0.2: edge lasts from beat 23.7 at radius 0.23 ; three times as large at beat 26.1 ; speed there 1.04 of light, later 1.06 ; at beat 89 radius 10.5
+   floor 400 dr 0.010 step 0.4: edge lasts from beat 23.7 at radius 0.23 ; three times as large at beat 26.1 ; speed there 1.03 of light, later 1.11 ; at beat 89 radius 10.8
+k 1.45: least nu 8.16, runs away at beat 37.8
+   floor 200 dr 0.010 step 0.4: edge lasts from beat 31.7 at radius 0.23 ; three times as large at beat 34.6 ; speed there 1.04 of light, later 1.06 ; at beat 98 radius 9.6
+   floor 200 dr 0.005 step 0.4: edge lasts from beat 31.7 at radius 0.23 ; three times as large at beat 34.5 ; speed there 1.03 of light, later 1.03 ; at beat 98 radius 9.4
+   floor 200 dr 0.010 step 0.2: edge lasts from beat 31.7 at radius 0.24 ; three times as large at beat 34.5 ; speed there 1.03 of light, later 1.07 ; at beat 98 radius 9.6
+   floor 400 dr 0.010 step 0.4: edge lasts from beat 31.7 at radius 0.21 ; three times as large at beat 34.5 ; speed there 1.03 of light, later 1.11 ; at beat 98 radius 10.0

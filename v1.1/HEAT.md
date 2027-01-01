@@ -74,9 +74,9 @@ Programs: [shake_all.c](../code/shake_all.c), [heat_scan.py](../code/heat_scan.p
 
 ### What is not decided, and it is serious
 
-**If a single place in the whole world falls over the hill, it eats the rest.** *[Others have shown that such places are deadly.](https://arxiv.org/abs/1505.04825)* My three seeds are three small boxes. At the end of the burst, what we see today held something like 10⁶⁸ of them. **So "three of three stay" is not enough. It would have to stay in all 10⁶⁸.**
+**If a single place in the whole world falls over the hill, it eats the rest.** *[Others have shown that such places are deadly.](https://arxiv.org/abs/1505.04825)* My three seeds are three small boxes. At the end of the burst, what we see today held ~~something like 10⁶⁸~~ *about 10⁷⁴* of them. **So "three of three stay" is not enough. It would have to stay in all of them.**
 
-*Neither the book nor I have calculated that.* It can only make the edge lower. At k = 1.3 the neutrinos would be 3.106, and below k = 1.13 there is no window left: then this form of GRUT falls. **This is now the most important open question about the beginning.**
+*Neither the book nor I have calculated that.* It can only make the edge lower. At k = 1.3 the neutrinos would be 3.106, and below k = 1.13 there is no window left: then this form of GRUT falls. **This is now the most important open question about the beginning.** *[Calculated since:](SAFE.md) at the measured weight of the top quark the window is closed.*
 
 *Two things can help, and both have to be calculated:* a place that falls has to be large enough, or it is pulled back. And the heat, when it comes, closes the hill.
 

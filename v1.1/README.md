@@ -12,7 +12,7 @@
 | 2 | [The bridge: from what the world can contain to how it runs](BRIDGE.md) | **Done.** Capacity gives a reason for the twelve carriers, and for the beginning high on the hill. Between 64 parts and 3 × 10¹¹ questions there is a gap |
 | 2b | [Crossing the gap](CROSSING.md) | **Done anew,** after the third reviewer had found mistakes. *A rule that is in the book can cross, in about 22 of 23 cases. No new assumption is needed for it.* From the first world that lasts, the law carries the count alone until today |
 | 3 | [The heat: electricity on the grid, the top quark, and the way to an even warmth](HEAT.md) | **Done.** By the published line Version 1 stands. The neutrino formula holds to all digits. *The loss into top quarks was too large in the book, and time matters* |
-| 3b | **Does the Higgs relation stay on its side everywhere?** One place that falls is enough to end the world | **Open, and the most important one.** *If the answer is no for every k above 1.13, this form of GRUT falls* |
+| 3b | [Does the Higgs relation stay on its side everywhere?](SAFE.md) One place that falls is enough to end the world | **Done, but for one check.** At the measured weight of the top quark the window is closed. **It opens if the top quark weighs less than 172.10 GeV,** 0.7 sigma below what is measured. *So the forecast of Version 1 has a condition that can be measured* |
 | 3c | [Why exactly twelve](TWELVE.md) | **Done.** Proven now, and no longer only checked |
 | 4 | The dark waves: do the clumps last in a galaxy? Two calculations differ by a fifth | Open |
 | 5 | Does the free yardstick survive the corrections of quantum theory? | Open |

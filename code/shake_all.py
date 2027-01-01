@@ -2,10 +2,14 @@
 import sys,os,subprocess,numpy as np
 from shake import start,k6,Mp,run
 HERE=os.path.dirname(os.path.abspath(__file__));EXE=os.path.join(os.environ.get('TMPDIR','/tmp'),'shake_all_%d'%os.getuid())
-def go(N,k,g,gy=0.,seed=1,quiet=0,top=0.,mt=172.52,L=20.,tend=25.,al=.1180,e=90.,m=3.3e13,kcut=8.,wave=0.):
+def go(N,k,g,gy=0.,seed=1,quiet=0,top=0.,mt=172.52,L=20.,tend=25.,al=.1180,e=90.,m=3.3e13,kcut=8.,wave=0.,cfl=.1,base=None,snap=-1.,snapfile='/dev/null',y2top=0.):
     if not os.path.exists(EXE) or os.path.getmtime(EXE)<os.path.getmtime(HERE+'/shake_all.c'):subprocess.run(['gcc','-O3','-march=native','-ffast-math','-o',EXE,HERE+'/shake_all.c','-lm'],check=True)
     A,x0,X0,V0=start(e);sm=6*k*e/(1+e*e);mu,q=run(mt-.57,al);u=np.log(mu/m);w=(mu>1e10)&(mu<1e17);c=np.polyfit(u[w],q[4][w],2);rg=np.random.default_rng(seed);dx=L/N;k1=2*np.pi*np.fft.fftfreq(N,dx);kv=np.array(np.meshgrid(k1,k1,k1,indexing='ij'));K=np.sqrt((kv**2).sum(0));cut=(K>0)&(K<kcut);K1=np.where(K>0,K,1)
-    y=np.cosh(k6*(X0+x0))/np.cosh(k6*x0);mh2=.5*sm*(e-np.sinh(k6*(X0+x0)));om=np.sqrt(K**2+mh2);nz=lambda:np.fft.fftn(rg.normal(size=(N,)*3))*np.sqrt(N**3/L**3)
+    y=np.cosh(k6*(X0+x0))/np.cosh(k6*x0);mh2=.5*sm*(e-np.sinh(k6*(X0+x0)));om=np.sqrt(K**2+mh2);
+    def nz():                                                       # chance, wave by wave. base: the chance of a coarser grid, so that finer grids begin with the same waves
+        if base is None or base==N:return np.fft.fftn(rg.normal(size=(N,)*3))*np.sqrt(N**3/L**3)
+        q=np.fft.fftn(rg.normal(size=(base,)*3))*np.sqrt(base**3/L**3)*(N/base)**3;o=np.zeros((N,)*3,complex);j=np.fft.fftfreq(base,1/base).astype(int);h=abs(j)<base//2;j=j[h];o[np.ix_(j,j,j)]=q[np.ix_(h,h,h)];return o
+    nz=nz
     f=np.empty((N,N,N,4));p=np.empty((N,N,N,4))
     for i in range(4):f[...,i]=np.fft.ifftn(np.where(cut,1/np.sqrt(2*om),0)*nz()).real/np.sqrt(y);p[...,i]=np.fft.ifftn(np.where(cut,np.sqrt(om/2),0)*nz()).real*np.sqrt(y)
     d=(1-np.exp(-1j*kv*dx))/dx;d2=(abs(d)**2).sum(0);d2[0,0,0]=1;AA=np.zeros((3,3,N,N,N));EE=np.zeros((3,3,N,N,N))
@@ -33,7 +37,7 @@ def go(N,k,g,gy=0.,seed=1,quiet=0,top=0.,mt=172.52,L=20.,tend=25.,al=.1180,e=90.
     for q_ in range(3):
         a=np.moveaxis(AA[q_],0,-1)*(-g*dx/2);n=np.linalg.norm(a,axis=-1)+1e-30;dat+=[np.concatenate([np.cos(n)[...,None],a*(np.sin(n)/n)[...,None]],-1).astype(np.float32).tobytes(),np.moveaxis(EE[q_],0,-1).astype(np.float32).tobytes()]
     for q_ in range(3):dat+=[(TH[q_]*(-gy*dx/2)).astype(np.float32).tobytes(),EY[q_].astype(np.float32).tobytes()]
-    r=subprocess.run([EXE,str(N),str(L),str(tend),str(.1*dx),str(g),str(top),str(gy)],input=b''.join(dat),capture_output=True).stdout.decode().split('\n');rows=np.array([[float(x) for x in l.split()] for l in r if l and l[0].isdigit()]);return rows,' '.join(l for l in r if l and l[0] in'FSG')
+    r=subprocess.run([EXE,str(N),str(L),str(tend),str(cfl*dx),str(g),str(top),str(gy),str(snap),snapfile,str(y2top)],input=b''.join(dat),capture_output=True).stdout.decode().split('\n');rows=np.array([[float(x) for x in l.split()] for l in r if l and l[0].isdigit()]);return rows,' '.join(l for l in r if l and l[0] in'FSG')
 if __name__=='__main__':
     a=sys.argv;N,k,g,gy=int(a[1]),float(a[2]),float(a[3]),float(a[4]);o=[float(x) for x in a[5:]];kw=dict(zip(('seed','quiet','top','mt','L','tend'),o));kw['seed']=int(kw.get('seed',1));rows,end=go(N,k,g,gy,**kw)
     if os.environ.get('SHOW'):
