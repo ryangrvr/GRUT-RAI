@@ -45,7 +45,7 @@
 You need Python (tested with 3.13) and a C compiler (gcc).
 
 ```
-git clone --depth 1 https://github.com/ryangrvr/GRUT-RAI
+git clone --depth 1 -b GRUT_RAI_V1 https://github.com/ryangrvr/GRUT-RAI
 cd GRUT-RAI
 pip install -r requirements.txt
 python tools/fingerprints.py      # are all files those of the release?
