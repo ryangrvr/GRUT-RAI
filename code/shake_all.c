@@ -30,7 +30,8 @@ int main(int c,char**v){N=atoi(v[1]);double L=atof(v[2]),tend=atof(v[3]),dt=atof
   }}}
   h2/=n;if(t>=next-1e-9){printf("%.2f %.4f %.5f %.4e %.4e %.4e %.4e %.4e %.4e\n",t,a,x,sqrt(h2),sqrt(h2m),ee/n/(2*pow(a,4)),4*eb/n/(g*g*pow(dx*a,4)+1e-30),ye/n/(2*pow(a,4)),4*yb/n/(gy*gy*pow(dx*a,4)+1e-30));fflush(stdout);next+=1;}
   if(!(h2m<1e6)){printf("FALLS %.2f\n",t);return 0;}
-  {R z=exp(-top*dt);for(size_t o=0;o<n;o++){p[o].a=z*(p[o].a+dt*G[o].a);p[o].b=z*(p[o].b+dt*G[o].b);p[o].c=z*(p[o].c+dt*G[o].c);p[o].d=z*(p[o].d+dt*G[o].d);}}
+  {R z=exp(-(top>=0?top:-top*sqrt(fabs(.5*sm*(e-b))))*dt);       /* loss below 0: the known rate, its number x the beat of the relation at this moment */ 
+  for(size_t o=0;o<n;o++){p[o].a=z*(p[o].a+dt*G[o].a);p[o].b=z*(p[o].b+dt*G[o].b);p[o].c=z*(p[o].c+dt*G[o].c);p[o].d=z*(p[o].d+dt*G[o].d);}}
   /* swing and room, 4 small steps */
   for(int z=0;z<2;z++){double d=dt/4;for(int s=0;s<2;s++){double H=sqrt((vx*vx/2+A*pow(sinh(k6*(x+x0h))-e,2))/3);vx=(vx-d*2*A*(sinh(k6*(x+x0h))-e)*k6*cosh(k6*(x+x0h)))/(1+3*H*d);x+=d*vx;H=sqrt((vx*vx/2+A*pow(sinh(k6*(x+x0h))-e,2))/3);a*=exp(H*d);}
    if(z==0){double ym=cosh(k6*(x+x0h))/c0;R w=dt/(a*a*a*ym);for(size_t o=0;o<n;o++){f[o].a+=w*p[o].a;f[o].b+=w*p[o].b;f[o].c+=w*p[o].c;f[o].d+=w*p[o].d;}

@@ -1,0 +1,2 @@
+grid 32: speed 1.0028 of light, misfit 0.0057, over 1.9 swings ; energy x size^4 kept to 4.0e-02
+grid 48: speed 1.0019 of light, misfit 0.0039, over 1.9 swings ; energy x size^4 kept to 2.7e-02

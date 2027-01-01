@@ -1,0 +1,6 @@
+sizes: colorless left 2, right 2 ; colored left 6, right 6
+1. one colorless pair alone            : [12] [12]
+2. both colorless pairs                : [9]
+3. something colored, simplest kind    : [8] [8]
+   something colored, by chance        : [5] [5]
+   colored and colorless together      : [5] [6] [0]

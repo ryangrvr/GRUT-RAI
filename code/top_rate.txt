@@ -1,0 +1,6 @@
+k 1.40, relation 0.3: mean rate per beat, beats 0-5 0.009, 5-15 0.006, 15-30 0.004, 30-60 0.003 ; largest 0.016
+k 1.40, relation 0.6: mean rate per beat, beats 0-5 0.009, 5-15 0.006, 15-30 0.003, 30-60 0.000 ; largest 0.016
+k 1.55, relation 0.3: mean rate per beat, beats 0-5 0.010, 5-15 0.007, 15-30 0.005, 30-60 0.003 ; largest 0.017
+k 1.55, relation 0.6: mean rate per beat, beats 0-5 0.009, 5-15 0.006, 15-30 0.004, 30-60 0.001 ; largest 0.017
+k 1.70, relation 0.3: mean rate per beat, beats 0-5 0.010, 5-15 0.007, 15-30 0.005, 30-60 0.003 ; largest 0.018
+k 1.70, relation 0.6: mean rate per beat, beats 0-5 0.010, 5-15 0.007, 15-30 0.004, 30-60 0.001 ; largest 0.018

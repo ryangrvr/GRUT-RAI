@@ -1,0 +1,88 @@
+electric 0 top 0.00 k 1.40 seed 1: STAYS 60.03 GAUSS 5.94e-03 | largest h 4.9, last h 0.43
+electric 0 top 0.00 k 1.40 seed 2: STAYS 60.03 GAUSS 3.81e-03 | largest h 4.6, last h 0.44
+electric 0 top 0.00 k 1.40 seed 3: STAYS 60.03 GAUSS 3.30e-03 | largest h 4.6, last h 0.44
+electric 0 top 0.00 k 1.50 seed 1: FALLS 38.50 | largest h 37.8, last h 1.04
+electric 0 top 0.00 k 1.50 seed 2: STAYS 60.03 GAUSS 3.51e-03 | largest h 4.6, last h 0.47
+electric 0 top 0.00 k 1.50 seed 3: FALLS 38.97 | largest h 20.0, last h 0.90
+electric 0 top 0.00 k 1.55 seed 1: FALLS 34.93 | largest h 20.3, last h 1.18
+electric 0 top 0.00 k 1.55 seed 2: FALLS 43.43 | largest h 41.0, last h 0.99
+electric 0 top 0.00 k 1.55 seed 3: FALLS 24.57 | largest h 32.1, last h 1.18
+electric 0 top 0.00 k 1.60 seed 1: FALLS 25.17 | largest h 103.4, last h 1.84
+electric 0 top 0.00 k 1.60 seed 2: FALLS 34.87 | largest h 21.8, last h 1.27
+electric 0 top 0.00 k 1.60 seed 3: FALLS 23.00 | largest h 5941.8, last h 18.49
+electric 0 top 0.00 k 1.65 seed 1: FALLS 23.13 | largest h 136.9, last h 2.59
+electric 0 top 0.00 k 1.65 seed 2: FALLS 24.50 | largest h 36.6, last h 1.42
+electric 0 top 0.00 k 1.65 seed 3: FALLS 21.93 | largest h 20.0, last h 2.02
+electric 0 top 0.00 k 1.70 seed 1: FALLS 21.80 | largest h 22.8, last h 2.50
+electric 0 top 0.00 k 1.70 seed 2: FALLS 22.63 | largest h 29.3, last h 1.84
+electric 0 top 0.00 k 1.70 seed 3: FALLS 21.13 | largest h 138.4, last h 3.37
+electric 0 top 0.00 k 1.80 seed 1: FALLS 20.30 | largest h 60.0, last h 4.48
+electric 0 top 0.00 k 1.80 seed 2: FALLS 20.80 | largest h 24.3, last h 3.87
+electric 0 top 0.00 k 1.80 seed 3: FALLS 20.17 | largest h 110.7, last h 4.97
+
+electric 1 top 0.00 k 1.40 seed 1: STAYS 60.03 GAUSS 5.05e-03 GYAUSS 1.00e-03 | largest h 4.9, last h 0.55
+electric 1 top 0.00 k 1.40 seed 2: STAYS 60.03 GAUSS 3.19e-03 GYAUSS 2.90e-03 | largest h 4.6, last h 0.57
+electric 1 top 0.00 k 1.40 seed 3: STAYS 60.03 GAUSS 2.98e-03 GYAUSS 2.43e-03 | largest h 4.6, last h 0.52
+electric 1 top 0.00 k 1.50 seed 1: STAYS 60.03 GAUSS 4.76e-03 GYAUSS 9.48e-04 | largest h 10.7, last h 0.61
+electric 1 top 0.00 k 1.50 seed 2: STAYS 60.03 GAUSS 2.99e-03 GYAUSS 2.72e-03 | largest h 4.6, last h 0.60
+electric 1 top 0.00 k 1.50 seed 3: FALLS 34.07 | largest h 350.9, last h 1.68
+electric 1 top 0.00 k 1.55 seed 1: FALLS 37.37 | largest h 50.2, last h 1.02
+electric 1 top 0.00 k 1.55 seed 2: STAYS 60.03 GAUSS 3.04e-03 GYAUSS 2.78e-03 | largest h 4.6, last h 0.58
+electric 1 top 0.00 k 1.55 seed 3: FALLS 25.43 | largest h 41.8, last h 1.23
+electric 1 top 0.00 k 1.60 seed 1: FALLS 33.57 | largest h 33.4, last h 1.31
+electric 1 top 0.00 k 1.60 seed 2: FALLS 38.53 | largest h 34.6, last h 0.90
+electric 1 top 0.00 k 1.60 seed 3: FALLS 23.30 | largest h 62.6, last h 1.41
+electric 1 top 0.00 k 1.65 seed 1: FALLS 24.90 | largest h 21.6, last h 1.30
+electric 1 top 0.00 k 1.65 seed 2: FALLS 33.67 | largest h 28.6, last h 1.41
+electric 1 top 0.00 k 1.65 seed 3: FALLS 22.07 | largest h 365.8, last h 2.92
+electric 1 top 0.00 k 1.70 seed 1: FALLS 22.80 | largest h 23.4, last h 1.61
+electric 1 top 0.00 k 1.70 seed 2: FALLS 24.37 | largest h 51.7, last h 1.40
+electric 1 top 0.00 k 1.70 seed 3: FALLS 21.23 | largest h 76.1, last h 2.58
+electric 1 top 0.00 k 1.80 seed 1: FALLS 20.80 | largest h 24.1, last h 3.49
+electric 1 top 0.00 k 1.80 seed 2: FALLS 21.83 | largest h 22.5, last h 2.77
+electric 1 top 0.00 k 1.80 seed 3: FALLS 20.17 | largest h 102.4, last h 4.41
+
+electric 1 top 0.02 k 1.40 seed 1: STAYS 60.03 GAUSS 2.20e-01 GYAUSS 2.09e-01 | largest h 4.9, last h 0.30
+electric 1 top 0.02 k 1.40 seed 2: STAYS 60.03 GAUSS 2.20e-01 GYAUSS 2.09e-01 | largest h 4.6, last h 0.30
+electric 1 top 0.02 k 1.40 seed 3: STAYS 60.03 GAUSS 2.29e-01 GYAUSS 2.16e-01 | largest h 4.6, last h 0.28
+electric 1 top 0.02 k 1.50 seed 1: STAYS 60.03 GAUSS 1.99e-01 GYAUSS 1.86e-01 | largest h 4.9, last h 0.34
+electric 1 top 0.02 k 1.50 seed 2: STAYS 60.03 GAUSS 1.95e-01 GYAUSS 1.81e-01 | largest h 4.6, last h 0.35
+electric 1 top 0.02 k 1.50 seed 3: STAYS 60.03 GAUSS 2.09e-01 GYAUSS 1.94e-01 | largest h 4.6, last h 0.32
+electric 1 top 0.02 k 1.55 seed 1: STAYS 60.03 GAUSS 1.92e-01 GYAUSS 1.80e-01 | largest h 4.9, last h 0.35
+electric 1 top 0.02 k 1.55 seed 2: STAYS 60.03 GAUSS 1.86e-01 GYAUSS 1.72e-01 | largest h 4.6, last h 0.37
+electric 1 top 0.02 k 1.55 seed 3: STAYS 60.03 GAUSS 1.94e-01 GYAUSS 1.81e-01 | largest h 4.9, last h 0.35
+electric 1 top 0.02 k 1.60 seed 1: STAYS 60.03 GAUSS 1.87e-01 GYAUSS 1.75e-01 | largest h 4.9, last h 0.36
+electric 1 top 0.02 k 1.60 seed 2: STAYS 60.03 GAUSS 1.80e-01 GYAUSS 1.66e-01 | largest h 4.6, last h 0.38
+electric 1 top 0.02 k 1.60 seed 3: FALLS 34.73 | largest h 26.0, last h 0.74
+electric 1 top 0.02 k 1.65 seed 1: FALLS 38.37 | largest h 52.0, last h 0.88
+electric 1 top 0.02 k 1.65 seed 2: STAYS 60.03 GAUSS 1.76e-01 GYAUSS 1.63e-01 | largest h 4.6, last h 0.38
+electric 1 top 0.02 k 1.65 seed 3: FALLS 24.70 | largest h 27.4, last h 1.05
+electric 1 top 0.02 k 1.70 seed 1: FALLS 33.93 | largest h 20.4, last h 1.09
+electric 1 top 0.02 k 1.70 seed 2: FALLS 37.17 | largest h 115.4, last h 0.99
+electric 1 top 0.02 k 1.70 seed 3: FALLS 22.93 | largest h 19.9, last h 1.10
+electric 1 top 0.02 k 1.80 seed 1: FALLS 22.50 | largest h 37.6, last h 1.83
+electric 1 top 0.02 k 1.80 seed 2: FALLS 23.87 | largest h 21.6, last h 1.22
+electric 1 top 0.02 k 1.80 seed 3: FALLS 21.07 | largest h 309.5, last h 4.02
+
+electric 1 top 0.05 k 1.40 seed 1: STAYS 60.03 GAUSS 8.36e-01 GYAUSS 8.31e-01 | largest h 4.9, last h 0.12
+electric 1 top 0.05 k 1.40 seed 2: STAYS 60.03 GAUSS 8.39e-01 GYAUSS 8.35e-01 | largest h 4.6, last h 0.12
+electric 1 top 0.05 k 1.40 seed 3: STAYS 60.03 GAUSS 8.40e-01 GYAUSS 8.31e-01 | largest h 4.6, last h 0.12
+electric 1 top 0.05 k 1.50 seed 1: STAYS 60.03 GAUSS 7.74e-01 GYAUSS 7.61e-01 | largest h 4.9, last h 0.14
+electric 1 top 0.05 k 1.50 seed 2: STAYS 60.03 GAUSS 7.79e-01 GYAUSS 7.68e-01 | largest h 4.6, last h 0.14
+electric 1 top 0.05 k 1.50 seed 3: STAYS 60.03 GAUSS 7.87e-01 GYAUSS 7.68e-01 | largest h 4.6, last h 0.14
+electric 1 top 0.05 k 1.55 seed 1: STAYS 60.03 GAUSS 7.39e-01 GYAUSS 7.22e-01 | largest h 4.9, last h 0.16
+electric 1 top 0.05 k 1.55 seed 2: STAYS 60.03 GAUSS 7.45e-01 GYAUSS 7.26e-01 | largest h 4.6, last h 0.16
+electric 1 top 0.05 k 1.55 seed 3: STAYS 60.03 GAUSS 7.56e-01 GYAUSS 7.33e-01 | largest h 4.6, last h 0.15
+electric 1 top 0.05 k 1.60 seed 1: STAYS 60.03 GAUSS 7.05e-01 GYAUSS 6.83e-01 | largest h 4.9, last h 0.17
+electric 1 top 0.05 k 1.60 seed 2: STAYS 60.03 GAUSS 7.08e-01 GYAUSS 6.80e-01 | largest h 4.6, last h 0.18
+electric 1 top 0.05 k 1.60 seed 3: STAYS 60.03 GAUSS 7.24e-01 GYAUSS 6.96e-01 | largest h 4.6, last h 0.17
+electric 1 top 0.05 k 1.65 seed 1: STAYS 60.03 GAUSS 6.73e-01 GYAUSS 6.46e-01 | largest h 4.9, last h 0.19
+electric 1 top 0.05 k 1.65 seed 2: STAYS 60.03 GAUSS 6.73e-01 GYAUSS 6.36e-01 | largest h 4.6, last h 0.19
+electric 1 top 0.05 k 1.65 seed 3: STAYS 60.03 GAUSS 6.91e-01 GYAUSS 6.61e-01 | largest h 4.6, last h 0.18
+electric 1 top 0.05 k 1.70 seed 1: STAYS 60.03 GAUSS 6.44e-01 GYAUSS 6.13e-01 | largest h 4.9, last h 0.20
+electric 1 top 0.05 k 1.70 seed 2: STAYS 60.03 GAUSS 6.39e-01 GYAUSS 5.98e-01 | largest h 4.6, last h 0.21
+electric 1 top 0.05 k 1.70 seed 3: STAYS 60.03 GAUSS 6.51e-01 GYAUSS 6.20e-01 | largest h 5.4, last h 0.20
+electric 1 top 0.05 k 1.80 seed 1: FALLS 39.70 | largest h 26.9, last h 0.60
+electric 1 top 0.05 k 1.80 seed 2: STAYS 60.03 GAUSS 5.83e-01 GYAUSS 5.46e-01 | largest h 4.8, last h 0.23
+electric 1 top 0.05 k 1.80 seed 3: FALLS 23.87 | largest h 21.6, last h 0.89
+

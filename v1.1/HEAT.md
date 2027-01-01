@@ -48,9 +48,37 @@ With the heat of Version 1 for k = 1.13, 1.3 and 1.6. Every edge is calculated b
 
 *Everything below was written after the calculations.* Programs: [heat_flow.py](../code/heat_flow.py) ([printed](../code/heat_flow.txt)), [crossing_heat.py](../code/crossing_heat.py) ([printed](../code/crossing_heat.txt)), [crossing_share.py](../code/crossing_share.py) ([printed](../code/crossing_share.txt)).
 
-## Question 1: still running
+## Question 1: by the published line Version 1 stands, but on weaker feet than it says
 
-*The new grid has proven itself:* with electricity switched off it gives the old result to the last digit, the charges balance to three parts in a thousand, and a small electric wave moves with 1.002 times the speed of light. *The first time it did not pass: the energy of the wave was printed wrongly, by one power of the size. The old program prints the same wrong number. The book does not use it.*
+Programs: [shake_all.c](../code/shake_all.c), [heat_scan.py](../code/heat_scan.py) ([printed](../code/heat_scan.txt)), [heat_more.py](../code/heat_more.py) ([printed](../code/heat_more.txt)), [top_rate.py](../code/top_rate.py) ([printed](../code/top_rate.txt)), [grid_wave.py](../code/grid_wave.py) ([printed](../code/grid_wave.txt)).
+
+*The new grid has proven itself:* with electricity switched off it gives the old result to the last digit, the charges balance to five parts in a thousand, and a small electric wave moves with 1.002 times the speed of light. *The first time it did not pass: the energy of the wave was printed wrongly, by one power of the size. The old program prints the same wrong number. The book does not use it.*
+
+**The edge, after 60 beats, three seeds each:**
+
+| On the grid | All three stay up to | All three fall from |
+|---|---:|---:|
+| Weak force only | 1.40 | 1.55 |
+| and electricity | 1.40 | 1.60 |
+| and a loss of 0.02 per beat into top quarks *(Version 1)* | 1.55 | 1.70 |
+| and a loss of 0.05 *(more than is known)* | 1.70 | above 1.8 |
+| **and the loss as it really is at each moment** *(added afterwards)* | **1.45** | **1.60** |
+| *the same on the finer, larger grid, two seeds* | *1.50* | *1.60* |
+| *the same for 150 beats* | *1.40* | *not below 1.5* |
+
+**Verdict:** the edge with everything lies between 1.4 and 1.7. *That is the published line for "Version 1 stands".* With it the lower end for the neutrinos is **3.083 to 3.096** at the measured weight of the top quark. The book says 3.083 to 3.089. **The published forecast, 3.07 to 3.13, is not touched.**
+
+- **Electricity changes little.** It moves the edge up by at most 0.05
+- **The loss into top quarks was too large in Version 1.** *The book takes 0.02 per beat. The known rate, along the swing, is 0.010 in the first beats and then falls to 0.003.* With so little the edge lies lower
+- **Time matters.** Version 1 had followed the gauge fields for 25 beats. *At k = 1.45 one of three falls only after 86 beats, at k = 1.5 another one after 91.* So the edge creeps down. The unrest itself dies away, from 0.50 at 60 beats to 0.27 at 150
+
+### What is not decided, and it is serious
+
+**If a single place in the whole world falls over the hill, it eats the rest.** *[Others have shown that such places are deadly.](https://arxiv.org/abs/1505.04825)* My three seeds are three small boxes. At the end of the burst, what we see today held something like 10⁶⁸ of them. **So "three of three stay" is not enough. It would have to stay in all 10⁶⁸.**
+
+*Neither the book nor I have calculated that.* It can only make the edge lower. At k = 1.3 the neutrinos would be 3.106, and below k = 1.13 there is no window left: then this form of GRUT falls. **This is now the most important open question about the beginning.**
+
+*Two things can help, and both have to be calculated:* a place that falls has to be large enough, or it is pulled back. And the heat, when it comes, closes the hill.
 
 ## Question 2: the formula of Version 1 stands
 

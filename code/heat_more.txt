@@ -1,0 +1,35 @@
+std: grid 48 L 16 to 60, k 1.45 seed 1: STAYS 60.03 GAUSS 3.12e-02 GYAUSS 2.96e-02 | largest h 4.9, last h 0.50
+std: grid 48 L 16 to 60, k 1.50 seed 1: STAYS 60.03 GAUSS 3.13e-02 GYAUSS 2.97e-02 | largest h 4.9, last h 0.50
+std: grid 48 L 16 to 60, k 1.55 seed 1: STAYS 60.03 GAUSS 2.99e-02 GYAUSS 2.82e-02 | largest h 18.2, last h 0.62
+std: grid 48 L 16 to 60, k 1.60 seed 1: FALLS 36.37 | largest h 49.7, last h 1.09
+std: grid 48 L 16 to 60, k 1.65 seed 1: FALLS 29.10 | largest h 194.2, last h 1.34
+std: grid 48 L 16 to 60, k 1.70 seed 1: FALLS 24.00 | largest h 6508.2, last h 20.69
+std: grid 48 L 16 to 60, k 1.45 seed 2: STAYS 60.03 GAUSS 2.97e-02 GYAUSS 2.83e-02 | largest h 4.6, last h 0.52
+std: grid 48 L 16 to 60, k 1.50 seed 2: STAYS 60.03 GAUSS 2.93e-02 GYAUSS 2.79e-02 | largest h 4.6, last h 0.54
+std: grid 48 L 16 to 60, k 1.55 seed 2: STAYS 60.03 GAUSS 2.96e-02 GYAUSS 2.81e-02 | largest h 4.6, last h 0.54
+std: grid 48 L 16 to 60, k 1.60 seed 2: STAYS 60.03 GAUSS 3.04e-02 GYAUSS 2.90e-02 | largest h 4.7, last h 0.52
+std: grid 48 L 16 to 60, k 1.65 seed 2: FALLS 34.87 | largest h 21.9, last h 0.95
+std: grid 48 L 16 to 60, k 1.70 seed 2: FALLS 26.43 | largest h 43.8, last h 1.12
+std: grid 48 L 16 to 60, k 1.45 seed 3: STAYS 60.03 GAUSS 3.25e-02 GYAUSS 3.09e-02 | largest h 4.6, last h 0.47
+std: grid 48 L 16 to 60, k 1.50 seed 3: FALLS 37.10 | largest h 218.1, last h 1.10
+std: grid 48 L 16 to 60, k 1.55 seed 3: FALLS 34.73 | largest h 25.3, last h 0.82
+std: grid 48 L 16 to 60, k 1.60 seed 3: FALLS 24.40 | largest h 44.3, last h 1.21
+std: grid 48 L 16 to 60, k 1.65 seed 3: FALLS 22.80 | largest h 22.9, last h 1.20
+std: grid 48 L 16 to 60, k 1.70 seed 3: FALLS 21.73 | largest h 25.2, last h 1.85
+fine: grid 64 L 20 to 60, k 1.45 seed 1: STAYS 60.03 GAUSS 3.02e-02 GYAUSS 2.84e-02 | largest h 5.2, last h 0.50
+fine: grid 64 L 20 to 60, k 1.50 seed 1: STAYS 60.03 GAUSS 3.00e-02 GYAUSS 2.82e-02 | largest h 5.2, last h 0.51
+fine: grid 64 L 20 to 60, k 1.55 seed 1: STAYS 60.03 GAUSS 2.82e-02 GYAUSS 2.66e-02 | largest h 39.6, last h 0.64
+fine: grid 64 L 20 to 60, k 1.60 seed 1: FALLS 37.78 | largest h 24.4, last h 0.80
+fine: grid 64 L 20 to 60, k 1.45 seed 2: STAYS 60.03 GAUSS 3.09e-02 GYAUSS 2.95e-02 | largest h 5.0, last h 0.48
+fine: grid 64 L 20 to 60, k 1.50 seed 2: STAYS 60.03 GAUSS 3.10e-02 GYAUSS 2.95e-02 | largest h 5.0, last h 0.49
+fine: grid 64 L 20 to 60, k 1.55 seed 2: FALLS 33.78 | largest h 24.1, last h 0.95
+fine: grid 64 L 20 to 60, k 1.60 seed 2: FALLS 24.94 | largest h 20.8, last h 0.91
+long: grid 48 L 16 to 150, k 1.40 seed 1: STAYS 150.03 GAUSS 4.17e-02 GYAUSS 3.91e-02 | largest h 4.9, last h 0.26
+long: grid 48 L 16 to 150, k 1.45 seed 1: STAYS 150.03 GAUSS 4.08e-02 GYAUSS 3.86e-02 | largest h 4.9, last h 0.27
+long: grid 48 L 16 to 150, k 1.50 seed 1: FALLS 91.17 | largest h 105.5, last h 0.62
+long: grid 48 L 16 to 150, k 1.40 seed 2: STAYS 150.03 GAUSS 3.89e-02 GYAUSS 3.69e-02 | largest h 4.6, last h 0.28
+long: grid 48 L 16 to 150, k 1.45 seed 2: STAYS 150.03 GAUSS 3.79e-02 GYAUSS 3.55e-02 | largest h 4.6, last h 0.29
+long: grid 48 L 16 to 150, k 1.50 seed 2: STAYS 150.03 GAUSS 3.72e-02 GYAUSS 3.55e-02 | largest h 4.6, last h 0.30
+long: grid 48 L 16 to 150, k 1.40 seed 3: STAYS 150.03 GAUSS 4.19e-02 GYAUSS 3.98e-02 | largest h 4.6, last h 0.26
+long: grid 48 L 16 to 150, k 1.45 seed 3: FALLS 86.37 | largest h 51.2, last h 0.59
+long: grid 48 L 16 to 150, k 1.50 seed 3: FALLS 37.10 | largest h 218.1, last h 1.10
