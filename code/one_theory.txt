@@ -1,0 +1,36 @@
+a place: 64 of 128 numbers, as much inside as outside 6e-16, goes along with the nine changes 8e-16
+
+1. what moves and what stays, at one place
+   all 15 that know directions and light     : 15 in all, 11 leave the place, so 4 steps
+   the 10 that also keep the tenth change    : 10 in all,  6 leave the place, so 4 steps
+   the 6 that leave place and tenth change alone: a closed set True
+   the 4 steps: their measure has signs ['-', '-', '-', '+']
+   turning after step is a step: 5e-15 ; step after step, there and back, is a turning: 3e-15
+   one time and three directions: signs [-1, 1, 1, 1]
+
+2. among the 15, what leaves the place and goes along with all turnings: 1 -> the change of size
+   it makes a step longer and leaves its direction: off by 1e-15
+   tenth change 0.4493 times as large: 10 keep it, 6 of them leave the place ; two steps there and back turn by 4.9530 x as much. 1/size^2 = 4.9530, off by 2e-16, and by nothing else 5e-15
+   tenth change 1.0000 times as large: 10 keep it, 6 of them leave the place ; two steps there and back turn by 1.0000 x as much. 1/size^2 = 1.0000, off by 2e-15, and by nothing else 3e-15
+   tenth change 1.6487 times as large: 10 keep it, 6 of them leave the place ; two steps there and back turn by 0.3679 x as much. 1/size^2 = 0.3679, off by 2e-16, and by nothing else 5e-15
+   tenth change 3.0042 times as large: 10 keep it, 6 of them leave the place ; two steps there and back turn by 0.1108 x as much. 1/size^2 = 0.1108, off by 1e-15, and by nothing else 1e-14
+   -> the place, the step and the turnings are the same for every size. Only how strongly empty space bends, 1/size^2, is different
+
+3. one comparison, steps and turnings together. What is left over after a small circle is
+   in the steps   : just the twist of space (off by 2e-15)
+   in the turnings: just the turning of space, and step times step / size^2 (off by 4e-15; that piece itself is 3.7)
+   nothing else   : 7e-16
+   another size at each place: lengthwise part of the twist / 3 changes by exactly the change of size 4e-16 ; sideways part 4e-15, all the rest 2e-15
+
+4. products of two left-overs that prefer no direction: twist x twist 5, twist x turning 0, turning x turning 10
+   A law without a size has to have the fourth power of a length. Turning x turning has it. Twist x twist has only the second, so it needs 1/size^2, and nobody hands us a size.
+   -> the twist by itself drops out, and the 10 squares of the turning are left. Of these three have no form of motion with a negative direction (squares.py of the second check)
+
+5. a tie made of one step, there and back: -1 x (size of the relation)^2, and nothing else 1e-16. It is a plain number and has the same power of a length as the turning | (size)^2 = 0.3812, there and back 0.3812
+   products of a left-over of the 45 inner changes and one of the places, added up over all parts: 0e+00. (Electric x size is zero in this way. But the same rule would remove too much: joined.py of the second check. So its number is set to zero, assumption 16)
+   inner changes and places do not disturb each other: 0e+00
+   (control: the size of an inner change 11.3, of its product with itself 128.0, and the tenth change does disturb places: 0.1)
+   what is left: 3 healthy squares of the turning + 2 products of turning and relation + 1 square of the relation = 6 numbers, the six of the two squares
+
+6. if ALL 15 were to compare, and not only those that keep the tenth change: 5 more kinds, 20 numbers at each place
+   step times one of the four extra kinds gives a turning: True. So the scalar turning R gets a piece that has no motion of its own. Changing it makes the first square zero, and with it all of gravity

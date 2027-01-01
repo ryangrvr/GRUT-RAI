@@ -1,0 +1,7 @@
+keep the tenth change: 10 of 15
+leave the place: 11 of 15
+keep the tenth change and leave the place: 6
+step that keeps the tenth change of size s: found True
+two steps there and back = a turning x kappa / s^2: True
+all 15: the scalar turning becomes R + (-6*(f0 + f10 + f15 + f5)), which has no derivative in it: -6 x the trace of f
+changing that piece: first square = 0 -> strength of gravity 0

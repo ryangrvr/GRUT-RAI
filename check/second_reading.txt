@@ -1,0 +1,7 @@
+1. step and turning alone keep a tenth change whose size differs from place to place: False
+   they do with one more piece, the change of size itself, times -Derivative(l(t, x), t)/l(t, x)  (nothing new: it is fixed by l)
+   left-over = steps + turnings and nothing else: True ; size part 0
+   steps: T^a with l constant is free of l: True ; with l(x) it is T^a + (-1) (d ln l ^ e^a)
+   turnings: R^ab free of l: True ; the rest is kappa x e^a e^b / l^2
+2. states of a place that all ten leave alone: 0 ; that the six turnings leave alone: 0
+   the most of the ten that leave one state alone: 3. So asked like the twelve, 3 would act at the sixth look and not ten

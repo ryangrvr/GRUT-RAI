@@ -6,6 +6,7 @@ These programs were written separately, by a second AI system within the project
 |---|---|
 | [algebra.py](algebra.py) | The step from one thing to one family, and spin, space and time |
 | [squares.py](squares.py) | Which squares of the curvature have no form of motion with a negative direction. Only three are left |
+| [joined.py](joined.py), [second_reading.py](second_reading.py), [from_the_looks.py](from_the_looks.py) | Whether the looks and the law of gravity are one theory, and which products the whole law can have |
 | [reduction.py](reduction.py) | How Einstein's gravity, the swing and the twist come out of the two squares |
 | [exact_burst.py](exact_burst.py) | Slant and ripples from the exact equations, against the numbers that were foretold |
 | [sentences.py](sentences.py), [sentences_charges.py](sentences_charges.py) | Another list of sentences that could stand in the place of assumption 6, and which charges they give. *The first takes a little more than a minute* |

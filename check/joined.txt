@@ -1,0 +1,23 @@
+1. products of two that prefer no direction, out of turning, size and one force: 20
+   of these have a form of motion of their own: 15
+   the six known ones are among them: 6e-15 ; they are 6 forms
+   numbers of the 27 that the six never move: 19
+   weights that add up to zero for every product, off by 1e-16, and all of them positive: smallest 0.321, largest 1.607
+   so no healthy law may move them among themselves: of 15 forms 10 are left. A healthy form then has no mixed part with them either: 6 are left, the known six
+   they are R^2, RX, X^2, size x size, force x force, force x size: True
+   4000 random combinations with something beyond the six: the best still has a negative direction of -8.5e-02 of its size
+1b. size compared by v/3 + 0.0 a: most negative direction -2e-17, outside the six: 0.00
+1b. size compared by v/3 + 0.2 a: most negative direction -5e-16, outside the six: 0.99
+1b. size compared by v/3 + 1.0 a: most negative direction -5e-15, outside the six: 1.00
+
+2. the same place named with another length, X -> Om X, turns (step e, size s) into (Om e, Om s), up to which the comparison is the same thing: True
+   so every law made of e/s has this freedom for nothing. Examples of the right power that it allows: twist x twist / s^2, R / s^2, 1/s^4, and |H|^2 / s^2
+   the left-over of the ten has the size in it: its scalar is R - 12 kappa/s^2, and times itself R**2 - 24*R*kappa/s**2 + 144*kappa**2/s**4  : with a fixed strength of gravity in it
+
+3. summed over the parts: one turning alone 0e+00 -> R x |H|^2 would be zero as well
+   turning x turning summed over the parts pairs each turning only with itself: True. That is R_mnab R^mnab alone, and not R^2, RX, X^2
+   force x force summed over the sixteen: weak 2, y 10/3. One number in front of both gives (g of y / g weak)^2 = 3/5, so sin^2 = 3/8, and the three strengths would be one number
+   electric x size: sum of y = 0, with the same rule
+   if electric x size stands in the law with a number of order one, the dark waves feel charge by about 1e-39
+   |DH|^2 = ... a piece W x B: 0 ; W goes with 2*(d1*h1 + d2*h2), which stays the same if thing and opposite are exchanged (h2 -> -h2); B goes with 2*(d1*h2 - d2*h1), which changes its sign
+   so a loop of the relation cannot make electric x size, and matter does not feel W at all

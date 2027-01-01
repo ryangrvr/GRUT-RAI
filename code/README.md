@@ -60,6 +60,17 @@ The words are those of the book. [A list of them](../book/GRUT_V1.md#words) is a
 |---|---|
 | [whole.py](whole.py) | Checks every link of the theory by its numbers, and then checks the checks. |
 
+### One comparison for places, size and the Higgs relation
+
+*How it was found:* [What joins the two halves](https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/AFTER_V1.md)
+
+| Program | What it asks or shows |
+|---|---|
+| [one_theory.py](one_theory.py) | What keeps the tenth change? Four steps and six turnings, and what is left over after a circle |
+| [one_theory_check.py](one_theory_check.py) | The same by another way, with symbols and without the 64 parts |
+| [one_theory_products.py](one_theory_products.py) | Every product of two left-overs: is one missing in the law? |
+| [mixing_check.py](mixing_check.py) | Could electricity × size change how empty space grows? |
+
 ### The beginning, dark matter, and gravity without a constant
 
 *How it was found:* [The beginning and dark matter together](https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/YARDSTICK.md)

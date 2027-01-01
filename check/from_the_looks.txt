@@ -1,0 +1,12 @@
+nine changes: squares -1 and any two in either order opposite: True
+one after the other they give an i: True ; the tenth turns every one of the nine round: True, and the i: True ; tenth squared = -1
+inside minus outside goes along with all ten: True
+
+what goes along with the nine: 32 (four by four, with i: 32)
+1. of these keep "inside minus outside", without the i itself: 15
+2. of these keep the tenth change as well: 10
+   turning kinds 6, running kinds 4: so(4,1), a space that grows
+4. twelve places at random: (steps of the 15, of the ten leave the place, steps of the ten, steps of the one sign, of the other, turnings, speeds): [(4, 6, 4, 3, 1, 3, 3)]
+5. two sideways steps there and back: a turning ; a step in time and one sideways: a speed
+   the sign of the bend: [[P1,P2],P1] = +0.031 P2 -> like on a ball (growing space)
+inner changes: 45 ; they keep the tenth change: True ; they go along with all of the 15: True

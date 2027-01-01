@@ -12,13 +12,14 @@
 
 | | |
 |---|---|
-| **[The book](BOOK.pdf)** | **All of it, 79 pages.** The story from the beginning until today in plain words, the tests, the theory in formulas, and how it can grow. [Read it as Markdown](book/GRUT_V1.md) |
+| **[The book](BOOK.pdf)** | **All of it, 81 pages.** The story from the beginning until today in plain words, the tests, the theory in formulas, and how it can grow. [Read it as Markdown](book/GRUT_V1.md) |
 | **[The theory in short](THEORY.md)** | What is assumed, what follows, the law in one line, and what is missing |
 | **[What it foretells](PREDICTIONS.md)** | Three numbers, and what would refute them |
 | **[The programs](code/README.md)** | What each one shows, and to which chapter it belongs |
 
 ## What it says
 
+- **One sentence for everything that acts:** what is left over after a circle, times itself. It gives light and the other forces, gravity, the beginning, the dark matter, and the Higgs field
 - **Matter and forces from one idea.** With sixteen named assumptions: one family of matter with its charges, the Higgs field, and exactly twelve force carriers
 - **Gravity without a built-in constant.** If each place may choose its own unit of length, gravity and the Higgs field can be written as two squares. Einstein's gravity comes out, and the world sets its own scale
 - **One origin for the beginning and for dark matter.** The twist of space (torsion) drives inflation, and it also supplies a dark matter candidate that acts only through gravity
@@ -38,8 +39,8 @@
 - **Nothing of its own has been confirmed by measurement**
 - **Some measurements lean against it:** constant dark energy by 2.7 to 3.5 sigma, a closed space by about 2 sigma, and its number of neutrinos by 1.1 to 2 sigma. There is also almost no room left for the weight of the neutrinos
 - **It does not say** why there are three families of matter, why matter was left over, or the values of its 35 numbers. *With its parts alone no matter would be left over. So a piece is missing*
-- **Its two halves are not one yet.** *The first gives matter and forces, the second the beginning and dark matter. They share one sentence, but neither follows from the other*
-- **No one outside the project has reviewed it**
+- **Its numbers do not test all of it.** *The three numbers above follow from the law and the known matter. They do not test how the theory arrives at either*
+- **It has had no peer review from outside**
 
 ## Check it yourself
 
@@ -56,11 +57,11 @@ cd code && python whole.py        # about a minute on four cores
 The last lines should say:
 
 ```
-33 of 33 links hold. Known to fail, and still failing: 1 of 1
-The checks themselves: 732 of 732 wrong values caught, ...
+34 of 34 links hold. Known to fail, and still failing: 1 of 1
+The checks themselves: 784 of 784 wrong values caught, ...
 ```
 
-*`whole.py` checks 33 links of the theory by their numbers. Then it puts 732 wrong values in, one after the other, and has to notice each. It is a test of the chain and not a proof of the theory. GitHub runs the same check by itself after every change.*
+*`whole.py` checks 34 links of the theory by their numbers. Then it puts 784 wrong values in, one after the other, and has to notice each. It is a test of the chain and not a proof of the theory. GitHub runs the same check by itself after every change.*
 
 **Try it out.** Each program runs by itself and prints what it finds:
 

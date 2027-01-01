@@ -14,12 +14,13 @@ while todo:
         for m in([a.name for a in n.names] if isinstance(n,ast.Import) else [n.module or ''] if isinstance(n,ast.ImportFrom) else []):todo.append(m.split('.')[0])
     for d in re.findall(r"['\"/]([\w.]+\.(?:json|c|txt|npz|npy|cpp|dat))['\"]",s):
         if D+'/'+d in have:files.add(d)
-files|={os.path.basename(f) for f in have if re.fullmatch(r'(sky_(\d\.\d+|burst)|bend_(\d\.\d+_)?[+-][\d.]+|weaken_3\.\d+|map_v1|reality_v1)\.json|(shake_gauge|sentences|clumps_runs|burst_length|v1_numbers|sky_3\.106)\.txt|shake_gauge\.c',os.path.basename(f))}
+files|={os.path.basename(f) for f in have if re.fullmatch(r'(sky_(\d\.\d+|burst)|bend_(\d\.\d+_)?[+-][\d.]+|weaken_3\.\d+|map_v1|reality_v1)\.json|(shake_gauge|sentences|clumps_runs|burst_length|v1_numbers|sky_3\.106|one_theory|one_theory_check|one_theory_products|mixing_check)\.txt|shake_gauge\.c',os.path.basename(f))}
 os.makedirs(out+'/code',exist_ok=True);man={}
 def put(n,b):os.makedirs(os.path.dirname(out+'/'+n) or out,exist_ok=True);open(out+'/'+n,'wb').write(b);man[n]=hashlib.sha256(b).hexdigest()
 for f in sorted(files):b=get(f);open(out+'/code/'+f,'wb').write(b);man['code/'+f]=hashlib.sha256(b).hexdigest()
 pc=git('rev-parse',sys.argv[3]).decode().strip();pp='paper_grut_1.0/check/'
 for f in git('ls-tree','-r','--name-only',pc,pp).decode().split():put('check/'+f[len(pp):],git('show',pc+':'+f))
+for f in('joined.py','joined.txt','second_reading.py','second_reading.txt','from_the_looks.py','from_the_looks.txt'):put('check/'+f,git('show',pc+':research/synthesis_20270101/'+f))
 for f in('stays.py','stays.txt','shake_again.txt'):
     if git('ls-tree','-r','--name-only',pc,'research/direction_20270101/'+f):put('check/'+f,git('show',pc+':research/direction_20270101/'+f))
 put('BOOK.pdf',git('show',full+':books/GRUT_V1.pdf'))

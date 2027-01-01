@@ -1,0 +1,4 @@
+1. any fields whatever: trace of what electricity x size does to gravity = 0  ; a constant of empty space has the trace -4 x itself, so this is never one
+2. the same everywhere and in all directions: both left-overs are zero: True True -> nothing is added to the growth of space, whatever k is
+3. seen in the mirror the product is the same: True (its mirrored form with the epsilon is the other one, and that is a total derivative)
+4. with B = Bn - k W: -(k - 1)*(k + 1) W^2 + 1 Bn^2, mixed: 0 -> the dark waves act on charges with k times electricity times their own strength, 1e-39 for k = 1. It stays healthy for |k| < 1

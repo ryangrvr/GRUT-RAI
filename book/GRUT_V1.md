@@ -354,7 +354,7 @@ These places say what light can reach, but not how far away something is. With e
 
 $$ds^2 = -d\tau^2 + \ell^2 \cosh^2(\tau/\ell)\; d\Omega^2$$
 
-Here $d\Omega^2$ is a closed ball-shaped space without any edge, and $\ell$ is the one length there is. In words: **a closed space that is smallest at one moment, grows away from it, and grows faster and faster.** How large $\ell$ is, GRUT does not say.
+Here $d\Omega^2$ is a closed ball-shaped space without any edge, and $\ell$ is the one length there is. In words: **a closed space that is smallest at one moment, grows away from it, and grows faster and faster.** How large $\ell$ is, the sixth look does not say. A number of the law decides it.
 
 **Outside is only time.** What lies outside of this ball is not more space. It is the same space at another time. **In nature** space does speed up. That was found in 1998, and hardly anybody had expected it. Whether it is closed like a ball is being measured (Part IV).
 
@@ -493,7 +493,7 @@ It gets closer and closer to light and never reaches it. **In nature** it is so,
 
 ### The step
 
-Take two states and ask what can be read from them that no change can alter. There are exactly eight numbers. Four say what a state is. **The other four say how two states differ.** That is the step from here to there, and there is no other way to make one from our parts.
+Take two states and ask what can be read from them that no change can alter. There are exactly eight numbers. Four say what a state is. **The other four say how two states differ.** That is the step from here to there, and from a single pair of states there is no other way to make one. At the end of this chapter the sixth look brings four steps of the same kind, by another way.
 
 ### The law
 
@@ -568,6 +568,22 @@ And what compares the yardsticks? We first added a new part for it. It was there
 
 Then we took $R^2$ alone and put a star in it. **Out came Einstein's space, exactly.** The strength of gravity was not put in. It is twice the turning of empty space times the number in the law, so it is the yardstick that the world makes for itself. The growth of empty space comes with it. Gravity attracts because empty space grows, and its waves act on everything alike, also on themselves.
 
+### One comparison for everything
+
+So far it looks as if this were a second beginning: first the looks, and then a law of space. It is one thread.
+
+**What keeps the sign acts.** That gave us the twelve carriers. At the sixth look there is something new to keep: the tenth change, which gives places their size. So we ask once more. This time it is not a state that has to stay, but only the tenth change itself. Of the fifteen ways to change a pair of facts, **ten keep the tenth change.** Six of them leave a place where it is, and four move it. **Those are the six turnings and the four steps.** We did not put them in. The sixth look brings them, with one time and three directions.
+
+**Nobody outside says how what is here belongs to what is there.** So these ten are compared from place to place, like the twelve. What is left over after a small circle is the turning of space and its twist, and nothing else.
+
+**How large a place is, is not a fact.** Each place has its own tenth change, and nobody says how large it is here and there. That is the free yardstick. The law has to be the same, whatever size one gives a place. And the lengthwise twist is there to compare the sizes. **What is a fact is how two sizes compare.** The radius of empty space is about $2\times10^{60}$ times the yardstick that gravity makes, and one number of the law says so.
+
+**The law is what is left over, times itself.** The twist times itself would need a size, so it is not in the law. The turning times itself needs none.
+
+And the Higgs relation? One can see it as a comparison too: not of two places, but of the two halves of matter at one place. Go over to the other half and back, and what is left over is the strength of the relation, times itself. It fits into the same squares. *This does not say how strong it is.*
+
+> **Everything that acts is one sentence: what is left over after a circle, times itself.** For the inner numbers it gives light and the other forces. For the places it gives gravity and the burst. For their sizes it gives the dark matter. For the two halves of matter it gives the Higgs relation. *The looks bring the parts of the law. We assume its form: only products of two left-overs, no size, no negative direction, and two numbers set to zero (7 and 16).*
+
 ### Einstein in GRUT
 
 | Einstein's physics | In GRUT |
@@ -581,7 +597,7 @@ Then we took $R^2$ alone and put a star in it. **Out came Einstein's space, exac
 | How strongly | **Made by the world itself.** It is the unit for everything else |
 | How fast empty space grows | It comes out, but how fast is a number that is put in |
 
-> **Follows:** the step, the form of the law, what a star does, that space is contained in the relations of matter, that gravity attracts, and its strength as the unit. **Assumed:** that each place may choose its own yardstick, and that the law has the simplest form. *(The balance between matter and room leads to the same law by another way. We do not need it as an assumption.)* **Put in:** one pure number, for $\Lambda$.
+> **Follows:** the steps and the turnings, what a star does, that space is contained in the relations of matter, that gravity attracts, and its strength as the unit. With the simplest form assumed, the law as well. **Assumed:** that the tenth change has to stay (5), that it is no fact how large a place is (7), and that the law has the simplest form (16). *(The balance between matter and room leads to the same law by another way. We do not need it as an assumption.)* **Put in:** one pure number, for $\Lambda$.
 
 ## Maybe, and fact
 
@@ -648,7 +664,7 @@ In addition there is the swing of $X$, which is very heavy, and the twist, which
 
 The size $v$ of the Higgs relation is the number $\eta$ in the first line. It is tiny, about $2.6 \times 10^{-33}$, and nobody knows why.
 
-If you know physics, you will recognize it. This is the line of the usual theory, with neutrinos that are not their own opposite. **With GRUT each piece has a reason.** For the law of the Higgs relation we took the simplest form, and that is chosen. One more piece is possible that changes nothing in how things move by themselves. It is an angle of the strong force, and as far as anyone can tell it is zero.
+If you know physics, you will recognize it. This is the line of the usual theory, with neutrinos that are not their own opposite. **With GRUT each piece has a reason.** For the law of the Higgs relation we took the simplest form, and that is chosen. One more piece is possible that changes nothing in how things move by themselves. It is an angle of the strong force, and as far as anyone can tell it is zero. Two more are possible and are set to zero: see assumption 16.
 
 To calculate with it, 35 numbers have to be put in. They are listed in the back.
 
@@ -1145,7 +1161,7 @@ These are the gaps, the largest first. None of them is hidden in the rest of the
 
     *We know what the missing piece would look like.* It would be two heavy relations of the same kind as the Higgs relation, but such that they tie **different** families together. And our own parts have a place for them. The Higgs relation is a tie made of one basic step. The next kind is made of three steps, it holds only between different families, and it brings exactly two relations like that. But which families they tie, and how strongly, we would have to choose by hand. So they are not in the theory.
 2. **Three families.** Everything we are made of comes three times, with different masses. GRUT gives one family. We have tried nine ways to get three, and all have failed.
-3. **One theory out of two halves.** The looks give matter, its forces and the places. The free yardstick gives the beginning and the dark matter. Both come from one sentence: nobody outside compares. But neither half follows from the other yet. Without the looks none of the three numbers that we foretell would change.
+3. **A number that only the looks give.** The looks bring the parts of which the law is made, and assumptions 7 and 16 give it its form. But the three numbers that we foretell need only the law and the known matter. If they come out right, that speaks for the law. It does not yet speak for the looks.
 4. **Why the Higgs relation is so small.** All weights hang on it. Its size is one of the numbers in the law, and it is tiny. Besides, the swing pulls on it, and something has to cancel that to one part in a million million. That is an old riddle, and it stays one here.
 5. **All the numbers.** How strong the forces are, how heavy things are, how fast space grows. GRUT says what can be. How much of it there is, it does not say.
 6. **Why it began as it did.** The beginning fits, but why the turning was far from rest, we do not know. And one number of its law has to be about $10^{119}$, or empty space would grow far too fast. That is an old riddle, and nobody has solved it.
@@ -1187,7 +1203,7 @@ Most of the statements say the same as the usual theory, or decide something tha
 
 ### Known
 
-All the mathematics in this book is known, and so are all the laws. That a family of matter fits into sixteen has been known since the seventies. That the numbers with eight parts have to do with color is fifty years old. The places of the sixth look are Roger Penrose's, from 1967. The laws are those of Maxwell, Einstein, Weyl, Dirac, Yang and Mills. That whirls change the amount of matter was found by Gerard 't Hooft in 1976.
+All the mathematics in this book is known, and so are all the laws. That a family of matter fits into sixteen has been known since the seventies. That the numbers with eight parts have to do with color is fifty years old. The places of the sixth look are Roger Penrose's, from 1967. The laws are those of Maxwell, Einstein, Weyl, Dirac, Yang and Mills. That whirls change the amount of matter was found by Gerard 't Hooft in 1976. That steps and turnings can be one comparison was found by Samuel MacDowell and Freydoon Mansouri in 1977, and that the Higgs field can be read as a comparison by Alain Connes and others around 1990.
 
 ### Ours
 
@@ -1196,7 +1212,7 @@ All the mathematics in this book is known, and so are all the laws. That a famil
 - **How one becomes sixteen.** The one is a relation, and its only form that prefers nothing is a thing with its opposite.
 - **Empty space as one fact times itself,** and perhaps the reason for three directions.
 - **The bending as $0 = 1 - 1$ between matter and room.** The way there is Ted Jacobson's.
-- **One sentence, used three times:** for the inner numbers, the facts and the yardstick. It gives the forces, gravity and dark matter.
+- **One sentence for everything that acts:** what is left over after a circle, times itself. It gives the forces, gravity, the burst, dark matter and the Higgs relation.
 - **The narrow window at the beginning,** and with it three numbers that hang together.
 - **The law of gravity and the Higgs relation as two squares,** in which the swing that drove the burst and the dark matter are both the twist of space.
 - **One rule for the whole history** that separates where a part comes from and when it comes into play.
@@ -1265,11 +1281,11 @@ Conventions: $\hbar=c=k_B=1$, signature $(-,+,+,+)$, reduced Planck mass $M=2.43
 
 **A4.** It tells itself from its opposite, everywhere in the same way: one common sign, that is, one complex structure.
 
-**A5.** What preserves that sign acts, and appears as a gauge generator.
+**A5.** (a) What preserves that sign acts, and appears as a gauge generator. (b) At the sixth doubling it must also preserve the tenth change. Clause (b) does not follow from (a): 15 generators preserve the sign, and with all 15 there is no gravity (Section [V.6.1](#f-v60)).
 
-**A6.** One state is left exactly unchanged, as a vector and not only as a ray, by as many generators as possible.
+**A6.** One state is left exactly unchanged, as a vector and not only as a ray, by as many generators as possible. This is asked of the inner changes only. No state of a place is left unchanged by all ten that act on places.
 
-**A7.** Nothing comes from outside: no further parts, no units, no preferred slicing, and no external rule for comparing internal frames, local frames or units of length at different places. What compares has a dynamics of its own, built from its field strength.
+**A7.** Nothing comes from outside. (a) There are no further parts, no units and no preferred slicing. (b) There is no external rule for how what is here belongs to what is there. What compares has a dynamics of its own, built from its curvature. (c) Which size a place has is not a fact: the law is the same for every choice. Clause (c) is local Weyl invariance. It does not follow from the invariance under changes of coordinates and frames in (a) and (b).
 
 **From established physics**
 
@@ -1285,15 +1301,15 @@ Conventions: $\hbar=c=k_B=1$, signature $(-,+,+,+)$, reduced Planck mass $M=2.43
 
 **A12.** The two copies that appear at the fifth doubling are spin states and not two families.
 
-**A13.** The sixth doubling describes places: incidence of pairs of states. The tenth change sets their scale.
+**A13.** The sixth doubling describes places: incidence of pairs of states. The tenth change sets their scale. Each place has its own, and it may differ in size only.
 
 **A14.** At a place there is only what is made of its two states (no mirror fermions).
 
 **A15.** In the infinite product $1\times1\times\cdots$ the order does not matter.
 
-**A16.** The law has the simplest form: polynomial terms, torsion entering only through curvature and through the comparison of units, and no kinetic term with a negative direction.
+**A16.** The law has the simplest form: for what compares, every invariant product of two curvatures that needs no size, and no kinetic term with a negative direction. The size is compared by the trace of the torsion alone, and hypercharge and size do not mix.
 
-The list in the back gives the same sixteen in plain words. One more thing is taken for granted throughout: at each moment all of closed space is there.
+Some of these have more than one clause (A5, A7, A13, A16), so their number does not measure how much is assumed. The list in the back gives the same sixteen in plain words. One more thing is taken for granted throughout: at each moment all of closed space is there.
 
 ## V.3 From one thing to one family {#f-secalg}
 
@@ -1317,7 +1333,7 @@ At sixteen parts zero divisors appear, so not every change may act. Changes that
 
 **How much is in A6?** The end point was known when A6 was written down, so we counted what equally simple sentences would give. A sentence is a choice of who may act (all 45 generators; those that keep the sign on all three facts; those that keep it on states; those that keep inside and outside apart; both), of what stays (nothing, a vector, a ray, two vectors) and of how many generators (the most or the fewest). Of the 30 sentences, 2 leave $su(3)\oplus su(2)\oplus u(1)$: the one in A6, and the same with the sign kept on states only. There are 17 different outcomes. Among the sets that keep the sign, "a vector, by the most" is the only one of six that gives the observed algebra. The neighbours are $su(3)\oplus su(2)\oplus u(1)^2$ for a ray and $su(3)\oplus su(2)$ for two vectors; without the sign one gets $su(5)$ (`sentences.py`). A second count was made independently with another list: a complex structure of $m=0,\dots,5$ of the five pairs of steps, and nothing, a vector, a ray or a one-step tie that stays. There 2 of 24 give the observed algebra with the observed charges, and again the two are equivalent. With the sign that the third doubling supplies it is 1 of 4. Both lists contain only sentences of this form, and $so(10)$ already contains the observed algebra. A6 is therefore a real but modest restriction, and it is not derived. The other chosen assumptions have not been counted in this way.
 
-The sums $\sum Y$, $\sum Y^3$, and $\sum Y$ over weak doublets and over color triplets vanish, so the theory is free of gauge and mixed anomalies. Gauge bosons beyond the twelve would violate A5 or A6: there is no second weak force, and no gauge boson that mediates proton decay.
+The sums $\sum Y$, $\sum Y^3$, and $\sum Y$ over weak doublets and over color triplets vanish, so the theory is free of gauge and mixed anomalies. Further gauge bosons of inner changes would violate A5 or A6: there is no second weak force, and no gauge boson that mediates proton decay.
 
 ### V.3.4 The Higgs relation {#f-sechiggsrel}
 
@@ -1333,7 +1349,7 @@ With 32 parts and the same nine changes, the operators commuting with all change
 
 ### V.4.2 The sixth doubling {#f-v42}
 
-With 64 parts, a state has four complex components with an invariant form of signature $(2,2)$: a twistor. A totally null pair of such states is labeled by four real numbers, and the pairing of two such planes gives the interval $t^2-x^2-y^2-z^2$ up to scale (*known*: Penrose [[4]](#sources)). The tenth change, which reverses $i$ and therefore cannot act as a gauge generator, serves as the structure that fixes the scale (A13). It reduces the conformal group to $SO(4,1)$, so that empty space is de Sitter space in its closed slicing, $$ds^2=-d\tau^2+\ell^2\cosh^2(\tau/\ell)\,d\Omega_3^2 .$$ The length $\ell$ is *input*. Spatial sections are closed. After inflation the curvature is small; its sign remains a prediction (Section [V.9](#f-secfalse)).
+With 64 parts, a state has four complex components with an invariant form of signature $(2,2)$: a twistor. A totally null pair of such states is labeled by four real numbers, and the pairing of two such planes gives the interval $t^2-x^2-y^2-z^2$ up to scale (*known*: Penrose [[4]](#sources)). The tenth change, which reverses $i$ and therefore cannot act as a gauge generator, serves as the structure that fixes the scale (A13). It reduces the conformal group to $SO(4,1)$, so that empty space is de Sitter space in its closed slicing, $$ds^2=-d\tau^2+\ell^2\cosh^2(\tau/\ell)\,d\Omega_3^2 .$$ The construction does not fix the length $\ell$ (Section [V.6.1](#f-v60)). Spatial sections are closed. After inflation the curvature is small; its sign remains a prediction (Section [V.9](#f-secfalse)).
 
 ## V.5 Laws for matter and gauge fields {#f-v5}
 
@@ -1347,14 +1363,30 @@ No external comparison of internal frames (A7) gives local gauge invariance. Wit
 
 ## V.6 Gravity with free units {#f-secgrav}
 
-### V.6.1 Fields {#f-v61}
+### V.6.1 One connection from the sixth doubling {#f-v60}
 
-The same principle applied to local frames gives a tetrad $e^a_\mu$ and an independent Lorentz connection $\omega^{ab}_\mu$. We write its torsion in terms of the trace vector $v_\mu$ and the axial vector $a_\mu$; the remaining tensor part vanishes on shell here. The two curvature scalars are $$\begin{aligned}
+The step to gravity needs no second starting point. The operators that commute with the nine changes and preserve the form of signature $(2,2)$ generate $su(2,2)$, of dimension 15. Those that also preserve the tenth change generate $so(4,1)$, of dimension 10 (Section [V.4.2](#f-v42)). By A5 these act. A place is a totally null two-plane. Its stabilizer in $so(4,1)$ is $so(3,1)$, and the remaining four generators $P_a$ move the place. With $\ell$ for the size of the tenth change, $$[M,P]\sim P,\qquad [P_a,P_b]=-\frac{1}{\ell^2}M_{ab},$$ and the invariant form of the algebra, restricted to the $P_a$, has signature $(-,+,+,+)$. It supplies the metric.
+
+A7 requires a connection for this algebra, $A=e^aP_a+\tfrac12\omega^{ab}M_{ab}$. It contains the tetrad and the Lorentz connection and no further field. Its curvature is $$F=T^aP_a+\tfrac12\left(R^{ab}-\frac{1}{\ell^2}e^a\wedge e^b\right)M_{ab}.$$ This is written for constant $\ell$. If $\ell(x)$ varies, $A$ also contains $-d\ln\ell$ times the dilation, which $\ell$ fixes, and $T^a$ is replaced by $T^a-d\ln\ell\wedge e^a$. In empty space one can choose $\ell$ equal to its radius. Then $F=0$, and it is the de Sitter space of Section [V.4.2](#f-v42). That radius is a fact: in units of $1/M$ it is $\sqrt{48a}$, by Eq. (3). The label $\ell(x)$ of a place is not. That tetrad and connection can be joined in this way is *known* (MacDowell and Mansouri [[43]](#sources)). There $\ell$ is a fixed constant.
+
+**The size is no fact.** By A13 each place has its own $\ell(x)$, and the $P_a$ and $M_{ab}$ act on the place in the same way for every $\ell$. Calling a place by another length changes $(e^a,\ell)$ into $(\Omega e^a,\Omega\ell)$ and leaves $A$ unchanged up to a gauge transformation. This freedom alone restricts nothing. What restricts the law is A7: it has to be the same for every choice of $\ell$, with $e^a$ and $\omega^{ab}$ as they are, so $\ell$ must not occur in it. $F$ contains $\ell$, but its parts $T^a$ and $R^{ab}$ do not, and the law is made of these. What remains is local Weyl invariance under $e^a\to\Omega e^a$ with $\omega^{ab}$ fixed. Of the three irreducible parts of the torsion only the trace then changes, by $v_\mu\to v_\mu+3\partial_\mu\ln\Omega$. So $v_\mu/3$ can serve as the connection for the size, and no field has to be added. (So could $v_\mu/3+c\,a_\mu$ with any $c$. A16 sets $c=0$.)
+
+**What may be in the law.** By A16 a term for what compares is a product of two curvatures, and without $\ell$ it must have weight four. There are five invariants of the form $T\cdot T$, but they have weight two. There is none of the form $T\cdot R$, and ten are of the form $R\cdot R$. Terms such as $a^2R$ have three factors.
+
+**The Higgs relation as a connection.** The Higgs relation can be read as a comparison between the two halves of matter at one place. Going over and back gives $\Phi^2\propto|H|^2\,\mathbf 1$, because a tie by one step squares to a number. Its curvature has the two parts $D_\mu H$ and $|H|^2$, both of weight two, and $|H|^2$ can be multiplied with $R$ and $X$. That the Higgs field can be read in this way is *known* [[44]](#sources). The reading fixes none of the numbers $\eta$, $s$ and $\lambda$.
+
+**Electricity and size.** The product $B_{\mu\nu}W^{\mu\nu}$ of hypercharge and size is healthy and has weight four [[45]](#sources). A16 sets its coefficient to zero. The choice is stable: $|D_\mu H|^2$ contains no term $W^\mu B_\mu$, and because $W_\mu$ couples to a current that is even under charge conjugation and $B_\mu$ to an odd one, a loop of $H$ does not generate it. It does not act as a cosmological constant: its energy-momentum tensor has no trace, and it vanishes in a homogeneous and isotropic universe (`mixing_check.py`). With a coefficient of order one the dark waves would act on electric charges with a relative strength of order $10^{-39}$.
+
+All 45 inner changes (36 products of two of the nine changes, and 9 of eight) keep the tenth change, so clause (b) of A5 does not affect the twelve. With all 15 generators the construction fails. The four additional ones add a term without derivatives to $R$, and its variation sets the first square in Eq. (2) to zero. The calculations are in `one_theory.py`, from the operators of the sixth doubling, and by other methods in `one_theory_check.py` and `check/joined.py`.
+
+### V.6.2 Fields {#f-v61}
+
+The connection of Section [V.6.1](#f-v60) consists of a tetrad $e^a_\mu$ and an independent Lorentz connection $\omega^{ab}_\mu$. We write the torsion in terms of the trace vector $v_\mu$ and the axial vector $a_\mu$; the remaining tensor part vanishes on shell here. The two curvature scalars are $$\begin{aligned}
  R&=\overset{\circ}{R}+2\overset{\circ}{\nabla}_\mu v^\mu-\tfrac23v^2+\tfrac1{24}a^2,&
 X&=-\tfrac12\overset{\circ}{\nabla}_\mu a^\mu+\tfrac13a_\mu v^\mu, \qquad\text{(1)}
 \end{aligned}$$ with $X$ proportional to $\varepsilon^{\mu\nu\rho\sigma}R_{\mu\nu\rho\sigma}$ [[5]](#sources). Applied to units of length it gives local Weyl invariance, under which $g\to\Omega^2g$, $(R,X)\to\Omega^{-2}(R,X)$ and $H\to\Omega^{-1}H$, while $\omega^{ab}$ and $a_\mu$ are inert. The torsion trace shifts, $v_\mu\to v_\mu+3\,\partial_\mu\ln\Omega$ up to a sign convention, so that $$W_\mu=\tfrac13v_\mu$$ is the gauge field of local scale transformations. No additional field is needed. That torsion can play this role is *known* [[5]](#sources).
 
-### V.6.2 The law: two squares {#f-v62}
+### V.6.3 The law: two squares {#f-v62}
 
 No dimensionful constant is allowed. The most general polynomial of weight four in $R$, $X$ and $|H|^2$ has six coefficients and can be written as $$\boxed{\;\begin{aligned}\frac{\mathcal L}{\sqrt{-g}}={}&a\,\left(R+eX+\eta|H|^2\right)^2+c\,\left(X+s|H|^2\right)^2-\lambda|H|^4\\&-\frac{1}{4g_W^2}W_{\mu\nu}W^{\mu\nu}-|D_\mu H|^2+\mathcal L_{\mathrm{gauge}}+\mathcal L_{\mathrm{ferm}}\end{aligned}\;} \qquad\text{(2)}$$ with $D_\mu H=(\partial_\mu+W_\mu-iA_\mu)H$.
 
@@ -1364,11 +1396,13 @@ No dimensionful constant is allowed. The most general polynomial of weight four 
 
 *Proof.* There are ten invariants, two of them total derivatives (Euler and Pontryagin). The 18 velocities split under rotations into spins $0$, $1$ and $2$, each occurring twice (boost and rotation parts), so that the kinetic form consists of three symmetric $2\times2$ blocks $K_0,K_1,K_2$. All ten invariants satisfy the single linear relation $\operatorname{tr}K_1+\operatorname{tr}K_2=0$. If no block has a negative direction, both traces are non-negative and hence zero, so $K_1=K_2=0$. The invariants with this property have three independent kinetic forms, those of $R^2$, $RX$ and $X^2$. The relation was obtained by solving the invariance conditions explicitly (`check/squares.py`). $\square$
 
+*The whole law.* The proposition also holds with $W_{\mu\nu}$, a gauge field $B_{\mu\nu}$ and all mixed products beside the curvature: only $R^2$, $RX$, $X^2$, $W^2$, $B^2$ and $BW$ remain. $W_{0i}$ contains $\dot\omega_0^{0i}$ and $B_{0i}$ contains $\dot A_i$, which occur in no curvature. Minimizing over them turns a form $Q+m f^2+c\,f\cdot L$ into $Q-c^2L^2/4m$. This can be non-negative only if the spin-1 and spin-2 parts of $Q$ are, so they vanish as before, and then $c=0$ (`check/joined.py`).
+
 The criterion is sufficient for health and not necessary: for small fluctuations other quadratic torsion theories are free of ghosts and tachyons because constraints remove the dangerous modes [[6]](#sources). The spin-zero modes are the ones known to remain healthy in the nonlinear theory [[7]](#sources). Selecting by the kinetic form is part of A16.
 
-**What is left out.** Weyl invariance also allows explicit torsion terms, such as $a^2|H|^2$, $a^2R$ and $(a^2)^2$ [[8]](#sources). A16 excludes them. They would not matter for the results below unless their coefficients exceeded about $10^6$: during inflation $a^2\lesssim10H^2$, so that a coefficient $\kappa$ changes the kinetic term of Eq. (4) by a relative amount of order $10^{-8}\kappa$.
+**What is left out.** Weyl invariance also allows explicit torsion terms, such as $a^2|H|^2$, $a^2R$ and $(a^2)^2$ [[8]](#sources). They are products of more than two curvatures, and A16 excludes them. They would not matter for the results below unless their coefficients exceeded about $10^6$: during inflation $a^2\lesssim10H^2$, so that a coefficient $\kappa$ changes the kinetic term of Eq. (4) by a relative amount of order $10^{-8}\kappa$.
 
-### V.6.3 Reduction {#f-secred}
+### V.6.4 Reduction {#f-secred}
 
 Introduce $F=\partial\mathcal L/\partial R$ and $G=\partial\mathcal L/\partial X$. Then $\mathcal L=FR+GX-V$, and the Weyl gauge $F=M^2/2$ defines the unit of length. With $\beta\equiv G/F$, $$V=\frac{M^4}{16a}+\frac{M^4}{16c}(\beta-e)^2-\frac{\eta M^2}2|H|^2+\lambda|H|^4+\frac{sM^2}{2}(e-\beta)|H|^2 . \qquad\text{(3)}$$ Each number has one task (Table V.1). Equation (1) makes $a_\mu$ algebraic, $a_\mu=-6(\partial_\mu\beta+\tfrac23\beta v_\mu)$. After insertion the trace vector appears quadratically, and completing the square gives $$v_\mu=-\frac{3\beta\,\partial_\mu\beta}{2(1+\beta^2)}+3w_\mu .$$ The first term is a pure gradient and has no field strength, so that $w_\mu$ decouples exactly: $$\frac{\mathcal L}{\sqrt{-g}}=\frac{M^2}2\overset{\circ}{R}-\frac{3M^2}{4}\frac{(\partial\beta)^2}{1+\beta^2}-\frac1{4g_W^2}w_{\mu\nu}w^{\mu\nu}-3M^2(1+\beta^2)w_\mu w^\mu-V-|D H|^2+\dots \qquad\text{(4)}$$ Gravity is Einstein's. There is one additional scalar, $\beta=\sinh\!\left(\sqrt{2/3}\,\chi/M\right)$ with $\chi$ canonical, and one additional vector, of mass $$m_w^2=6\,g_W^2\,M^2\,(1+\beta^2)>0 . \qquad\text{(5)}$$ Fermions couple minimally to $a_\mu$, which adds only terms suppressed by powers of $M$. In this first-order form the curvature enters linearly, so that the count of degrees of freedom is exact and not limited to small fluctuations. The cosmological constant is $\Lambda=M^2/16a$.
 
@@ -1387,7 +1421,7 @@ Introduce $F=\partial\mathcal L/\partial R$ and $G=\partial\mathcal L/\partial X
 
 **Quantum corrections.** Equation (2) is the classical law. Running couplings usually break Weyl invariance. The symmetry can be kept if the regularization scale is tied to $F^{1/2}$, in which case only ratios $E/F^{1/2}$ run, at the price of treating the theory as an effective one. We do not prove that this extends to all orders.
 
-### V.6.4 Consequences {#f-v64}
+### V.6.5 Consequences {#f-v64}
 
 -   *Strength of gravity.* $M^2=4aR_0$ with $R_0=4\Lambda$ in the vacuum: the Planck mass is the unit set by the vacuum curvature. Gravity attracts because $R_0>0$.
 
@@ -1515,7 +1549,7 @@ We went through all six scalar representations that couple $\nu_R$ to a member o
 
 4.  *Quantum gravity.* The theory is an effective one. Nothing is said about the Planck scale. The coupling of the scale symmetry, $g_W\sim4\times10^{-39}$, is in conflict with conjectures about gauge forces in quantum gravity, if they apply. The magnetic form of the weak gravity conjecture [[39]](#sources) would put the cutoff at $g_WM\sim10^{-20}\,\mathrm{GeV}$, which is below $m_w$ itself and 33 orders of magnitude below $H_{\mathrm{inf}}$. Its tower form for Stückelberg masses [[40]](#sources) gives $g_W^{1/3}M\sim4\times10^5\,\mathrm{GeV}$, also far below. The group of scale transformations is not compact, and the magnetic argument need not hold for it. But it has also been argued that in quantum gravity all continuous gauge groups are compact [[41]](#sources). None of this is proven. A larger $g_W$ would overproduce $w_\mu$, whose abundance grows as $m_w^{1/2}$, unless it were too heavy to be produced during inflation. Then it would be neither dark matter nor dark radiation.
 
-5.  *Two sectors.* The algebraic construction (Sections [V.3](#f-secalg) and V.4) and the gravity--Higgs sector (Section [V.6](#f-secgrav)) share assumption A7, and neither is derived from the other. The values of $n_s$, $r$, $N_{\mathrm{eff}}$ and $m_w$ use the known field content of the Standard Model and nothing else from the construction. Part VI states what would join the two.
+5.  *What the numbers test.* The algebraic construction supplies the connection and the relation of which the law is made (Section [V.6.1](#f-v60)). But the values of $n_s$, $r$, $N_{\mathrm{eff}}$ and $m_w$ need only the law and the known field content. They do not test how the theory arrives at either.
 
 6.  *Measurement.* Which outcome occurs does not follow from the assumptions.
 
@@ -1529,7 +1563,7 @@ We went through all six scalar representations that couple $\nu_R$ to a member o
 | Mixing angles and phases                  |   8 | Spatial curvature radius |      1 |
 | Coupling $g_W$ (dark matter)              |   1 | **Total**                | **35** |
 
-: Table V.5. Numbers put in. The standard model with the same content needs 35, or 34 if the Planck mass is taken as the unit, as it is here.
+: Table V.5. Numbers put in. Two further coefficients are set to zero by A16. The standard model with the same content needs 35, or 34 if the Planck mass is taken as the unit, as it is here.
 
 ## V.11 Forms that were refuted {#f-v11}
 
@@ -1547,7 +1581,7 @@ Earlier versions of the theory made statements that failed by criteria written d
 
 ## V.12 Reproducibility {#f-v12}
 
-The programs, their outputs and the history of every claim are public. One program, `whole.py`, checks the links of the chain by their numbers, then replaces each value it reads by wrong ones and must notice every one of them. It is a regression test and not a proof. The algebra of Section [V.3](#f-secalg), the proposition of Section V.6.2, the reduction of Section [V.6.3](#f-secred) and the numbers of Table V.2 were obtained a second time with independent code.
+The programs, their outputs and the history of every claim are public. One program, `whole.py`, checks the links of the chain by their numbers, then replaces each value it reads by wrong ones and must notice every one of them. It is a regression test and not a proof. The algebra of Section [V.3](#f-secalg), the proposition of Section V.6.3, the reduction of Section [V.6.4](#f-secred) and the numbers of Table V.2 were obtained a second time with independent code.
 
 ## V.A The algebra, explicitly {#f-appalg}
 
@@ -1678,17 +1712,15 @@ A first version should say what it can carry, and leave the door open where it e
 
 **What would close it:** a sentence made only of the sixteen assumptions that gives three copies with the same charges, lets all three mix, and forbids a fourth.
 
-### 3. Are the two halves one theory?
+### 3. What would test the looks?
 
-**What we know.** The looks give matter, its forces and the places. The free yardstick gives the beginning, the dark matter and the three numbers that we foretell. Both use the same sentence: nobody outside says how what is here belongs to what is there. But if one took the looks away, none of the three numbers would change.
+**What we know.** The three numbers that we foretell follow from the law and the known matter alone. Someone who put both in by hand would get the same. And what the looks forbid, a second weak force, mirror matter, a thirteenth carrier, others do not expect either.
 
-**What has been tried:** nothing yet. But there is a thought. The sixth look gives places as pairs of facts. They know directions and light, but no sizes, and the tenth change gives them their size. So far we take one and the same tenth change for the whole world. By our own sentence each place should have its own, and something has to compare them. That could be the yardstick from which the second half starts.
-
-**What would close it.** What compares the pairs from place to place has to bring the step, the turning and the twist by itself. Whatever else it brings has to vanish. And then the same three squares have to be left, and no fourth. If one of these fails, GRUT consists of two theories that fit together, and the next version has to say so.
+**What would close it.** A number that follows from the looks and that nobody gets without them. The best place to look is where the twelve and the ten meet.
 
 ### 4. Why does one state stay exactly the same?
 
-This is assumption 6, and the forces hang on it. Two of thirty equally simple sentences give our world. **What would close it:** to show that the two lines at the beginning already contain it.
+This is assumption 6, and the forces hang on it. Two of thirty equally simple sentences give our world. **What has been tried, and failed:** whether the second line already contains it, since one times itself is one again. But there the three ones carry different charges. If all had to stay, there would be no electricity. **What would close it:** to show that the two lines at the beginning already contain it.
 
 ### 5. The 35 numbers
 
@@ -1712,8 +1744,8 @@ The laws give the chances. Nothing in them says what will happen in a single cas
 
 These need no new idea, only work:
 
-- **The Higgs relation and the top quark.** Our grid has the swing, the Higgs relation and the carriers of the weak force. The top quark is in it only as a loss, and the time between the shaking and the heat is not in it. With both, the range for the neutrinos could become narrower
-- **Whether the clumps of dark matter last.** Near the middle of a galaxy, stars pull them apart. If one knew how many are left, one could look for them
+- **The Higgs relation and the top quark.** On our grid the top quark is only a loss, and the time between the shaking and the heat is missing. With both, the range for the neutrinos could become narrower
+- **Whether the clumps of dark matter last.** Stars pull them apart. How many are left?
 - **The weight of the dark thing.** Two calculations of our own differ by a fifth
 
 ## What will decide
@@ -1761,9 +1793,9 @@ A theory that is changed each time it meets a new number can never be wrong, and
 2. Something joined with something never gives nothing.
 3. It acts on itself: after = change × before.
 4. It tells itself from its opposite, everywhere in the same way.
-5. What keeps the sign acts. *(That the sum of the signs counts when things meet, follows from 7 and 16. Whirls change that sum. What is kept without any exception is the difference between quark-like and electron-like things.)*
-6. Something stays exactly the same, also when it is compared with itself, under as many carriers as possible.
-7. Nothing comes from outside: no other parts, no yardstick, nobody who says what "now" is, and nobody who says how what is here belongs to what is there. That holds for the inner numbers, for the facts, and for the yardstick. For the yardstick it is said of the law before quantum theory corrects it.
+5. What keeps the sign acts. At the sixth look it must keep the tenth change as well. This is a demand of its own, for fifteen changes keep the sign, and with all fifteen there is no gravity. *(That the sum of the signs counts when things meet, follows from 7 and 16. Whirls change that sum. What is kept without any exception is the difference between quark-like and electron-like things.)*
+6. Something stays exactly the same, also when it is compared with itself, under as many of the inner carriers as possible.
+7. Nothing comes from outside: no other parts, no yardstick, nobody who says what "now" is, and nobody who says how what is here belongs to what is there. And how large a place is, is not a fact: the law is the same for every size. This last one is a demand of its own and does not follow from the others. What compares has a law of its own. For the yardstick this is said of the law before quantum theory corrects it.
 
 **From known physics**
 
@@ -1775,10 +1807,12 @@ A theory that is changed each time it meets a new number can never be wrong, and
 10. At the beginning there was only room, and the turning, seen in the mirror, was far from rest. Everything else was in its lowest state.
 11. The first eight parts stay apart from what comes after.
 12. The two copies at the fifth look are spin.
-13. The sixth look means places: there are readings that can all be made together. The tenth change gives the places their size.
+13. The sixth look means places: there are readings that can all be made together. The tenth change gives the places their size. Each place has its own, and it may differ in size only.
 14. At a place there is only what is made of its two facts.
 15. The order in which a fact is multiplied by itself does not matter.
-16. The law has the simplest form: only products of what is there, and no form of motion with a negative direction. The twist comes in only through the circles and through comparing yardsticks, and for that it has a law of its own.
+16. The law has the simplest form. For what compares, it has every product of two left-overs that prefers no direction and needs no size. There is no form of motion with a negative direction. The sizes are compared by the lengthwise twist alone, and electricity and size do not mix.
+
+Some of these say more than one thing (5, 7, 13, 16), so the number sixteen does not tell how much is assumed.
 
 The balance between matter and room is not in this list. It leads to the same law of gravity by another way. And we take it that at each moment all of our closed space is there.
 
@@ -1798,6 +1832,8 @@ The balance between matter and room is not in this list. It leads to the same la
 | How large the whole is | 1 |
 | **Together** | **35** |
 
+Two more numbers would be possible and are set to zero by assumption 16: how strongly electricity and size mix, and how much of the sideways twist compares the sizes.
+
 The usual theory needs 35, and 34 if one takes the strength of gravity as the unit there too, as we do. So GRUT needs one more. In return it says how strong the long ripples are, how many kinds of neutrinos one seems to count, how hot the world became, and what dark matter is. The usual theory often leaves out the size of the whole, by taking space to be flat and endless.
 
 ## What we got wrong on the way
@@ -1814,6 +1850,7 @@ We keep our mistakes visible, because they show how much a claim has been tested
 - That electron, muon and tau follow a rule of ours. It fits astonishingly well, but our law does not give it.
 - That the size of the Higgs relation contradicts our rule. It had been in the law all along, and we had overlooked it.
 - That GRUT needs fewer numbers than the usual theory.
+- That the law holds no size because each place may have its own. One has to say that the size is no fact.
 - That relations can only be counted upwards. They can become fewer. What always counts upwards is weight.
 - That our laws give no phase of fast growth. We had forgotten a piece of the law of gravity.
 - That gravity needs exactly three families. It came from counting gravity differently from the other forces.
@@ -1850,7 +1887,7 @@ We keep our mistakes visible, because they show how much a claim has been tested
 
 ## How to check it yourself
 
-Every number that we have calculated comes from a short program that anyone can run. One of them, `whole.py`, checks 33 links by 184 values in about a minute. Then it checks itself: it replaces every one of these values by wrong ones and makes sure that it notices. It also says what is known to fail. The programs are open, together with the pages that tell how each result was found. For the three tests of Part IV, and for most of the later steps, what would count as failing was written down and published first.
+Every number that we have calculated comes from a short program that anyone can run. One of them, `whole.py`, checks 34 links by 197 values in about a minute. Then it checks itself: it replaces every one of these values by wrong ones and makes sure that it notices. It also says what is known to fail. The programs are open, together with the pages that tell how each result was found. For the three tests of Part IV, and for most of the later steps, what would count as failing was written down and published first.
 
 | Chapters | Page | Program |
 |-----|--------|---------|
@@ -1860,6 +1897,7 @@ Every number that we have calculated comes from a short program that anyone can 
 | The sixth look | [Places][p6], [Mirror][p7] | `places.py`, `mirror.py` |
 | The laws | [Motion][p8], [Light][p9], [Gravity][p10], [Joined][p11] | `motion_law.py`, `carriers.py`, `gravity_law.py`, `join.py` |
 | **All of it in one run** | [The theory][p17] | `whole.py` |
+| **One comparison for places, size and the Higgs relation** | [What joins the two halves][p42] | `one_theory.py`, `one_theory_check.py`, `one_theory_products.py` |
 | **The beginning, dark matter, and gravity without a constant** | [The beginning and dark matter together][p33] | `yardstick_law.py`, `yardstick_burst.py`, `chain.py` |
 | **The two squares, and whether the Higgs relation survives** | [Does the Higgs relation survive the beginning?][p34] | `shake_law.py`, `shake.py`, `shake_numbers.py` |
 | **The loose ends** of this version: carriers on the grid, the count of sentences, the clumps, the length of the burst | [The loose ends][p38] | `shake_gauge.py`, `sentences.py`, `burst_length.py` |
@@ -1885,7 +1923,7 @@ Every number that we have calculated comes from a short program that anyone can 
 
 This book and its programs have the DOI [10.5281/zenodo.25857351](https://doi.org/10.5281/zenodo.25857351). The newest version, and everything that was published under the name GRUT before, is at [10.5281/zenodo.19803663](https://doi.org/10.5281/zenodo.19803663). Earlier forms of GRUT rest on other foundations. This book does not use them, and what was found about them there still holds.
 
-**How it was made.** The research is directed by the author. AI systems did the calculations, the programs, the drafts and the mutual review under this direction, and the exchange is public. The reviewer named in Part IV refuted and corrected many steps on the way, but has not read this version as a whole. No one from outside has peer-reviewed this work. The book may be used by anyone who names it (CC BY 4.0).
+**How it was made.** The research is directed by the author. AI systems did the calculations, the programs, the drafts and the mutual review under this direction, and the exchange is public. The reviewer named in Part IV refuted and corrected many steps on the way, but has not read this version as a whole. The researcher read all of it as the main reviewer. The two squares and most of Part V are the work of the researcher, so that review is not independent. Another AI system reviewed earlier states of it, and its points were weighed and mostly taken up. No one from outside has peer-reviewed this work. The book may be used by anyone who names it (CC BY 4.0).
 
 ### Words
 
@@ -1961,11 +1999,14 @@ Numbers in square brackets in Part V mean this list. In the other parts the word
 40. Reece, M.: *Photon Masses in the Landscape and the Swampland.* [arXiv:1808.09966](https://arxiv.org/abs/1808.09966) (2018)
 41. Banks, T.; Seiberg, N.: *Symmetries and Strings in Field Theory and Gravity.* [arXiv:1011.5120](https://arxiv.org/abs/1011.5120) (2010)
 42. Calabrese, E. et al.: *The Atacama Cosmology Telescope: DR6 Constraints on Extended Cosmological Models.* [arXiv:2503.14454](https://arxiv.org/abs/2503.14454) (2025)
-43. Naidu, Rohan P. et al.: *A Cosmic Miracle: A Remarkably Luminous Galaxy at $z_{\mathrm{spec}}=14.44$ Confirmed with JWST.* [arXiv:2505.11263](https://arxiv.org/abs/2505.11263) (2025)
-44. DESI Collaboration et al.: *DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints.* [arXiv:2503.14738](https://arxiv.org/abs/2503.14738) (2025)
-45. ATLAS Collaboration: *Observation of light-by-light scattering in ultraperipheral Pb+Pb collisions with the ATLAS detector.* [arXiv:1904.03536](https://arxiv.org/abs/1904.03536) (2019)
-46. CMS; ATLAS Collaborations: *Combination of the W boson polarization measurements in top quark decays using ATLAS and CMS data at $\sqrt{s} =$ 8 TeV.* [arXiv:2005.03799](https://arxiv.org/abs/2005.03799) (2020)
-47. Lambert, S. B.; Poncin-Lafitte, C. Le: *Determination of the relativistic parameter gamma using very long baseline interferometry.* [arXiv:0903.1615](https://arxiv.org/abs/0903.1615) (2009)
+43. Wise, D. K.: *MacDowell-Mansouri gravity and Cartan geometry.* [arXiv:gr-qc/0611154](https://arxiv.org/abs/gr-qc/0611154) (2006)
+44. Chamseddine, A. H.; Connes, A.: *The Spectral Action Principle.* [arXiv:hep-th/9606001](https://arxiv.org/abs/hep-th/9606001) (1996)
+45. Ghilencea, D. M.: *Standard Model in Weyl conformal geometry.* [arXiv:2104.15118](https://arxiv.org/abs/2104.15118) (2021)
+46. Naidu, Rohan P. et al.: *A Cosmic Miracle: A Remarkably Luminous Galaxy at $z_{\mathrm{spec}}=14.44$ Confirmed with JWST.* [arXiv:2505.11263](https://arxiv.org/abs/2505.11263) (2025)
+47. DESI Collaboration et al.: *DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints.* [arXiv:2503.14738](https://arxiv.org/abs/2503.14738) (2025)
+48. ATLAS Collaboration: *Observation of light-by-light scattering in ultraperipheral Pb+Pb collisions with the ATLAS detector.* [arXiv:1904.03536](https://arxiv.org/abs/1904.03536) (2019)
+49. CMS; ATLAS Collaborations: *Combination of the W boson polarization measurements in top quark decays using ATLAS and CMS data at $\sqrt{s} =$ 8 TeV.* [arXiv:2005.03799](https://arxiv.org/abs/2005.03799) (2020)
+50. Lambert, S. B.; Poncin-Lafitte, C. Le: *Determination of the relativistic parameter gamma using very long baseline interferometry.* [arXiv:0903.1615](https://arxiv.org/abs/0903.1615) (2009)
 
 [s1]: https://arxiv.org/abs/2603.13226
 [s4]: https://arxiv.org/abs/1508.07161
@@ -1990,48 +2031,49 @@ Numbers in square brackets in Part V mean this list. In the other parts the word
 [s28]: https://arxiv.org/abs/2206.05926
 [s29]: https://arxiv.org/abs/2503.00636
 [s30]: https://arxiv.org/abs/2108.05897
-[p34]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/SHAKE.md
-[p33]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/YARDSTICK.md
-[p32]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/ROOM.md
-[p31]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/BURST.md
-[p30]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/BENDING.md
-[p29]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/RECORDS.md
-[p28]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/ENDLESS.md
-[p26]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/WEAVE.md
-[p27]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/ORDER.md
-[p25]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/STAR.md
-[p24]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/WHIRLS.md
-[p23]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/REMEMBER.md
-[p22]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/TWO_PAIRS.md
-[p21]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/PAIR.md
-[p20]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/CAPACITY.md
-[p19]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
+[p34]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/SHAKE.md
+[p33]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/YARDSTICK.md
+[p32]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/ROOM.md
+[p31]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/BURST.md
+[p30]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/BENDING.md
+[p29]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/RECORDS.md
+[p28]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/ENDLESS.md
+[p26]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/WEAVE.md
+[p27]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/ORDER.md
+[p25]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/STAR.md
+[p24]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/WHIRLS.md
+[p23]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/REMEMBER.md
+[p22]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/TWO_PAIRS.md
+[p21]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/PAIR.md
+[p20]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/CAPACITY.md
+[p19]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
 [s16]: https://arxiv.org/abs/2112.04510
-[p18]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/REVIEW.md
-[p1]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/UNFOLD.md
-[p2]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/CHARGES.md
-[p3]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
-[p4]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/SPIN.md
-[p5]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/TIME.md
-[p6]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/PLACES.md
-[p7]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/MIRROR.md
-[p8]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/MOTION.md
-[p9]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/LIGHT.md
-[p10]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/GRAVITY.md
-[p11]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/JOINED.md
-[p12]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/BECOMING.md
-[p13]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/DARK.md
-[p14]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/MAP.md
-[p15]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/WORKING.md
-[p16]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/COMPLETE.md
-[p17]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/GRUT.md
+[p18]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/REVIEW.md
+[p1]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/UNFOLD.md
+[p2]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/CHARGES.md
+[p3]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
+[p4]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/SPIN.md
+[p5]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/TIME.md
+[p6]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/PLACES.md
+[p7]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/MIRROR.md
+[p8]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/MOTION.md
+[p9]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/LIGHT.md
+[p10]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/GRAVITY.md
+[p11]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/JOINED.md
+[p12]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/BECOMING.md
+[p13]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/DARK.md
+[p14]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/MAP.md
+[p15]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/WORKING.md
+[p16]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/COMPLETE.md
+[p17]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/GRUT.md
 [s33]: https://arxiv.org/abs/1908.01773
 [s34]: https://arxiv.org/abs/1809.06923
 [s35]: https://arxiv.org/abs/hep-th/0601001
-[p35]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/DIFFERENT.md
-[p36]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/NAMES.md
-[p37]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/CLUMPS.md
-[p38]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/FINISH.md
-[p39]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/LAYERS.md
-[p40]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/THREE.md
-[p41]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/COMMON.md
+[p35]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/DIFFERENT.md
+[p36]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/NAMES.md
+[p37]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/CLUMPS.md
+[p38]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/FINISH.md
+[p39]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/LAYERS.md
+[p40]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/THREE.md
+[p41]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/COMMON.md
+[p42]: https://github.com/ryangrvr/TestingGRUT/blob/40cda2d1b4fbaf4db1b31bc4c1595098f435404b/research/reality_framework/zero_and_one_20261230/AFTER_V1.md

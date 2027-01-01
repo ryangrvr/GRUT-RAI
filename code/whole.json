@@ -122,6 +122,26 @@
    ]
   },
   {
+   "link": "What keeps the tenth change: four steps and six turnings, one comparison; the size is free, and the twist alone is not in the law",
+   "origin": "follows, if what has to stay decides what acts",
+   "holds": true,
+   "read": [
+    10.0,
+    6.0,
+    4.0,
+    -1.0,
+    7e-16,
+    2e-15,
+    4e-16,
+    5.0,
+    0.0,
+    10.0,
+    1e-16,
+    10.0,
+    6.0
+   ]
+  },
+  {
    "link": "Found exactly once on every cut: the law of motion, and E^2 = p^2 + m^2",
    "origin": "follows",
    "holds": true,
@@ -424,8 +444,8 @@
   }
  ],
  "caught": [
-  732,
-  732
+  784,
+  784
  ],
  "reviewer": [
   true,

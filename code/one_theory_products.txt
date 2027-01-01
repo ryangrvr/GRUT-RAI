@@ -1,0 +1,15 @@
+size x size            : 3 plus, 0 minus. Healthy
+size x lopsided turning: a form of its own: True
+   with any amount of size x size beside it, of 66 tried, without a negative direction: 0 ; the best of them still has -8.3e-06
+   on paper: with p and s for its two kinds of numbers, W = (p+s)/3 and A = c s. Then m W^2 + W A has the determinant -c^2/36, whatever m is. It is never healthy
+
+all products of two left-overs with the fourth power of a length, and what becomes of them:
+   inner x inner, for each force                -> the law of light and of the other forces
+   turning x turning, 10                        -> 3 healthy: R^2, RX, X^2. The other 7 have a negative direction
+   turning x relation, 2                        -> R|H|^2 and X|H|^2
+   relation x relation, 1                       -> |H|^4
+   step of the relation x itself                -> |DH|^2
+   size x size                                  -> W^2, the dark waves
+   size x lopsided turning                      -> has a negative direction: out
+   inner x size, and inner x lopsided turning   -> inner x size is healthy, and assumption 16 sets it to zero. Inner x lopsided turning has a negative direction: out
+   twist x twist                                -> only the second power: needs a size, out
