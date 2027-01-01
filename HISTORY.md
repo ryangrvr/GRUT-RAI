@@ -15,7 +15,7 @@
 | [main](https://github.com/ryangrvr/GRUT-RAI/tree/main) | 13 August 2026 | The older line next to the beginning of the rebuild |
 | [v2](https://github.com/ryangrvr/GRUT-RAI/tree/v2) | 17 June 2026 | The platform of GRUT 2 |
 | [v1-retired](https://github.com/ryangrvr/GRUT-RAI/tree/v1-retired) | 7 May 2026 | The first form. *It is not the Version 1 of today* |
-| The ten branches that begin with `codex/` | 30 November and 1 December 2026 | Studies on capacity, boundaries and records in the earlier form. The pull requests 3 to 12 belong to them |
+| The ten branches that begin with `codex/` | 30 November and 1 December 2026 | Studies on capacity, boundaries and records in the earlier form. The pull requests 3 to 12 belong to them. They were closed without being merged when Version 1 was published, and can still be read |
 
 The [releases](https://github.com/ryangrvr/GRUT-RAI/releases) up to September 2026 belong to the earlier forms as well.
 
