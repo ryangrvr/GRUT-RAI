@@ -1,6 +1,6 @@
 # What GRUT foretells
 
-*Written down on 31 December 2026. The numbers in the first two tables are not to be changed. What was added on 1 January 2027, with Version 1, says so.* [How it was calculated](https://github.com/ryangrvr/TestingGRUT/blob/18e0aac3fb9e1ff0392826db80e436990a2ef44c/research/reality_framework/zero_and_one_20261230/SHAKE.md)
+*Written down on 31 December 2026. The numbers in the first two tables are not to be changed. What was added later the same day, with Version 1, says so.* [How it was calculated](https://github.com/ryangrvr/TestingGRUT/blob/18e0aac3fb9e1ff0392826db80e436990a2ef44c/research/reality_framework/zero_and_one_20261230/SHAKE.md)
 
 ## Three numbers that hang together
 
@@ -18,7 +18,7 @@
 
 **Today's measurements of the neutrinos lean away from ours,** *by 1.1 to 2 sigma.*
 
-*Added on 1 January 2027:*
+*Added later, with Version 1:*
 
 - **3.07 is where our calculation ends.** *[With the carriers of the weak force on the grid](https://github.com/ryangrvr/TestingGRUT/blob/389a34d9364c9d682a4311c509508d0a18e0761e/research/reality_framework/zero_and_one_20261230/FINISH.md#1-the-carriers-of-the-weak-force) the edge stays where it was, and the heat after the burst does no harm. The top quark is in it only as an estimate*
 - **The slant itself changes a little with the size of the spots,** *by −0.0007 to −0.0009 per step (the running). That follows from the same two numbers. [Measured](https://arxiv.org/abs/2503.14454) is +0.006 ± 0.005*
@@ -30,7 +30,7 @@
 - **Dark matter in a detector.** *It is the twist of space itself, about 2 · 10⁻⁹ eV (1.4 to 2.7), and acts on nothing but gravity*
 - **A second weak force,** however heavy
 - **A growth of empty space that changes.** *There is a hint of it: 2.5 sigma in our own test, [2.7 to 3.5](https://arxiv.org/abs/2607.27410) for the surveyors. **This is where GRUT is most in danger.** The usual theory, with a constant growth, is in the same danger*
-- **All neutrinos together lighter than 0.059 eV** *(added on 1 January 2027).* *With a constant growth [the sky says](https://arxiv.org/abs/2503.14744) less than 0.064, and less than 0.053 if one counts more carefully. It is already getting tight, for the usual theory too*
+- **All neutrinos together lighter than 0.059 eV** *(added later, with Version 1).* *With a constant growth [the sky says](https://arxiv.org/abs/2503.14744) less than 0.064, and less than 0.053 if one counts more carefully. It is already getting tight, for the usual theory too*
 - **A space bent like a saddle.** *The measurements lean that way: 1.9 sigma in our own test, [2.0 to 2.2](https://arxiv.org/abs/2607.27410) for the surveyors. That is in danger too*
 
 ## What follows, and is no prediction

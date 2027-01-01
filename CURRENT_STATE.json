@@ -2,12 +2,12 @@
  "record": "CURRENT_STATE",
  "schema_version": 1,
  "nature": "machine-readable source of truth for the project's CURRENT boundary. Hand-maintained; the current-boundary blocks in STATE.md and README.md are RENDERED from this file by provenance/emit_current_state.py and checked by provenance/test_current_state_sync.py. Historical banners in those files are not rewritten. This file asserts nothing beyond the records it cites.",
- "as_of_date": "2027-01-01",
+ "as_of_date": "2026-12-31",
  "canonical_repository": "ryangrvr/grut-rai",
  "active_research_branch": "master-w25bu9",
  "head_commit_at_sync": {
-  "commit": "967ffc2",
-  "subject": "GRUT, Version 1: one book, all loose ends closed",
+  "commit": "6ce7f40",
+  "subject": "GRUT, Version 1: the four points of the last reading corrected",
   "note": "The last commit whose state this file records. The commit that adds or updates this file is its descendant; `git log -1 -- CURRENT_STATE.json` gives that commit."
  },
  "current_theory": {
@@ -16,8 +16,8 @@
   "folder": "GRUT_V1/README.md",
   "record": "GRUT_1_0_ADOPTION_01.md",
   "source_repository": "ryangrvr/TestingGRUT",
-  "source_commit": "143c6a64e1060584e1612ad43a2cc6b219baa158",
-  "authority": "owner direction 2026-12-31 (adoption) and 2027-01-01 UTC ('create from what you have the v1 book')",
+  "source_commit": "325e1facb1a6ee81faa15561ef16f3459672336c",
+  "authority": "owner direction 2026-12-31 (adoption, and later the same day 'create from what you have the v1 book')",
   "standing": "working theory on known laws, not a theory of everything; zero confirmed novel predictions",
   "check": "33 of 33 links hold, 732 of 732 wrong values caught, in a fresh environment (GRUT_V1/code/whole.py)",
   "relation_to_earlier_records": "a new form; does not rest on provenance/claims.json, and no earlier verdict is overturned",
@@ -67,7 +67,7 @@
   "snapshot_source_commit": "c7f6220",
   "snapshot_date": "2026-09-30",
   "not_yet_on_public_face": [
-   "GRUT, Version 1 (GRUT_V1/, published in this repository on 2027-01-01; the Zenodo deposit is prepared and is uploaded by the owner)"
+   "GRUT, Version 1 (GRUT_V1/, published in this repository on 2026-12-31; the Zenodo deposit is prepared and is uploaded by the owner)"
   ],
   "cadence_rule": "the repo record stays canonical and current; Zenodo versions are batched and published by the owner when ready (STATE.md, 2026-09-27 boundary)",
   "pending_release": "NONE. The 2026-09-30 working-theory release is DEPOSITED: DOI 10.5281/zenodo.23069654 (owner-reported, 2026-09-30). Deeper campaign records are reached through the cited repository snapshot.",

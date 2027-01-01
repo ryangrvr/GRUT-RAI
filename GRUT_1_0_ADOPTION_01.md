@@ -6,7 +6,7 @@
 
 *In the owner's own words, on 31 December 2026:* **"once you've figured it out here then update the main grut rai repo".** *"Here" is [TestingGRUT](https://github.com/ryangrvr/TestingGRUT), where GRUT 1.0 was built, checked by a second hand, and frozen.*
 
-*1 January 2027: on the owner's word "we are publishing tonight" it was first brought up to a draft 1.0.1. Then the owner said:* **"if something is incomplete then it isnt v1 so go ahead and close any loose ends and create from what you have the v1 book".** *So the loose ends were closed, paper and textbook became [one book](GRUT_V1/BOOK.pdf), and this is **Version 1**. The folder is now called [GRUT_V1](GRUT_V1). No number that GRUT foretells has changed. What follows here was written for 1.0 and holds for Version 1 too, except that the folder, the source commit and the number of links are new: see section 5.*
+*Later the same day: on the owner's word "we are publishing tonight" it was first brought up to a draft 1.0.1. Then the owner said:* **"if something is incomplete then it isnt v1 so go ahead and close any loose ends and create from what you have the v1 book".** *So the loose ends were closed, paper and textbook became [one book](GRUT_V1/BOOK.pdf), and this is **Version 1**. The folder is now called [GRUT_V1](GRUT_V1). No number that GRUT foretells has changed. What follows here was written for 1.0 and holds for Version 1 too, except that the folder, the source commit and the number of links are new: see section 5.*
 
 ## 2. What was done
 
@@ -34,7 +34,9 @@
 - **Zero confirmed novel predictions.** *One of its three numbers, the kinds of neutrinos, leans away from today's measurements by 1.1 to 2 sigma*
 - *It is not on Zenodo. Whether and when it goes there, the owner decides*
 
-## 5. Version 1, 1 January 2027
+## 5. Version 1, 31 December 2026
+
+*The dates on this page are the owner's. The commits carry UTC, where it was already 1 January 2027.*
 
 | | |
 |---|---|

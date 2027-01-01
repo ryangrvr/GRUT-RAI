@@ -2,7 +2,7 @@
 title: "GRUT: How Everything Came to Be"
 subtitle: The Grand Responsive Universe Theory, Version 1
 author: D. Ryan Grover
-date: 1 January 2027
+date: 31 December 2026
 lang: en-US
 toc-depth: 2
 ---
@@ -1480,7 +1480,7 @@ The fits are equally good. The best-fit tilt with DESI lies on the value that th
 | $r(n_s)$      | Table V.2, $\pm0.0003$ | free           | $<0.034$ (95%) [[12]](#sources)                                    |
 | $\alpha_s$ | $-0.0007$ to $-0.0009$ | free | $0.0062\pm0.0052$ [[39]](#sources) |
 
-: Table V.4. The linked numbers. Two parameters, $e$ and $k$, are chosen. The first three rows were frozen on 31 December 2026; $\alpha_s$ was calculated on 1 January 2027.
+: Table V.4. The linked numbers. Two parameters, $e$ and $k$, are chosen. The first three rows were frozen on 31 December 2026; $\alpha_s$ was calculated later the same day.
 
 GRUT Version 1 is refuted if $N_{\mathrm{eff}}$ or $n_s$ is found more than $3\sigma$ outside its range, or if $n_s$ and $r$ do not lie on the line of Fig. V.1. The enhanced Simons Observatory aims at $\sigma(N_{\mathrm{eff}})=0.045$ [[22]](#sources). That can refute the range, but telling $3.08$ from $3.044$ would need about $0.01$. LiteBIRD can test $r$ [[23]](#sources). The theory is also refuted by any of the following:
 
@@ -1974,47 +1974,47 @@ Numbers in square brackets in Part V mean this list. In the other parts the word
 [s28]: https://arxiv.org/abs/2206.05926
 [s29]: https://arxiv.org/abs/2503.00636
 [s30]: https://arxiv.org/abs/2108.05897
-[p34]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/SHAKE.md
-[p33]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/YARDSTICK.md
-[p32]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/ROOM.md
-[p31]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/BURST.md
-[p30]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/BENDING.md
-[p29]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/RECORDS.md
-[p28]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/ENDLESS.md
-[p26]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/WEAVE.md
-[p27]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/ORDER.md
-[p25]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/STAR.md
-[p24]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/WHIRLS.md
-[p23]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/REMEMBER.md
-[p22]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/TWO_PAIRS.md
-[p21]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/PAIR.md
-[p20]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/CAPACITY.md
-[p19]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
+[p34]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/SHAKE.md
+[p33]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/YARDSTICK.md
+[p32]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/ROOM.md
+[p31]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/BURST.md
+[p30]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/BENDING.md
+[p29]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/RECORDS.md
+[p28]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/ENDLESS.md
+[p26]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/WEAVE.md
+[p27]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/ORDER.md
+[p25]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/STAR.md
+[p24]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/WHIRLS.md
+[p23]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/REMEMBER.md
+[p22]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/TWO_PAIRS.md
+[p21]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/PAIR.md
+[p20]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/CAPACITY.md
+[p19]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/NEUTRINOS.md
 [s16]: https://arxiv.org/abs/2112.04510
-[p18]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/REVIEW.md
-[p1]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/UNFOLD.md
-[p2]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/CHARGES.md
-[p3]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
-[p4]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/SPIN.md
-[p5]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/TIME.md
-[p6]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/PLACES.md
-[p7]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/MIRROR.md
-[p8]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/MOTION.md
-[p9]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/LIGHT.md
-[p10]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/GRAVITY.md
-[p11]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/JOINED.md
-[p12]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/BECOMING.md
-[p13]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/DARK.md
-[p14]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/MAP.md
-[p15]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/WORKING.md
-[p16]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/COMPLETE.md
-[p17]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/GRUT.md
+[p18]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/REVIEW.md
+[p1]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/UNFOLD.md
+[p2]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/CHARGES.md
+[p3]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/SECOND_HALF.md
+[p4]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/SPIN.md
+[p5]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/TIME.md
+[p6]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/PLACES.md
+[p7]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/MIRROR.md
+[p8]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/MOTION.md
+[p9]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/LIGHT.md
+[p10]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/GRAVITY.md
+[p11]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/JOINED.md
+[p12]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/BECOMING.md
+[p13]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/DARK.md
+[p14]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/MAP.md
+[p15]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/WORKING.md
+[p16]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/COMPLETE.md
+[p17]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/GRUT.md
 [s33]: https://arxiv.org/abs/1908.01773
 [s34]: https://arxiv.org/abs/1809.06923
-[p35]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/DIFFERENT.md
-[p36]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/NAMES.md
-[p37]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/CLUMPS.md
-[p38]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/FINISH.md
-[p39]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/LAYERS.md
-[p40]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/THREE.md
-[p41]: https://github.com/ryangrvr/TestingGRUT/blob/1ab85637cc3010fcca7fe34bf1792c2e0475d74c/research/reality_framework/zero_and_one_20261230/COMMON.md
+[p35]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/DIFFERENT.md
+[p36]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/NAMES.md
+[p37]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/CLUMPS.md
+[p38]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/FINISH.md
+[p39]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/LAYERS.md
+[p40]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/THREE.md
+[p41]: https://github.com/ryangrvr/TestingGRUT/blob/862989c89e6b43e5e743f19b16aeb4ffd8ed5125/research/reality_framework/zero_and_one_20261230/COMMON.md

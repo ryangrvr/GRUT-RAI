@@ -1,8 +1,8 @@
 # GRUT, Version 1
 
-**Grand Responsive Universe Theory.** *One law, one beginning, a list of what it cannot say, and three numbers by which it can fail.* 1 January 2027.
+**Grand Responsive Universe Theory.** *One law, one beginning, a list of what it cannot say, and three numbers by which it can fail.* 31 December 2026.
 
-*The numbers that GRUT foretells were written down on 31 December 2026 and have not been changed. Two drafts, called 1.0 and 1.0.1, came before this version.*
+*The numbers that GRUT foretells were written down earlier the same day and have not been changed. Two drafts, called 1.0 and 1.0.1, came before this version.*
 
 *(Not to be confused with the older `GRUT-v1.0` archive in [release](../release). That is an earlier form of the theory.)*
 
