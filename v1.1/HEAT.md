@@ -62,11 +62,11 @@ Programs: [shake_all.c](../code/shake_all.c), [heat_scan.py](../code/heat_scan.p
 | and electricity | 1.40 | 1.60 |
 | and a loss of 0.02 per beat into top quarks *(Version 1)* | 1.55 | 1.70 |
 | and a loss of 0.05 *(more than is known)* | 1.70 | above 1.8 |
-| **and the loss as it really is at each moment** *(added afterwards)* | **1.45** | **1.60** |
+| **and the loss as it really is at each moment** *(added afterwards)* | **1.45** | **1.65** |
 | *the same on the finer, larger grid, two seeds* | *1.50* | *1.60* |
 | *the same for 150 beats* | *1.40* | *not below 1.5* |
 
-**Verdict:** the edge with everything lies between 1.4 and 1.7. *That is the published line for "Version 1 stands".* With it the lower end for the neutrinos is **3.083 to 3.096** at the measured weight of the top quark. The book says 3.083 to 3.089. **The published forecast, 3.07 to 3.13, is not touched.**
+**Verdict:** the edge with everything lies between 1.4 and 1.7. *That is the published line for "Version 1 stands".* With it the lower end for the neutrinos is **3.080 to 3.096** at the measured weight of the top quark. The book says 3.083 to 3.089. **The published forecast, 3.07 to 3.13, is not touched.**
 
 - **Electricity changes little.** It moves the edge up by at most 0.05
 - **The loss into top quarks was too large in Version 1.** *The book takes 0.02 per beat. The known rate, along the swing, is 0.010 in the first beats and then falls to 0.003.* With so little the edge lies lower
