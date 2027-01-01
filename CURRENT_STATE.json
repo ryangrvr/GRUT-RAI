@@ -22,7 +22,8 @@
   "check": "33 of 33 links hold, 732 of 732 wrong values caught, in a fresh environment (GRUT_V1/code/whole.py)",
   "relation_to_earlier_records": "a new form; does not rest on provenance/claims.json, and no earlier verdict is overturned",
   "change_since_1.0": "three assumptions said in full, newer measurements, loose ends closed, one book instead of paper and textbook; no number that the theory foretells changed",
-  "book": "GRUT_V1/BOOK.pdf"
+  "book": "GRUT_V1/BOOK.pdf",
+  "doi": "10.5281/zenodo.25857351"
  },
  "branch_roles": {
   "GRUT_RAI_V1": {
@@ -71,7 +72,7 @@
   "snapshot_source_commit": "c7f6220",
   "snapshot_date": "2026-09-30",
   "not_yet_on_public_face": [
-   "GRUT, Version 1 (GRUT_V1/, published in this repository on 2026-12-31; the Zenodo deposit is prepared and is uploaded by the owner)"
+   "nothing: GRUT, Version 1 is published (DOI 10.5281/zenodo.25857351, 2026-12-31, by the owner)"
   ],
   "cadence_rule": "the repo record stays canonical and current; Zenodo versions are batched and published by the owner when ready (STATE.md, 2026-09-27 boundary)",
   "pending_release": "NONE. The 2026-09-30 working-theory release is DEPOSITED: DOI 10.5281/zenodo.23069654 (owner-reported, 2026-09-30). Deeper campaign records are reached through the cited repository snapshot.",

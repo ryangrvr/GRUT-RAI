@@ -32,7 +32,7 @@
 - **A working theory on known laws,** with three numbers by which it can fail
 - **Not a theory of everything.** *It does not say why there are three families, why matter was left over, or its 35 numbers. With its parts alone no matter would be left over, so a piece is missing*
 - **Zero confirmed novel predictions.** *One of its three numbers, the kinds of neutrinos, leans away from today's measurements by 1.1 to 2 sigma*
-- *It is not on Zenodo. Whether and when it goes there, the owner decides*
+- *~~It is not on Zenodo. Whether and when it goes there, the owner decides~~* The owner published Version 1 on 31 December 2026: [10.5281/zenodo.25857351](https://doi.org/10.5281/zenodo.25857351)
 
 ## 5. Version 1, 31 December 2026
 
