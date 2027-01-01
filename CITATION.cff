@@ -1,40 +1,45 @@
 cff-version: 1.2.0
-message: "If you use this software or its records, please cite the GRUT public-record paper (preferred citation) and the GRUT-RAI archive. Cite frozen artifacts for numerical provenance."
-title: "GRUT-RAI: research and provenance infrastructure for the GRUT program"
+message: "If you use this work, please cite the book (preferred citation)."
+title: "GRUT-RAI: GRUT, Version 1. The theory, its programs and its check"
 type: software
 authors:
   - family-names: Grover
     given-names: D. Ryan
+version: "1"
+date-released: 2026-12-31
 repository-code: "https://github.com/ryangrvr/GRUT-RAI"
-license: CC-BY-4.0
-date-released: 2026-09-26
-doi: 10.5281/zenodo.18993689
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.18993689
-    description: "GRUT-RAI concept DOI: all software versions"
+license: MIT
 keywords:
-  - open quantum systems
-  - influence functional
-  - memory kernel
-  - emergent continuum
-  - spectral geometry
-  - emergent gravity
+  - GRUT
+  - Grand Responsive Universe Theory
+  - Cayley-Dickson algebras
+  - octonions
+  - Standard Model
+  - Einstein-Cartan gravity
+  - torsion
+  - Weyl invariance
+  - inflation
+  - dark matter
+  - effective number of neutrinos
+  - tensor-to-scalar ratio
 abstract: >-
-  Computational and provenance infrastructure of the GRUT research program:
-  frozen pre-registration charters, executable instruments, sha-hashed result
-  artifacts, verdicts, and formalizations. It is released with the program's
-  public record on 26 September 2026 (source boundary master-w25bu9 @
-  6abbf316). This is an in-house record: no external peer review, no experimental
-  validation, and no confirmed novel quantitative prediction is claimed.
+  GRUT starts from one idea: there is a single thing, and it is related to
+  nothing but itself. With sixteen named assumptions this leads to one Standard
+  Model family with exactly twelve gauge generators, to spin, space-time and
+  gravity without dimensionful constants, and to a beginning in which torsion
+  drives inflation and can supply the dark matter. Three linked numbers can
+  refute it. It is a working theory on known laws and not a complete theory of
+  everything. Nothing specific to it has been confirmed by measurement, and it
+  has had no external peer review.
 preferred-citation:
-  type: article
-  title: "GRUT — Grand Responsive Universe Theory: Consolidated Theory, Formal Architecture, Results, Limits, and Completion Program"
+  type: book
+  title: "GRUT: How Everything Came to Be. The Grand Responsive Universe Theory, Version 1"
   authors:
     - family-names: Grover
       given-names: D. Ryan
   year: 2026
+  month: 12
   publisher:
     name: Zenodo
-  doi: 10.5281/zenodo.22983638
-  notes: "Consolidated Research Record 02 (public-record edition), 26 September 2026. All versions: 10.5281/zenodo.19803663."
+  doi: 10.5281/zenodo.19803663
+  notes: "The DOI stands for all versions and leads to the newest one."

@@ -1,40 +1,37 @@
 {
-  "title": "GRUT-RAI: research and provenance infrastructure for the GRUT program — public-record release (26 September 2026)",
+  "title": "GRUT-RAI: GRUT, Version 1. The theory, its programs and its check",
   "upload_type": "software",
-  "description": "<p>Software and provenance archive of GRUT-RAI, the computational and audit infrastructure of the GRUT (Grand Responsive Universe Theory) research program. It is released at a consolidation point, together with the program's public record.</p><p>The companion paper is <em>GRUT — Grand Responsive Universe Theory: Consolidated Theory, Formal Architecture, Results, Limits, and Completion Program</em> by D. Ryan Grover, DOI <a href=\"https://doi.org/10.5281/zenodo.22983638\">10.5281/zenodo.22983638</a>. All versions of the theory record are under <a href=\"https://doi.org/10.5281/zenodo.19803663\">10.5281/zenodo.19803663</a>. The paper's Markdown source, LaTeX build, and PDF are included under uploads/.</p><p>This archive contains everything the paper cites:</p><ul><li>pre-registration charters, each committed before its run;</li><li>executable instruments (calc/): the campaign instruments are pure Python standard library, and some foundations instruments need numpy;</li><li>SHA-256-hashed result artifacts;</li><li>verdicts and formalizations;</li><li>the foundations record, archived from the adjudicator-track branch.</li></ul><p>Owner rulings are recorded as files in the repository and on GitHub Issue #2.</p><p><strong>Scope statement:</strong> this is an in-house research record.</p><ul><li>No external peer review is claimed.</li><li>No experimental validation is claimed.</li><li>No confirmed novel quantitative prediction is claimed.</li><li>It is not a completed theory of everything.</li></ul><p>Earlier releases in this lineage carried stronger claims that the current record has demoted. Where they conflict, the current record governs (paper, Section 29).</p>",
+  "description": "<p>The repository of GRUT, the Grand Responsive Universe Theory, in its Version 1: the book, the theory in short, what it foretells, and every program, with one command that checks 33 links of the theory and then itself.</p><p>The theory starts from one idea: there is a single thing, and it is related to nothing but itself. With sixteen named assumptions this leads to one Standard Model family with exactly twelve gauge generators, to spin, space-time and gravity without dimensionful constants, and to a beginning in which torsion drives inflation and can supply the dark matter. Three linked numbers can refute it.</p><p><strong>Said plainly:</strong></p><ul><li>It is a working theory on known laws and not a complete theory of everything.</li><li>Nothing specific to GRUT has been confirmed by measurement.</li><li>It does not say why there are three families, why matter was left over, or the values of its 35 numbers.</li><li>It has had no external peer review.</li></ul><p>The book is under <a href=\"https://doi.org/10.5281/zenodo.19803663\">10.5281/zenodo.19803663</a>. Earlier forms of GRUT are retired and stay in the older branches of the repository.</p>",
   "creators": [
     {
       "name": "Grover, D. Ryan"
     }
   ],
   "keywords": [
-    "open quantum systems",
-    "influence functional",
-    "memory kernel",
-    "emergent continuum",
-    "spectral geometry",
-    "emergent gravity",
-    "pre-registration",
-    "research provenance",
-    "GRUT"
+    "GRUT",
+    "Grand Responsive Universe Theory",
+    "Cayley-Dickson algebras",
+    "octonions",
+    "Standard Model",
+    "Einstein-Cartan gravity",
+    "torsion",
+    "Weyl invariance",
+    "inflation",
+    "dark matter",
+    "effective number of neutrinos",
+    "tensor-to-scalar ratio"
   ],
   "license": "cc-by-4.0",
   "language": "eng",
-  "version": "public-record release, 26 September 2026",
+  "version": "Version 1 (31 December 2026)",
   "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.22983638",
-      "relation": "isSupplementTo",
-      "resource_type": "publication-preprint",
-      "scheme": "doi"
-    },
     {
       "identifier": "10.5281/zenodo.19803663",
       "relation": "isSupplementTo",
-      "resource_type": "publication-preprint",
+      "resource_type": "publication-workingpaper",
       "scheme": "doi"
     }
   ],
-  "notes": "GRUT-RAI concept DOI (all software versions): 10.5281/zenodo.18993689. Source boundary: master-w25bu9 @ 6abbf3164655c513b72dfc72f4a64013b061c489. The foundations record is archived byte-exact from adjudicator-track @ 90218f5 in archive/adjudicator-track_90218f5/. License: the deposit is CC BY 4.0, copyright (c) 2026 D. Ryan Grover; the source code is also available under the MIT License (LICENSE file). AI agents were used as computational, drafting, and audit instruments under the author's direction.",
-  "publication_date": "2026-09-26"
+  "notes": "The programs are under the MIT License, the book and the other texts under CC BY 4.0. AI systems did the calculations, programming, drafting and mutual review under the direction of the author.",
+  "publication_date": "2026-12-31"
 }
