@@ -91,9 +91,9 @@ What a world can hold, at each time, with e = 100:
 
 ## 2. Why small steps fail
 
-*The world falls back or lasts on a very thin edge.* A world that lies above it by less than 5 to 47 millionths of itself lasts, but it is strongly curved today. **With small steps the first world that lasts always lies in that thin strip.** With one question more each time it would miss by some millions of questions. With large steps one jumps over the strip.
+*The world falls back or lasts on a very thin edge.* A world that lies above it by less than 4 to 47 millionths of itself lasts, but it is strongly curved today. **With small steps the first world that lasts always lies in that thin strip.** With one question more each time it would miss by some millions of questions. With large steps one jumps over the strip.
 
-*And the lucky and the unlucky choice end alike.* If each question more halves the chance, the world sits at the lower edge. If it doubles the chance, it sits at the upper one. **Both known rules for the beginning, that of Vilenkin and that of Hartle and Hawking, give with our law a world that is strongly curved today.** *That is known for hills like ours, too. It means that neither can be our beginning.*
+*And the lucky and the unlucky choice end alike.* If each question more halves the chance, the world sits at the lower edge. If it doubles the chance, it sits at the upper one. **Both known rules for the beginning, that of Vilenkin and that of Hartle and Hawking, give with our law a world that is strongly curved today.** *That the second one does not favor long bursts [is known.](https://arxiv.org/abs/0803.1663) So neither can be our beginning, if the world has to last and our law holds.*
 
 ## 3. The whole, times itself
 
