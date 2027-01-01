@@ -59,6 +59,12 @@ I had asked at the end of the bridge whether the number of looks is the height o
 
 ## The verdict
 
+**Corrected later the same day, after a third reviewer, AInstein, had calculated it again:**
+
+- *"In all 400,000 cases" was wrong.* **The doubling fails in 4 of them.** My program had rounded 99.999 to 100.00. Example: from 559 questions, with e = 83.308
+- *The calculation does not single out doubling.* **Three, four, five, six and seven times work as well,** from six in all 400 cases
+- *I had used a heat of 10¹⁵ GeV. Version 1 itself says about 4 × 10¹⁰.* With that, rule c may come over the line of 95. **So the verdicts on c and d below are open again.** They are decided anew in [the heat calculation](HEAT.md)
+
 | Way | Verdict |
 |---|---|
 | **1. The second reviewer's** | **The silence stands,** by their own gate. *The pages need only 48 to 212 questions. But the world has to last as well, and for that it takes 2.8 to 3.6 × 10¹¹* |
@@ -97,7 +103,7 @@ What a world can hold, at each time, with e = 100:
 
 ## 3. The whole, times itself
 
-From 6 questions it takes 36 steps to 4 × 10¹¹. **The 36 means nothing.** From every other beginning between 1 and 1000 it works as well, in all 400,000 cases. *It works because the worlds that last reach over a factor of about eight, and a step of two cannot jump over that.*
+From 6 questions it takes 36 steps to 4 × 10¹¹. **The 36 means nothing.** From other beginnings between 1 and 1000 it works as well, ~~in all 400,000 cases~~ *in 399,996 of 400,000*. *It works because the worlds that last reach over a factor of about eight, and a step of two cannot jump over that.*
 
 **Is there a reason for it?** *Found only afterwards, and so it does not count as a derivation.* The book says: "For each thing that it wants to tell apart, it needs one question that is surely unused." If a world wants to recognize not one thing but *all of itself*, it needs as many unused questions again as it has. That doubles them. **So the sentence would be: after the sixth look the world recognizes itself as a whole.**
 

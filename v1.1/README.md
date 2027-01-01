@@ -10,12 +10,12 @@
 |---|---|---|
 | 1 | [Does the algebra do work, or is it only a filing cabinet?](SWAP_TEST.md) | **Done.** The numbers foretold do not need it. One statement that can be measured comes from it alone: that space is closed |
 | 2 | [The bridge: from what the world can contain to how it runs](BRIDGE.md) | **Done.** Capacity gives a reason for the twelve carriers, and for the beginning high on the hill. Between 64 parts and 3 × 10¹¹ questions there is a gap |
-| 2b | [Crossing the gap](CROSSING.md) | **Done.** Only one of four rules crosses, and it needs a new assumption: the whole, times itself. *That would be Version 2.* From the first world that lasts, the law carries the count alone until today |
-| 3 | The grid: electricity as well, the top quark, and the way to an even warmth | Open. *What would count is written down before it runs* |
+| 2b | [Crossing the gap](CROSSING.md) | **Open again.** *I had used the wrong heat, and the third reviewer found it.* From the first world that lasts, the law carries the count alone until today |
+| 3 | [The heat: electricity on the grid, the top quark, and the way to an even warmth](HEAT.md) | **Running.** What would count is written down |
 | 4 | The dark waves: do the clumps last in a galaxy? Two calculations differ by a fifth | Open |
 | 5 | Does the free yardstick survive the corrections of quantum theory? | Open |
 | 6 | The measurements that lean against GRUT: dark energy, the weight of the neutrinos, the shape of space | Open. *To be done last, with the newest data* |
-| 7 | Small things: the source for Connes and Lott is missing; is zero stable for the sideways twist? | Open |
+| 7 | Small things: the source for Connes and Lott is missing; is zero stable for the sideways twist? e = 75 gives a slant of 0.9755 and not 0.975 | Open |
 
 **Left out on purpose:** why matter was left over, and why there are three families. *They need a new idea and not a better calculation. They stay listed as open.*
 
