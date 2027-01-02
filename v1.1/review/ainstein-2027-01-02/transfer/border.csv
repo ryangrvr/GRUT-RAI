@@ -1,0 +1,2 @@
+N,L,seed,mt,dt,order,label,initial_global,peak,peak_t,first,last,late_core,late_global,peak_global,end,hit_h,inward,above2,drive,heat,self,local,ratio,power_share,isolated_peak,isolated_last,isolated_end
+96,16,4,171.8,0.025,4,no_hit,1.9796426167326593,19.886694580495035,25.55,-1,-1,2.0198127948770095,2.0198127948770095,19.886694580495035,80.0,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
