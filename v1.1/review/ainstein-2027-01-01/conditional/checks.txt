@@ -1,0 +1,5 @@
+mode sup errors [np.float64(0.0007131946218361662), np.float64(0.000177371112392688), np.float64(4.428500893105536e-05)] ratios [4.02091757 4.00521794]
+L, largest Hessian eigenvalue across 8 16 -5.684661781361942
+L, largest Hessian eigenvalue across 8 24 -5.282389636177451
+L, largest Hessian eigenvalue across 8 32 -5.84894360435597
+matched common nodes 8.881784197001252e-16
