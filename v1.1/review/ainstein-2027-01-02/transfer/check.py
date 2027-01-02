@@ -1,73 +1,58 @@
-"""Stored-table checks for the January 2 transfer packet. Run without Python -O."""
-import csv, json
-from collections import Counter
-from pathlib import Path
-def read(name):
-    with open(name+'.csv') as fp:return list(csv.DictReader(fp))
-def counts(tab):return Counter(x['label'] for x in tab)
-def select(tab,**kw):return [x for x in tab if all(str(v)==x[k] for k,v in kw.items())]
-def one(tab,**kw):
-    x,=select(tab,**kw)
-    return x
-assert __debug__
-a=read('primary');b=read('fresh');sp=read('spatial')
-for sample in (select(a,kind='base',mode='full'),select(b,kind='fresh')):
-    assert counts(sample)=={'stop':7,'no_hit':1}
-    for x in select(sample,label='stop'):
-        assert .9<float(x['force_share'])<.96 and .2<float(x['ratio'])<.3
-for mode in ('linear','no_self'):
-    assert counts(select(a,mode=mode))=={'no_hit':8}
-assert counts(select(a,mode='no_loss'))=={'stop':8}
-assert counts(select(b,kind='light'))=={'stop':6,'no_hit':2}
-assert counts(select(sp,N=96))=={'stop':4,'no_hit':4}
-assert one(sp,N=128,seed=1)['label']=='no_hit'
-assert one(sp,N=128,seed=4)['label']=='stop'
-e=read('edge');assert len(e)==705 and counts(e)['recovered']==5
-assert counts(select(read('finer'),dr=.005))=={'no_hit':5}
-assert counts(read('candidates'))=={'stop':10}
-assert counts(select(read('transfer'),N=64))=={'no_hit':7}
-s=read('sweep');assert len(s)==1728 and counts(s)['recovered']==27
-print('Radial parameter screen',counts(s))
-c=read('cluster')
-assert counts(select(c,mt=171.6))=={'recovered':18}
-assert counts(select(c,mt=172.52))=={'stop':8}
-assert all(float(x['local_at_peak'])<0 for x in read('atpeak'))
-assert all(float(x['local'])<0 for x in read('signs'))
-d=read('branches')
-for mode in ('full','no_heat','lowpass'):
-    assert counts(select(d,mode=mode))=={'recovered':2}
-assert counts(select(d,mode='no_drive'))=={'stop':2}
-assert counts(select(d,mode='raw'))=={'no_hit':8}
-o=read('outward')
-assert counts(select(o,seed=6,order=4))=={'recovered':5}
-assert all(float(x['local'])>0 and float(x['ratio'])>1 and float(x['isolated_peak'])>=100 for x in select(o,seed=6,order=4))
-assert counts([x for x in o if int(x['seed'])>=81])=={'stop':8}
-f=read('spectral')
-assert len(f)==8
-assert all(x['label']=='recovered' for x in select(f,seed=6,cut=0))
-assert all(x['label']=='no_hit' for x in f if int(x['cut'])>0)
-u=one(o,N=128);v=one(f,N=64)
-print('Seed 6 FD128 and Fourier64',u['peak'],v['peak'])
-assert counts(read('second'))=={'recovered':2}
-assert {int(x['N']) for x in read('second')}=={96,128}
-j=read('isolate')
-assert len(j)==5 and len({(x['hit'],x['h']) for x in j})==1
-for lo,hi in [(1,0),(1,.5),(0,1),(1,.9),(1,1)]:
-    r=one(j,low=lo,high=hi)
-    assert abs(float(r['h'])-20.0408899)<1e-6
-    if lo==1 and hi>=.9:
-        assert r['status']=='complete' and float(r['end'])==80 and 0<=float(r['late_core'])<10
-    else:
-        assert r['status']=='stop' and float(r['peak'])>=100
-assert abs(float(one(j,low=1,high=1)['peak'])-float(one(f,N=48,cut=0)['peak']))<1e-8
-print('Second-order repeats and five matched restarts passed')
-for name in ['primary','fresh','spatial','outward','cluster','spectral','branches','second','border']:
-    for r in read(name):
-        if r['label']=='recovered':
-            assert float(r['initial_global'])<20<=float(r['peak']) and 0<=float(r['late_core'])<10 and float(r['end'])>=79.99
-        if r['label']=='stop':assert float(r['peak_global'])>=100
-tags={json.loads(x)['id'] for x in Path('patches.jsonl').read_text().splitlines()}
-assert len(tags)==22
-for name in ['enclosure','strong','envelope']:assert {x['id'] for x in read(name)}==tags
-assert min(float(x['margin']) for x in read('strong'))>0
-print('All stored-table checks passed.')
+import numpy as np
+from scipy.integrate import quad
+from scipy.special import expit
+def data(name,n):
+    a=np.genfromtxt(name+'.csv',names=True,delimiter=',',dtype=None,encoding='utf8')
+    assert len(a)==n
+    assert all(np.isfinite(a[k]).all() for k in a.dtype.names if a[k].dtype.kind in 'if')
+    return a
+a=data('source',24)
+assert np.all(a['spacelike_fraction']>0)
+assert np.max(abs(a['spacelike_energy'][:4]-a['spacelike_energy'][4:8]))<.002
+assert np.max(abs(a['spacelike_fraction'][8:16]-a['spacelike_fraction'][16:]))<.005
+b=data('kinetic',21)
+for group in np.split(b,3):
+    r=group[:6]
+    assert r['maxf'].max()<=1 and r['minf'].min()>=0
+    assert r['missed'].max()<1.e-6
+    assert (r['ratio']<1).all()
+    assert r['err_sector'].max()<1e-7 and r['err_top'].max()<1e-7
+    assert r['err_sector'][2]<.1*r['err_sector'][1]
+    assert abs(r['injected'][3]/r['injected'][2]-1)<1e-4
+    assert abs(r['injected'][2]/r['injected'][1]-1)<1e-5
+assert b[6]['maxf']>1
+m=data('moving',6)
+for s in ('E','P'):
+    assert m['kick_'+s].max()<1e-13
+    x=m['rel_'+s]
+    assert x[0]>x[1]>x[2] and max(x[2:5])<2e-9 and x[-1]>.03
+    assert abs(m['final_'+s][4]-m['final_'+s][2]*(1 if s=='E' else -1))<1e-12
+# direct thermal integrals T=1, m=0, 12 internal states
+A=.105*12/(2*np.pi**2)*quad(lambda x:x*expit(-x),0,np.inf,epsabs=1e-13,epsrel=1e-13)[0]
+rho=12/(2*np.pi**2)*quad(lambda x:x**3*expit(-x),0,np.inf,epsabs=1e-13,epsrel=1e-13)[0]
+assert abs(A-.21/4)<1e-14 and abs(rho-10.5*np.pi**2/30)<1e-13
+# Check Lorentz covariance of the new source for four fields and non-axial boosts.
+metric=np.diag([-1.,1.,1.,1.])
+rng=np.random.default_rng(20270102)
+def current(D): # D[mu,a] = contravariant gradient
+    l,N=np.linalg.eigh(-D.T@metric@D)
+    if l[-1]<=0:return np.zeros(4)
+    Z=D@N[:,-1]
+    return Z*np.sign(Z[0])*np.sqrt(l[-1])
+worst=0.
+for i in range(2000):
+    D=rng.normal(size=(4,4))
+    n=rng.normal(size=3);n/=np.linalg.norm(n)
+    v=rng.uniform(-.9,.9);g=1/np.sqrt(1-v*v)
+    B=np.eye(4);B[0,0]=g;B[0,1:]=B[1:,0]=g*v*n;B[1:,1:]+=(g-1)*np.outer(n,n)
+    Q=current(D);boost=current(B@D)
+    assert Q[0]>=0 and Q@metric@Q<1e-11
+    worst=max(worst,np.linalg.norm(boost-B@Q)/max(1,np.linalg.norm(B@Q)))
+assert worst<1.e-9
+print('PASS. Thermal M2/T2',A,'rho/T4',rho,'max boost residual',worst)
+# Trace correction at fixed field state, in units of M_kin^2
+from sympy import symbols,sqrt,Rational,simplify
+beta,eps,u=symbols('beta eps u',real=True)
+alpha=sqrt(Rational(2,3))*beta/(2*sqrt(1+beta**2))
+assert simplify(1+eps*alpha**2*u-eps*u/6-(1-eps*u/(6*(1+beta**2))))==0
+print('Curvature correction verified')
