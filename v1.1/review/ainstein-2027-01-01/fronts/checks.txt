@@ -1,0 +1,12 @@
+t=22 state identical for 110 x 10 steps and one 1100-step call
+compare 0 1.9647195223626568e-05 [20.19263839 20.19263839] [20.19261875 20.19261875] 1076 1076
+single precision difference < 1e-5 False
+double precision max difference 0.0
+strict double central component triple time 32.2
+old vs new, negligible stabilizer, max difference to first crossing 1.9647195223626568e-05
+primary growth 8 below 4 of 12
+extend growth 6 below 2 of 8
+margin growth 3 below 1 of 4
+N 32 at 34 [('normal', 4.0973), ('local_only', 1.7674), ('remove_core', 3.9865)]
+N 48 at 34 [('normal', 3.9654), ('local_only', 1.7866), ('remove_core', 3.8759)]
+N 64 at 34 [('normal', 3.8851), ('local_only', 1.7796), ('remove_core', 3.8018)]
